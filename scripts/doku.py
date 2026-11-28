@@ -235,6 +235,18 @@ def doku(pfad_json):
     stimme, rate = d.get("stimme", "en-US-AndrewMultilingualNeural"), d.get("rate", "-4%")
     os.makedirs("out", exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
+        # Erst ALLE Sprachspuren erzeugen. Blockt Microsoft (Edge) die GitHub-Server, wird die ganze Doku
+        # einheitlich mit Kokoro gesprochen (läuft lokal auf dem Runner) statt abzubrechen.
+        texte = {i: re.sub(r"\*", "", ab["text"]) for i, ab in enumerate(d["abschnitte"]) if "kapitel" not in ab}
+        try:
+            for i, txt in texte.items():
+                sprechen(txt, stimme, rate, os.path.join(tmp, f"a{i}.wav"))
+        except RuntimeError as e:
+            print(f"  {e} -> Rückfall: komplette Doku mit Kokoro ({d.get('kokoro_stimme', 'am_michael')})")
+            from render import kokoro
+            for i, txt in texte.items():
+                if not kokoro(txt, "en", os.path.join(tmp, f"a{i}.wav"), d.get("kokoro_stimme", "am_michael"), 0.95):
+                    raise RuntimeError("Weder Edge noch Kokoro konnten sprechen")
         teile, sprache, t, schlaege, nr, credits = [], [], 0.0, [], 0, []
         for i, ab in enumerate(d["abschnitte"]):
             if "kapitel" in ab:
@@ -247,7 +259,6 @@ def doku(pfad_json):
                 sprache.append(stille); t += sek
                 continue
             wav = os.path.join(tmp, f"a{i}.wav")
-            sprechen(re.sub(r"\*", "", ab["text"]), stimme, rate, wav)
             laenge = dauer(wav) + 0.45
             gepolstert = os.path.join(tmp, f"p{i}.wav")
             run(["ffmpeg", "-y", "-i", wav, "-af", f"apad=whole_dur={laenge:.3f}", gepolstert])

@@ -36,7 +36,7 @@ jobs:
           curl -sfL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C /tmp
           echo "/tmp/ffmpeg-master-latest-linux64-gpl/bin" >> "$GITHUB_PATH"
           (timeout 90 sudo apt-get install -y -qq fonts-dejavu-core || true)
-          pip install -q edge-tts==7.3.1
+          pip install -q edge-tts==7.3.1 kokoro-onnx soundfile
       - name: Auswahl
         id: wahl
         run: |
@@ -45,6 +45,19 @@ jobs:
           if [ -z "$D" ]; then echo "Warteschlange leer – nichts zu tun."; echo "datei=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "Doku: $D"; echo "datei=$D" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.posten }}" = "true" ]; then echo "posten=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/cache@v4
+        if: steps.wahl.outputs.datei != ''
+        with:
+          path: voices
+          key: kokoro-v1
+      - name: Kokoro-Stimme (Rückfall, falls Edge blockt)
+        if: steps.wahl.outputs.datei != ''
+        run: |
+          mkdir -p voices
+          KO=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s voices/kokoro.onnx ] || curl -sfL -o voices/kokoro.onnx $KO/kokoro-v1.0.onnx
+          [ -s voices/kokoro-voices.bin ] || curl -sfL -o voices/kokoro-voices.bin $KO/voices-v1.0.bin
+          ls -la voices
       - name: Doku bauen
         if: steps.wahl.outputs.datei != ''
         run: python -u scripts/doku.py "${{ steps.wahl.outputs.datei }}"
