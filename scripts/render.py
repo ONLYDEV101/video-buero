@@ -23,6 +23,9 @@ UEBER = 0.25             # Überblendung zwischen Einstellungen (Sekunden)
 
 
 def run(cmd, **kw):
+    kw.setdefault("timeout", 1800)          # hängendes ffmpeg nicht 2 h laufen lassen (Doku 27.11.)
+    if "input" not in kw:
+        kw.setdefault("stdin", subprocess.DEVNULL)
     r = subprocess.run(cmd, capture_output=True, text=True, **kw)
     if r.returncode != 0:
         raise RuntimeError(f"Fehler bei {cmd[0]}: {r.stderr[-2000:]}")

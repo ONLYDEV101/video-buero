@@ -47,7 +47,7 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.posten }}" = "true" ]; then echo "posten=true" >> "$GITHUB_OUTPUT"; fi
       - name: Doku bauen
         if: steps.wahl.outputs.datei != ''
-        run: python scripts/doku.py "${{ steps.wahl.outputs.datei }}"
+        run: python -u scripts/doku.py "${{ steps.wahl.outputs.datei }}"
       - uses: actions/upload-artifact@v4
         if: steps.wahl.outputs.datei != ''
         with:
@@ -57,7 +57,7 @@ jobs:
       - name: YouTube
         id: yt
         if: steps.wahl.outputs.posten == 'true' && env.YT_REFRESH_TOKEN != ''
-        run: python scripts/post_youtube.py out/*.mp4
+        run: python -u scripts/post_youtube.py out/*.mp4
       - name: Als gepostet markieren
         if: steps.yt.outcome == 'success'
         run: |
