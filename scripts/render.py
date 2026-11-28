@@ -200,8 +200,12 @@ def archivfoto(titel, ziel):
         if not re.match(r"(public domain|cc0|pd\b)", lizenz.strip().lower()):
             print(f"  Archivfoto abgelehnt ({lizenz}): {titel}")
             return False
-        with urllib.request.urlopen(urllib.request.Request(info.get("thumburl") or info["url"], headers=kopf), timeout=60) as r, open(ziel, "wb") as f:
+        roh = ziel + ".roh"
+        with urllib.request.urlopen(urllib.request.Request(info.get("thumburl") or info["url"], headers=kopf), timeout=60) as r, open(roh, "wb") as f:
             shutil.copyfileobj(r, f)
+        # GIF/TIFF/WebP usw. kennen "-loop 1" nicht -> immer als PNG (erstes Bild) ablegen
+        run(["ffmpeg", "-y", "-i", roh, "-frames:v", "1", "-f", "image2", "-c:v", "png", ziel])
+        os.remove(roh)
         print(f"  Archivfoto: {titel} ({lizenz})")
         return True
     except Exception as e:
