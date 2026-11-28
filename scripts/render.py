@@ -305,31 +305,59 @@ def untertitel(szenen, gesamt, label, ziel, titel="", fotos=()):
 
 
 # ------------------------------------------------------------------ Ton
-def klangteppich(gesamt, schlaege, ziel, klicks=(), wischer=()):
+def klangteppich(gesamt, schlaege, ziel, klicks=(), wischer=(), zufall=None):
+    """Düsterer Klangteppich. Szenenwechsel bekommen WECHSELNDE Akzente (nie zweimal derselbe
+    hintereinander, viele Wechsel bleiben still) – derselbe Einschlag bei jedem Schnitt nervt."""
+    z = zufall or random.Random(int(gesamt * 1000))
     d = f"{gesamt:.3f}"
+    grund = z.choice([49.0, 51.9, 55.0, 58.3, 61.7])          # Grundton je Video anders
     eingaenge = ["-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.6:d={d}:r=44100",
-                 "-f", "lavfi", "-i", f"sine=f=55:d={d}:r=44100",
-                 "-f", "lavfi", "-i", f"sine=f=58.3:d={d}:r=44100",
-                 "-f", "lavfi", "-i", f"sine=f=110.5:d={d}:r=44100"]
-    filt = ["[0]lowpass=f=260,volume=0.5[n]", "[1]volume=0.35[a]", "[2]volume=0.30[b]", "[3]volume=0.06,tremolo=f=0.4:d=0.8[c]"]
+                 "-f", "lavfi", "-i", f"sine=f={grund}:d={d}:r=44100",
+                 "-f", "lavfi", "-i", f"sine=f={grund * 1.06:.2f}:d={d}:r=44100",
+                 "-f", "lavfi", "-i", f"sine=f={grund * 2.01:.2f}:d={d}:r=44100"]
+    filt = ["[0]lowpass=f=260,volume=0.5[n]", "[1]volume=0.35[a]", "[2]volume=0.30[b]",
+            f"[3]volume=0.06,tremolo=f={z.uniform(0.25, 0.6):.2f}:d=0.8[c]"]
     mix = ["[n]", "[a]", "[b]", "[c]"]
+
+    def dazu(quelle, form, start):
+        k = len(eingaenge) // 4
+        eingaenge.extend(["-f", "lavfi", "-i", quelle])
+        ms = max(0, int(start * 1000))
+        filt.append(f"[{k}]{form},adelay={ms}|{ms}[k{k}]")
+        mix.append(f"[k{k}]")
+
+    def akzent(art, t):
+        if art == "boom":        # tiefer Einschlag, Tonhöhe/Länge variiert
+            l = z.uniform(1.0, 1.6)
+            dazu(f"sine=f={z.uniform(36, 50):.1f}:d={l:.2f}:r=44100", f"afade=t=out:st=0.02:d={l - 0.05:.2f},volume={z.uniform(1.2, 1.6):.2f}", t)
+        elif art == "sog":       # ansteigendes Rauschen, das IN den Schnitt zieht
+            l = z.uniform(0.5, 0.8)
+            dazu(f"anoisesrc=c=pink:a=0.8:d={l:.2f}:r=44100", f"highpass=f={z.randint(500, 900)},afade=t=in:d={l - 0.08:.2f},afade=t=out:st={l - 0.08:.2f}:d=0.08,volume=0.7", t - l)
+        elif art == "schlag":    # kurzer dumpfer Schlag
+            dazu("anoisesrc=c=brown:a=0.9:d=0.35:r=44100", f"lowpass=f={z.randint(140, 220)},afade=t=out:st=0.02:d=0.3,volume=2.2", t)
+        elif art == "ton":       # leiser unheimlicher Ton
+            l = z.uniform(1.2, 2.0)
+            dazu(f"sine=f={z.choice([233.1, 246.9, 277.2, 311.1]):.1f}:d={l:.2f}:r=44100", f"tremolo=f=6:d=0.4,afade=t=in:d=0.15,afade=t=out:st=0.2:d={l - 0.25:.2f},volume=0.12", t)
+
+    letzte, still = None, 0
     for i, s in enumerate(schlaege):
-        eingaenge += ["-f", "lavfi", "-i", "sine=f=42:d=1.4:r=44100"]
-        ms = int(s * 1000)
-        filt.append(f"[{4 + i}]afade=t=out:st=0.02:d=1.35,volume=1.6,adelay={ms}|{ms}[h{i}]")
-        mix.append(f"[h{i}]")
-    for art, zeiten in (("klick", klicks), ("wisch", wischer)):
-        for s in zeiten:
-            k = len(eingaenge) // 4
-            ms = max(0, int((s - (0.18 if art == "wisch" else 0)) * 1000))
-            if art == "klick":      # Kamera-Auslöser: zwei kurze Knackser
-                eingaenge += ["-f", "lavfi", "-i", "anoisesrc=c=white:a=0.9:d=0.16:r=44100"]
-                form = "asetnsamples=128,highpass=f=1800,volume='if(lt(t,0.018),1,if(between(t,0.085,0.11),0.8,0))':eval=frame,volume=2.2"
-            else:                   # Wischer beim Szenenwechsel
-                eingaenge += ["-f", "lavfi", "-i", "anoisesrc=c=pink:a=0.9:d=0.45:r=44100"]
-                form = "bandpass=f=1400:width_type=h:w=1800,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=1.1"
-            filt.append(f"[{k}]{form},adelay={ms}|{ms}[k{k}]")
-            mix.append(f"[k{k}]")
+        if i == 0:
+            akzent("boom", s); letzte = "boom"; continue
+        if still < 1 or z.random() < 0.35:            # mindestens jeder 2. Wechsel ohne Akzent
+            still += 1; continue
+        art = z.choice([x for x in ("boom", "sog", "schlag", "ton") if x != letzte])
+        akzent(art, s); letzte, still = art, 0
+    letzter_klick = -99
+    for s in klicks:                                   # Kamera-Auslöser nur selten, nicht bei jedem Foto
+        if s - letzter_klick < 9:
+            continue
+        letzter_klick = s
+        dazu("anoisesrc=c=white:a=0.9:d=0.16:r=44100",
+             f"asetnsamples=128,highpass=f={z.randint(1500, 2400)},volume='if(lt(t,0.018),1,if(between(t,0.085,0.11),0.8,0))':eval=frame,volume=1.6", s)
+    for s in wischer:
+        if z.random() < 0.5:
+            dazu("anoisesrc=c=pink:a=0.9:d=0.45:r=44100",
+                 f"bandpass=f={z.randint(1000, 1800)}:width_type=h:w=1800,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.9", s - 0.18)
     filt.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0,afade=t=in:d=0.4,afade=t=out:st={max(0, gesamt - 0.8):.2f}:d=0.8,volume=0.5[m]")
     run(["ffmpeg", "-y", *eingaenge, "-filter_complex", ";".join(filt), "-map", "[m]", "-ac", "2", "-t", d, ziel])
 
@@ -400,7 +428,7 @@ def episode(pfad):
         untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), ep.get("titel", ""), fotos)
         wechsel = [z[0] for z in zeitplan]
         klangteppich(gesamt, wechsel, os.path.join(tmp, "musik.wav"), [x[0] for x in fotos],
-                     wechsel[1:] if ep.get("klang") == "voll" else [])
+                     wechsel[1:] if ep.get("klang") == "voll" else [], zufall=random.Random(eid + "klang"))
         # 5) Alles zusammen
         ziel = os.path.join(OUT, f"{eid}.mp4")
         filt = (f"[0:v][3:v]overlay=x='-W+W*t/{gesamt:.3f}':y=0,subtitles=caps.ass:fontsdir=fonts[v];"
