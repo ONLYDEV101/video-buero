@@ -165,9 +165,24 @@ def bild_laden(titel, ziel):
 
 # ------------------------------------------------------------------ Einstellungen
 def e_clip(datei, sek, ziel):
-    run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", datei, "-t", f"{sek:.3f}", "-vf",
-         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.06:saturation=0.85:contrast=1.05,"
-         f"vignette=PI/5,fps={FPS},fade=t=in:d=0.3", *ENC, ziel])
+    """Stockclip einpassen. Kaputte/leere Clips: -stream_loop -1 lief am 27./28.11. endlos -> vorher prüfen,
+    nur bei Bedarf schleifen, hartes Zeitlimit. Gibt False zurück, wenn der Clip unbrauchbar ist."""
+    try:
+        laenge = dauer(datei)
+    except Exception:
+        laenge = 0
+    if not laenge or laenge < 0.5:
+        print(f"  Clip unbrauchbar ({laenge}), übersprungen")
+        return False
+    schleife = ["-stream_loop", "-1"] if laenge < sek else []
+    try:
+        run(["ffmpeg", "-y", *schleife, "-i", datei, "-t", f"{sek:.3f}", "-vf",
+             f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.06:saturation=0.85:contrast=1.05,"
+             f"vignette=PI/5,fps={FPS},fade=t=in:d=0.3", *ENC, ziel], timeout=240)
+        return True
+    except Exception as e:
+        print(f"  Clip ging nicht: {str(e)[:120]}")
+        return False
 
 
 def e_foto(foto, sek, hinweis, nr, tmp, ziel):
@@ -256,9 +271,7 @@ def doku(pfad_json):
                 if not ok:
                     roh = os.path.join(tmp, f"r{nr}.mp4")
                     reserve = d.get("suche_reserve", ["stock market screen", "money counting", "business documents desk", "financial district night"])
-                    if stock.clip((b.get("suche") or ab.get("suche") or []) + reserve, roh):
-                        e_clip(roh, stueck, ziel)
-                    else:
+                    if not (stock.clip((b.get("suche") or ab.get("suche") or []) + reserve, roh) and e_clip(roh, stueck, ziel)):
                         e_karte("", "", stueck, nr, tmp, ziel)
                 teile.append(ziel)
             t += laenge
