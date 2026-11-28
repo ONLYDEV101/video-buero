@@ -315,7 +315,7 @@ def klangteppich(gesamt, schlaege, ziel, klicks=(), wischer=(), zufall=None):
                  "-f", "lavfi", "-i", f"sine=f={grund}:d={d}:r=44100",
                  "-f", "lavfi", "-i", f"sine=f={grund * 1.06:.2f}:d={d}:r=44100",
                  "-f", "lavfi", "-i", f"sine=f={grund * 2.01:.2f}:d={d}:r=44100"]
-    filt = ["[0]lowpass=f=260,volume=0.5[n]", "[1]volume=0.35[a]", "[2]volume=0.30[b]",
+    filt = ["[0]lowpass=f=200,volume=0.3[n]", "[1]volume=0.35[a]", "[2]volume=0.30[b]",
             f"[3]volume=0.06,tremolo=f={z.uniform(0.25, 0.6):.2f}:d=0.8[c]"]
     mix = ["[n]", "[a]", "[b]", "[c]"]
 
@@ -339,25 +339,15 @@ def klangteppich(gesamt, schlaege, ziel, klicks=(), wischer=(), zufall=None):
             l = z.uniform(1.2, 2.0)
             dazu(f"sine=f={z.choice([233.1, 246.9, 277.2, 311.1]):.1f}:d={l:.2f}:r=44100", f"tremolo=f=6:d=0.4,afade=t=in:d=0.15,afade=t=out:st=0.2:d={l - 0.25:.2f},volume=0.12", t)
 
-    letzte, still = None, 0
-    for i, s in enumerate(schlaege):
-        if i == 0:
-            akzent("boom", s); letzte = "boom"; continue
-        if still < 1 or z.random() < 0.35:            # mindestens jeder 2. Wechsel ohne Akzent
-            still += 1; continue
-        art = z.choice([x for x in ("boom", "sog", "schlag", "ton") if x != letzte])
-        akzent(art, s); letzte, still = art, 0
-    letzter_klick = -99
-    for s in klicks:                                   # Kamera-Auslöser nur selten, nicht bei jedem Foto
-        if s - letzter_klick < 9:
+    # Weniger ist mehr (Wunsch Inhaber 28.11.): KEIN Zischen/Rauschen/Klicken mehr.
+    # Nur ein tiefer Einstieg + höchstens 2 weitere leise Akzente, mindestens 12 s Abstand.
+    akzent("boom", schlaege[0] if schlaege else 0.0)
+    letzt_t, letzte, anzahl = (schlaege[0] if schlaege else 0.0), "boom", 0
+    for s in schlaege[1:]:
+        if anzahl >= 2 or s - letzt_t < 12 or s > gesamt - 3:
             continue
-        letzter_klick = s
-        dazu("anoisesrc=c=white:a=0.9:d=0.16:r=44100",
-             f"asetnsamples=128,highpass=f={z.randint(1500, 2400)},volume='if(lt(t,0.018),1,if(between(t,0.085,0.11),0.8,0))':eval=frame,volume=1.6", s)
-    for s in wischer:
-        if z.random() < 0.5:
-            dazu("anoisesrc=c=pink:a=0.9:d=0.45:r=44100",
-                 f"bandpass=f={z.randint(1000, 1800)}:width_type=h:w=1800,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.9", s - 0.18)
+        art = "ton" if letzte == "boom" else "boom"
+        akzent(art, s); letzt_t, letzte, anzahl = s, art, anzahl + 1
     filt.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0,afade=t=in:d=0.4,afade=t=out:st={max(0, gesamt - 0.8):.2f}:d=0.8,volume=0.5[m]")
     run(["ffmpeg", "-y", *eingaenge, "-filter_complex", ";".join(filt), "-map", "[m]", "-ac", "2", "-t", d, ziel])
 
