@@ -1,0 +1,799 @@
+{
+ "id": "doku_cumex_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "Cum-Ex: How Banks Took Billions in Tax That Was Never Paid | Documentary",
+ "beschreibung": "For years, banks, funds and wealthy investors asked Germany to refund a tax that had never been paid, and the state kept paying. The banks themselves had warned the finance ministry in 2002. It took until 2012 to close the door. This is the story of Cum-Ex: the trick, the architect, the prosecutor who hunted them, and the questions that still reach all the way to the top of German politics.\n\nChapters:\n0:00 Two owners, one share\n0:58 The Trick\n2:48 The Warning\n4:30 The Machine\n6:50 The Hunt\n8:48 The Hamburg Question\n10:51 Who Is Responsible?\n13:08 What It Means For You\n\nDamage figures are estimates by researchers and journalists and are disputed. Olaf Scholz has always denied any political influence on the Warburg tax decision, and no investigation has found proof of it. The criminal trial against Christian Olearius was discontinued in 2024 without a verdict; he denies wrongdoing and is presumed innocent. Sanjay Shah denies wrongdoing; his conviction in Denmark is under appeal and he is presumed innocent until a final judgment.",
+ "hashtags": [
+  "#CumEx",
+  "#documentary",
+  "#taxfraud",
+  "#finance",
+  "#scandal"
+ ],
+ "quellen": [
+  "German Federal Court of Justice (BGH), judgment of 28 July 2021, 1 StR 519/20 (Cum-Ex is tax evasion; Warburg confiscation of about €176 million upheld)",
+  "Bonn Regional Court, first Cum-Ex verdict against Martin Shields and Nicholas Diable, 18 March 2020 (Reuters, Bloomberg, Irish Times)",
+  "German Bundestag, 4th Committee of Inquiry (Cum/Ex), final report, June 2017, and committee hearings 2016 (Bundestag text archive, hib)",
+  "Bonn Regional Court, verdict against Hanno Berger, 13 December 2022; Wiesbaden Regional Court, 30 May 2023; BGH and Federal Constitutional Court decisions 2023-2024 (AP, Reuters, Bloomberg)",
+  "CORRECTIV / University of Mannheim (Prof. Christoph Spengel), CumEx-Files 2.0, 21 October 2021",
+  "Hamburg Parliament (Bürgerschaft), Committee of Inquiry on Cum-Ex/Warburg; testimony of Olaf Scholz 2021-2024 (Tagesspiegel, Irish Times, AP)",
+  "Bonn Regional Court, Olearius trial discontinued, June 2024; BGH 1 StR 97/25, 18 March 2026 (LTO, Bloomberg Tax)",
+  "Bonn Regional Court, verdict against Kai-Uwe Steck, 3 June 2025 (Reuters, Bloomberg)",
+  "Anne Brorhilker resignation and WDR interview, April 2024 (Jurist, beck-aktuell, Börsen-Zeitung); Fourth Bureaucracy Relief Act 2024 and federal cabinet decision of 6 August 2025 on retention periods",
+  "Glostrup District Court, judgment against Sanjay Shah, 12 December 2024; Danish Prosecution Service on the appeal from 10 November 2026"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "In February 2022, Swiss police handed a seventy one year old man over to German authorities. He was not a drug lord. He was not a terrorist. He was one of Germany's best known tax lawyers. For ten years, he had refused to come home.",
+   "bilder": [
+    {
+     "suche": [
+      "police car border crossing",
+      "border checkpoint night"
+     ]
+    },
+    {
+     "karte": "FEBRUARY 2022",
+     "unter": "Switzerland → Germany"
+    }
+   ]
+  },
+  {
+   "text": "His name was Hanno Berger. Prosecutors called him the architect of a scheme that let banks, funds and wealthy investors ask the German state to refund a tax that, in many cases, had never been paid. And for years, the state simply paid. Again and again.",
+   "bilder": [
+    {
+     "suche": [
+      "old documents desk lamp",
+      "tax forms close up"
+     ]
+    },
+    {
+     "karte": "REFUNDED",
+     "unter": "a tax never paid"
+    },
+    {
+     "suche": [
+      "bank vault door",
+      "money counting machine"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Today, German courts call it what it was. Serious tax evasion. Some researchers think it may be the biggest tax robbery in European history. But for more than a decade, the people behind it insisted it was perfectly legal. So how do you take billions from a country, in broad daylight, and call it a loophole?",
+   "bilder": [
+    {
+     "suche": [
+      "frankfurt skyline night",
+      "bank towers night"
+     ]
+    },
+    {
+     "karte": "CUM-EX",
+     "unter": "Europe's biggest tax heist?"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Trick"
+  },
+  {
+   "text": "To understand Cum-Ex, you need to know one boring detail about shares. When a German company pays a dividend, the state takes a cut first. A withholding tax is kept back, and the shareholder receives a certificate saying that tax was paid.",
+   "bilder": [
+    {
+     "suche": [
+      "stock certificate paper",
+      "shareholder meeting hall"
+     ]
+    },
+    {
+     "karte": "DIVIDEND",
+     "unter": "the state takes its cut first"
+    }
+   ]
+  },
+  {
+   "text": "That certificate is worth real money. Big investors, like funds or banks, can use it to get the tax refunded or credited by the tax office. One dividend, one tax payment, one certificate. That is how it is supposed to work.",
+   "bilder": [
+    {
+     "suche": [
+      "tax office building",
+      "official stamp document"
+     ]
+    },
+    {
+     "karte": "1 TAX = 1 REFUND",
+     "unter": "in theory"
+    }
+   ]
+  },
+  {
+   "text": "The name Cum-Ex comes from Latin. Cum means with, and ex means without. It describes the moment around the dividend date, when a share is sold with its dividend but delivered after the dividend has already been paid.",
+   "bilder": [
+    {
+     "suche": [
+      "calendar date close up",
+      "stock trading screen"
+     ]
+    },
+    {
+     "karte": "CUM / EX",
+     "unter": "with / without"
+    }
+   ]
+  },
+  {
+   "text": "Here is the trick. A trader sells shares he does not yet own, right before the dividend date. That is called a short sale. The shares arrive only after the dividend is gone. For a brief moment, the system sees two owners of the same share. The real one, and the buyer who is still waiting for delivery.",
+   "bilder": [
+    {
+     "suche": [
+      "trader multiple screens",
+      "trading floor busy"
+     ]
+    },
+    {
+     "karte": "2 OWNERS",
+     "unter": "of one share"
+    },
+    {
+     "suche": [
+      "computer screen numbers fast",
+      "stock ticker"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Under the rules before 2012, the buyer's bank could issue its own tax certificate, even though no bank had ever withheld that second tax payment. Two certificates. One tax payment. And the refund on the extra certificate was shared among everyone who took part.",
+   "bilder": [
+    {
+     "suche": [
+      "printer printing documents",
+      "bank office paperwork"
+     ]
+    },
+    {
+     "karte": "2 CERTIFICATES",
+     "unter": "1 tax payment"
+    }
+   ]
+  },
+  {
+   "text": "Done once, it is a small sum. Done with huge blocks of shares, borrowed money and lightning fast trades between banks in London, Frankfurt and offshore financial centres, it becomes a machine that prints money. Money that comes straight out of the public budget.",
+   "bilder": [
+    {
+     "suche": [
+      "london city skyline night",
+      "offshore bank building"
+     ]
+    },
+    {
+     "suche": [
+      "money printing press",
+      "euro banknotes pile"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "The Warning"
+  },
+  {
+   "text": "The scary part is that Germany was warned. In December 2002, the Association of German Banks wrote to the Federal Ministry of Finance. The letter pointed to exactly this problem: trades around the dividend date that could lead to tax being refunded that had never been withheld.",
+   "bilder": [
+    {
+     "suche": [
+      "old letter typewriter",
+      "envelope desk"
+     ]
+    },
+    {
+     "karte": "DECEMBER 2002",
+     "unter": "the banks warn the ministry"
+    }
+   ]
+  },
+  {
+   "text": "The banks even proposed a fix. But according to testimony before the German parliament's later committee of inquiry, their proposal only covered trades handled by banks inside Germany. Deals run through foreign banks were not covered, and the letter itself pointed that out.",
+   "bilder": [
+    {
+     "suche": [
+      "berlin government building",
+      "ministry corridor"
+     ]
+    },
+    {
+     "karte": "THE GAP",
+     "unter": "foreign banks"
+    }
+   ]
+  },
+  {
+   "text": "The ministry took its time. A new rule only came into force in 2007, and it closed the domestic door while leaving the foreign one open. The transparency group Abgeordnetenwatch later reported that the ministry had taken over wording suggested by the banking lobby, even parts of the official explanation of the law.",
+   "bilder": [
+    {
+     "suche": [
+      "law book pages",
+      "parliament vote hands"
+     ]
+    },
+    {
+     "karte": "2007",
+     "unter": "one door closed, one left open"
+    }
+   ]
+  },
+  {
+   "text": "So what happened next? The trades moved abroad. Through London, through funds and banks outside Germany, the machine kept running. And according to investigators, the business grew.",
+   "bilder": [
+    {
+     "suche": [
+      "london financial district",
+      "canary wharf night"
+     ]
+    },
+    {
+     "karte": "MOVED ABROAD",
+     "unter": "the machine keeps running"
+    }
+   ]
+  },
+  {
+   "text": "It took until the first of January 2012 for Germany to change the system properly. From then on, the tax had to be withheld by the last paying bank in Germany, the one that actually handed out the dividend. Ten years after the first warning letter.",
+   "bilder": [
+    {
+     "suche": [
+      "calendar new year",
+      "office clock wall"
+     ]
+    },
+    {
+     "karte": "1 JANUARY 2012",
+     "unter": "the door finally closes"
+    },
+    {
+     "karte": "10 YEARS",
+     "unter": "after the warning"
+    }
+   ]
+  },
+  {
+   "text": "Ten years. Think about that. Who was responsible for those ten years? Was it incompetence? Was it the influence of the finance industry? Or did nobody in charge want to understand?",
+   "bilder": [
+    {
+     "suche": [
+      "empty government office",
+      "dark corridor"
+     ]
+    },
+    {
+     "karte": "10 LOST YEARS",
+     "unter": "whose fault?"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The Machine"
+  },
+  {
+   "text": "While the ministry waited, an industry grew. Courts and prosecutors later described a network of banks, investment funds, brokers, lawyers and tax advisers, all with their role in the chain. Some sold the shares, some bought them, some lent the money, and some wrote the legal opinions.",
+   "bilder": [
+    {
+     "suche": [
+      "business meeting boardroom",
+      "handshake businessmen"
+     ]
+    },
+    {
+     "karte": "THE NETWORK",
+     "unter": "banks · funds · lawyers"
+    }
+   ]
+  },
+  {
+   "text": "Those legal opinions mattered. They told wealthy clients and their banks that the deals were legal, a clever use of a gap in the law. With an opinion from a respected law firm in hand, investors felt protected.",
+   "bilder": [
+    {
+     "suche": [
+      "lawyer signing documents",
+      "law firm office"
+     ]
+    },
+    {
+     "karte": "LEGAL OPINION",
+     "unter": "the shield"
+    }
+   ]
+  },
+  {
+   "text": "Hanno Berger was one of the most important figures in that world. He had once worked as a tax official himself, auditing banks in Hesse. Then he switched sides, became a star tax lawyer in Frankfurt, and according to the courts, helped design and sell Cum-Ex deals.",
+   "bilder": [
+    {
+     "suche": [
+      "frankfurt bank towers",
+      "lawyer office window"
+     ]
+    },
+    {
+     "karte": "THE ARCHITECT",
+     "unter": "Hanno Berger"
+    }
+   ]
+  },
+  {
+   "text": "In 2012, investigators raided his law firm in Frankfurt. Berger left Germany and settled in Switzerland. From there, he insisted that the trades had been legal. For almost a decade, he stayed out of reach.",
+   "bilder": [
+    {
+     "suche": [
+      "police search office documents",
+      "swiss alps village"
+     ]
+    },
+    {
+     "karte": "2012",
+     "unter": "Berger leaves for Switzerland"
+    }
+   ]
+  },
+  {
+   "text": "Another man in that world was Kai-Uwe Steck, a lawyer who had worked with Berger. In 2016, he did something unusual. He began cooperating with prosecutors as a key witness, explaining how the deals worked from the inside.",
+   "bilder": [
+    {
+     "suche": [
+      "interview room table",
+      "man speaking microphone"
+     ]
+    },
+    {
+     "karte": "2016",
+     "unter": "a key witness talks"
+    }
+   ]
+  },
+  {
+   "text": "How much money was lost? Nobody knows exactly. The figure most often cited for Cum-Ex in Germany alone is around ten billion euros, roughly eleven billion dollars, an estimate associated with the tax researcher Christoph Spengel from the University of Mannheim.",
+   "bilder": [
+    {
+     "suche": [
+      "calculator money",
+      "financial charts"
+     ]
+    },
+    {
+     "karte": "≈ €10 BILLION",
+     "unter": "≈ $11 billion · Germany"
+    }
+   ]
+  },
+  {
+   "text": "In 2021, a cross border media investigation called the CumEx Files 2.0, coordinated by the newsroom Correctiv with research from Spengel's team, went further. Including a related practice called Cum-Cum, it estimated the loss to Germany at at least thirty five point nine billion euros between 2000 and 2020, and worldwide at at least one hundred and fifty billion euros.",
+   "bilder": [
+    {
+     "suche": [
+      "newsroom journalists",
+      "newspaper stack"
+     ]
+    },
+    {
+     "karte": "≥ €35.9 BILLION",
+     "unter": "Germany · Cum-Ex & Cum-Cum"
+    },
+    {
+     "karte": "≥ €150 BILLION",
+     "unter": "worldwide estimate"
+    }
+   ]
+  },
+  {
+   "text": "These are estimates, and they are disputed. But even the lowest numbers would pay for schools, hospitals and bridges. And the money did not disappear by accident. It went to people who knew exactly how the trades worked.",
+   "bilder": [
+    {
+     "suche": [
+      "old school building",
+      "bridge construction"
+     ]
+    },
+    {
+     "karte": "WHO GOT IT?",
+     "unter": "those who knew"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Hunt"
+  },
+  {
+   "text": "In 2013, a prosecutor in Cologne took over the first Cum-Ex cases. Her name was Anne Brorhilker. Her office was not a big federal agency. It was a regional prosecutor's office facing some of the most powerful banks in the world, with armies of lawyers.",
+   "bilder": [
+    {
+     "suche": [
+      "cologne cathedral city",
+      "prosecutor office files"
+     ]
+    },
+    {
+     "karte": "COLOGNE 2013",
+     "unter": "the hunt begins"
+    }
+   ]
+  },
+  {
+   "text": "Over the years, her team grew to around thirty prosecutors. They searched banks, seized servers and followed money across borders. By 2024, there were around one hundred and twenty proceedings against roughly one thousand seven hundred suspects.",
+   "bilder": [
+    {
+     "suche": [
+      "police raid office",
+      "server room"
+     ]
+    },
+    {
+     "karte": "≈ 1,700",
+     "unter": "suspects"
+    },
+    {
+     "karte": "≈ 120",
+     "unter": "proceedings"
+    }
+   ]
+  },
+  {
+   "text": "Politics moved more slowly. In 2016, the German parliament, the Bundestag, set up a committee of inquiry. It questioned officials, bankers and experts for more than a year.",
+   "bilder": [
+    {
+     "archiv": "File:Im Stzungssaal vorm PUA.jpg",
+     "hinweis": "Archive: Bundestag committee room"
+    },
+    {
+     "suche": [
+      "german parliament bundestag",
+      "berlin reichstag"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In June 2017, the committee could not even agree on a common conclusion. The governing coalition said the accusations had been disproved and the damage was far smaller than claimed. The opposition said the finance ministry had failed for over a decade. They agreed on just one point. The deals had been illegal from the start.",
+   "bilder": [
+    {
+     "suche": [
+      "politicians debate parliament",
+      "conference room argument"
+     ]
+    },
+    {
+     "karte": "NO VERDICT",
+     "unter": "from parliament"
+    },
+    {
+     "karte": "ONE POINT",
+     "unter": "illegal from the start"
+    }
+   ]
+  },
+  {
+   "text": "The real breakthrough came in a courtroom in Bonn. In March 2020, two British former stock traders, Martin Shields and Nicholas Diable, were convicted of tax evasion in the first Cum-Ex criminal trial. Because they had cooperated, they received suspended sentences.",
+   "bilder": [
+    {
+     "suche": [
+      "courtroom empty",
+      "judge gavel"
+     ]
+    },
+    {
+     "karte": "MARCH 2020",
+     "unter": "first Cum-Ex verdict"
+    }
+   ]
+  },
+  {
+   "text": "The court also ordered the confiscation of around one hundred and seventy six million euros, about two hundred million dollars, from a traditional private bank in Hamburg that had taken part in the deals. Its name was M. M. Warburg.",
+   "bilder": [
+    {
+     "suche": [
+      "hamburg harbour city",
+      "old bank building facade"
+     ]
+    },
+    {
+     "karte": "≈ €176 MILLION",
+     "unter": "confiscated from Warburg"
+    }
+   ]
+  },
+  {
+   "text": "On the twenty eighth of July 2021, Germany's Federal Court of Justice upheld the verdict. The highest criminal court ruled that claiming a refund of tax that had never been withheld was tax evasion. Not a loophole. A crime.",
+   "bilder": [
+    {
+     "suche": [
+      "supreme court building",
+      "law books gavel"
+     ]
+    },
+    {
+     "karte": "28 JULY 2021",
+     "unter": "Federal Court of Justice"
+    },
+    {
+     "karte": "NOT A LOOPHOLE",
+     "unter": "a crime"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Hamburg Question"
+  },
+  {
+   "text": "The Warburg case led straight into German politics. In 2016, Hamburg's tax authorities had to decide whether to reclaim around forty seven million euros, about fifty million dollars, in Cum-Ex refunds from the bank. They let the claim lapse under the statute of limitations.",
+   "bilder": [
+    {
+     "suche": [
+      "hamburg city hall",
+      "tax office desk"
+     ]
+    },
+    {
+     "karte": "€47 MILLION",
+     "unter": "the claim Hamburg let lapse"
+    }
+   ]
+  },
+  {
+   "text": "At the time, the mayor of Hamburg was Olaf Scholz, who later became German chancellor. According to his own calendar, he received the bank's co-owner Christian Olearius at city hall in September and October 2016, and phoned him in November. About a week after that call, the bank learned that the claim had been dropped.",
+   "bilder": [
+    {
+     "suche": [
+      "city hall meeting room",
+      "phone on office desk"
+     ]
+    },
+    {
+     "karte": "2016",
+     "unter": "three contacts with the bank"
+    }
+   ]
+  },
+  {
+   "text": "Scholz confirmed the meetings after his calendar was checked, but said he could no longer remember what was discussed. He has always denied any political influence on the tax decision, and said the city suffered no financial damage.",
+   "bilder": [
+    {
+     "suche": [
+      "press conference microphones",
+      "politician silhouette"
+     ]
+    },
+    {
+     "karte": "\"NO INFLUENCE\"",
+     "unter": "Olaf Scholz"
+    }
+   ]
+  },
+  {
+   "text": "The Hamburg state parliament set up its own committee of inquiry. Scholz testified three times, the last time in December 2024. The governing Social Democrats and Greens concluded there had been no political influence, but failures in the tax administration. The Left Party, in opposition, said it saw indications that Scholz had signalled to the tax office in the bank's favour.",
+   "bilder": [
+    {
+     "suche": [
+      "parliament committee hearing",
+      "politicians at table"
+     ]
+    },
+    {
+     "karte": "3 TESTIMONIES",
+     "unter": "no proof of influence found"
+    }
+   ]
+  },
+  {
+   "text": "No investigation has ever proven that Scholz influenced the decision. But the question remains uncomfortable. How can a politician be so certain he did not influence a decision, if he cannot remember the conversations?",
+   "bilder": [
+    {
+     "suche": [
+      "dark office window rain",
+      "man thinking window"
+     ]
+    },
+    {
+     "karte": "THE QUESTION",
+     "unter": "certainty without memory?"
+    }
+   ]
+  },
+  {
+   "text": "Christian Olearius himself went on trial in Bonn in September 2023, charged with serious tax evasion. He denied all wrongdoing. In June 2024, the court ended the trial because he was found permanently unfit to stand trial. In March 2026, the Federal Court of Justice ruled that a court must still decide whether profits can be confiscated from him. He was never convicted, and he is presumed innocent.",
+   "bilder": [
+    {
+     "suche": [
+      "courthouse steps",
+      "empty courtroom chairs"
+     ]
+    },
+    {
+     "karte": "TRIAL ENDED",
+     "unter": "unfit to stand trial"
+    },
+    {
+     "karte": "PRESUMED INNOCENT",
+     "unter": "never convicted"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Who Is Responsible?"
+  },
+  {
+   "text": "And Hanno Berger? Arrested in Switzerland in 2021, extradited in February 2022, he stood trial in Bonn. On the thirteenth of December 2022, the court sentenced him to eight years in prison for three counts of serious tax evasion, in deals that, according to the prosecution, had cost the state around two hundred and seventy eight million euros.",
+   "bilder": [
+    {
+     "suche": [
+      "prison corridor",
+      "courtroom judge"
+     ]
+    },
+    {
+     "karte": "8 YEARS",
+     "unter": "Bonn · December 2022"
+    }
+   ]
+  },
+  {
+   "text": "In May 2023, a second court, in Wiesbaden, sentenced him to eight years and three months in another case. His appeals failed at the Federal Court of Justice, and Germany's Constitutional Court rejected his complaint. The man who insisted it was all legal now stands convicted.",
+   "bilder": [
+    {
+     "suche": [
+      "prison fence",
+      "handcuffs close up"
+     ]
+    },
+    {
+     "karte": "8 YEARS 3 MONTHS",
+     "unter": "Wiesbaden · May 2023"
+    },
+    {
+     "karte": "FINAL",
+     "unter": "appeals rejected"
+    }
+   ]
+  },
+  {
+   "text": "The key witness Kai-Uwe Steck was also convicted, in Bonn in June 2025. The court gave him a suspended sentence of one year and ten months, because his help had been so important for uncovering the scheme.",
+   "bilder": [
+    {
+     "suche": [
+      "court building exterior",
+      "gavel on desk"
+     ]
+    },
+    {
+     "zitat": "Through his actions, the defendant contributed to tax losses of almost half a billion euros.",
+     "quelle": "Presiding judge, Bonn Regional Court, June 2025 (translated)"
+    }
+   ]
+  },
+  {
+   "text": "The trail also led abroad. In Denmark, a British hedge fund trader named Sanjay Shah was sentenced in December 2024 to twelve years in prison, for defrauding the Danish state of around nine billion kroner, roughly one point three billion dollars, through dividend tax refund claims. He denies wrongdoing. His appeal began in November 2026, and until it is decided, he is presumed innocent.",
+   "bilder": [
+    {
+     "suche": [
+      "copenhagen city",
+      "danish parliament building"
+     ]
+    },
+    {
+     "karte": "12 YEARS",
+     "unter": "Denmark · under appeal"
+    }
+   ]
+  },
+  {
+   "text": "But then came a twist that shocked many in Germany. In April 2024, Anne Brorhilker, the prosecutor who had led the hunt for more than a decade, quit. She left the civil service and joined Finanzwende, an advocacy group fighting financial crime.",
+   "bilder": [
+    {
+     "suche": [
+      "woman leaving office",
+      "empty desk office"
+     ]
+    },
+    {
+     "karte": "APRIL 2024",
+     "unter": "the chief investigator quits"
+    }
+   ]
+  },
+  {
+   "text": "In an interview with the broadcaster WDR, she explained why. She said perpetrators with a lot of money and good contacts meet a weak justice system.",
+   "bilder": [
+    {
+     "zitat": "I am not at all satisfied with the way financial crime is prosecuted in Germany.",
+     "quelle": "Anne Brorhilker, WDR interview, April 2024 (translated)"
+    }
+   ]
+  },
+  {
+   "text": "Her warning was concrete. In 2024, a law meant to cut red tape shortened how long companies must keep accounting records, from ten years to eight. Critics, including Brorhilker, warned that evidence for Cum-Ex and Cum-Cum cases could legally be shredded. In August 2025, the new government decided to bring back the ten year rule for banks, insurers and investment firms.",
+   "bilder": [
+    {
+     "suche": [
+      "paper shredder documents",
+      "archive boxes shelves"
+     ]
+    },
+    {
+     "karte": "10 → 8 YEARS",
+     "unter": "then back to 10 for banks"
+    }
+   ]
+  },
+  {
+   "kapitel": "Epilogue",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "So what does this mean for you? Every euro refunded to a Cum-Ex trader was a euro that had to come from somewhere else. From taxpayers who cannot hire a team of lawyers, and who pay their taxes automatically with every paycheck.",
+   "bilder": [
+    {
+     "suche": [
+      "worker paycheck",
+      "people commuting train"
+     ]
+    },
+    {
+     "karte": "YOUR MONEY",
+     "unter": "refunded to them"
+    }
+   ]
+  },
+  {
+   "text": "The deals were not carried out by a few criminals in a basement. They ran through respected banks, law firms and tax advisers. And they ran for years after the state had been warned in writing.",
+   "bilder": [
+    {
+     "suche": [
+      "bank lobby marble",
+      "glass office tower"
+     ]
+    },
+    {
+     "karte": "RESPECTED NAMES",
+     "unter": "not a basement gang"
+    }
+   ]
+  },
+  {
+   "text": "Some of the people behind it are in prison. Many cases are still open, and many others will never be tried. Researchers like Christoph Spengel warn that related trades like Cum-Cum may still be possible in some form today.",
+   "bilder": [
+    {
+     "suche": [
+      "filing cabinets archive",
+      "court files stack"
+     ]
+    },
+    {
+     "karte": "STILL OPEN",
+     "unter": "many cases"
+    }
+   ]
+  },
+  {
+   "text": "So here is the question. Was Cum-Ex the work of a few greedy bankers? Or did the whole system, banks, lawyers, ministries and politicians, let it happen? And do you think the next Cum-Ex is already running somewhere? Tell me in the comments. And if you want more stories like this, subscribe.",
+   "bilder": [
+    {
+     "karte": "THE NEXT CUM-EX?",
+     "unter": "tell us in the comments"
+    },
+    {
+     "suche": [
+      "city lights night aerial",
+      "frankfurt skyline dusk"
+     ]
+    }
+   ]
+  }
+ ]
+}
