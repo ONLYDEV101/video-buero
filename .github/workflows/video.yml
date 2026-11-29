@@ -139,6 +139,8 @@ jobs:
           TIKTOK_MODUS: oeffentlich
           TIKTOK_ZUSTIMMUNG: "ja"
         run: |
+          # Bis 01.12. 12:00 UTC laufen die von Hand eingeplanten 5 Videos -> erst danach automatisch
+          if [ "$(date -u +%Y%m%d%H)" -lt 2026120112 ]; then echo "Paket läuft noch – kein Auto-TikTok."; exit 0; fi
           if ! echo " 9 13 17 21 " | grep -q " $(date -u +%-H) "; then echo "Kein TikTok-Lauf um diese Uhrzeit."; exit 0; fi
           python scripts/post_tiktok.py out/*.mp4
 
