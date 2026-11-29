@@ -1,0 +1,24 @@
+name: YouTube-Thumbnail setzen
+# Nur von Hand: setzt ein Thumbnail aus dem Repo auf ein schon hochgeladenes Video (Suche per Titelteil).
+on:
+  workflow_dispatch:
+    inputs:
+      titel:
+        description: "Teil des Video-Titels, z. B. Wirecard"
+        required: true
+      bild:
+        description: "Pfad im Repo, z. B. dokus/thumbs/doku_wirecard_en.jpg"
+        required: true
+permissions:
+  contents: read
+jobs:
+  setzen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/post_youtube.py --thumbnail "${{ inputs.titel }}" "${{ inputs.bild }}"

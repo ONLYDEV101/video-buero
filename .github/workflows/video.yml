@@ -114,7 +114,13 @@ jobs:
       - name: Auf Instagram posten
         id: post
         if: steps.ep.outputs.liste != '' && env.IG_TOKEN != '' && (steps.ep.outputs.modus == 'warteschlange' || vars.AUTO_POST == 'true' || github.event.inputs.posten == 'true')
-        run: python -u scripts/post_instagram.py out/*.mp4
+        run: |
+          # 29.11.: IG-Reichweite eingebrochen (6 Reels/Tag bei 5 Followern = Spam-Signal) -> nur 3 Reels/Tag
+          # zu US-Zeiten (13/17/21 UTC). Die anderen Läufe gehen nur auf YouTube (Folge zählt trotzdem als gepostet).
+          if [ "${{ github.event_name }}" = "schedule" ] && ! echo " 13 17 21 " | grep -q " $(date -u +%-H) "; then
+            echo "Instagram-Pause in diesem Lauf (nur YouTube)."; exit 0
+          fi
+          python -u scripts/post_instagram.py out/*.mp4
 
       - name: Auf YouTube (Shorts) posten
         if: (steps.post.outcome == 'success' || github.event.inputs.youtube == 'true') && env.YT_REFRESH_TOKEN != ''

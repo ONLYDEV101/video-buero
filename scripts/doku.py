@@ -312,6 +312,21 @@ def doku(pfad_json):
             beschreibung += "\nPhoto credits: " + "; ".join(credits)
         beschreibung += "\n" + " ".join(d.get("hashtags", []))
         open(os.path.join("out", f"{did}.txt"), "w", encoding="utf-8").write(d["titel"] + "\n\n" + beschreibung)
+        # Thumbnail aus echtem Foto (Feld "thumbnail": {"zeilen": [..], "archiv": "File:..."}), sonst erstes Archivfoto
+        try:
+            from thumbnail import thumbnail
+            th = d.get("thumbnail", {})
+            fotos = [th["archiv"]] if th.get("archiv") else []
+            fotos += [b["archiv"] for ab in d["abschnitte"] for b in ab.get("bilder", []) if "archiv" in b]
+            zeilen = th.get("zeilen") or [re.split(r"[:|]", d["titel"])[0].strip()]
+            for f in fotos[:5]:
+                tb = os.path.join(tmp, "thumb.img")
+                if bild_laden(f, tb) is not None:
+                    thumbnail(tb, os.path.join("out", f"{did}.jpg"), zeilen)
+                    print("Thumbnail:", f)
+                    break
+        except Exception as e:
+            print("Thumbnail ging nicht:", str(e)[:200])
         print(f"Fertig: {ziel} ({gesamt / 60:.1f} Min., {len(teile)} Einstellungen)")
 
 

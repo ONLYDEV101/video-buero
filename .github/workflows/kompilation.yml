@@ -79,4 +79,6 @@ jobs:
       - name: YouTube (langes Video)
         if: github.event_name == 'schedule' || github.event.inputs.posten == 'true'
         continue-on-error: true
-        run: python3 scripts/post_youtube.py out/kompilation.mp4
+        run: |
+          python3 scripts/thumbnail.py out/kompilation.mp4 out/kompilation.jpg "SECRET FILES" "THAT WERE TRUE" --marke "DECLASSIFIED" || true
+          python3 scripts/post_youtube.py out/kompilation.mp4

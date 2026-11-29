@@ -49,12 +49,53 @@ def hochladen(video):
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"YouTube-Fehler {e.code}: {e.read().decode(errors='replace')[:600]}")
     print(f"YouTube: https://youtube.com/watch?v={r['id']} ({r['status']['privacyStatus']})")
+    bild = os.path.splitext(video)[0] + ".jpg"
+    if os.path.exists(bild):
+        vorschaubild(at, r["id"], bild)
     return r["id"]
+
+
+def vorschaubild(at, vid, bild):
+    """Eigenes Thumbnail setzen (nur lange Videos; braucht verifizierten Kanal). Fehler brechen nichts ab."""
+    try:
+        req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                                     open(bild, "rb").read(), {"Authorization": f"Bearer {at}", "Content-Type": "image/jpeg"}, method="POST")
+        urllib.request.urlopen(req, timeout=120).read()
+        print(f"Thumbnail gesetzt: {vid} <- {bild}")
+        return True
+    except urllib.error.HTTPError as e:
+        print(f"Thumbnail ging nicht ({e.code}): {e.read().decode(errors='replace')[:400]}")
+    return False
+
+
+def finde_video(at, titel_teil):
+    """Sucht in den eigenen Uploads ein Video, dessen Titel titel_teil enthält."""
+    kopf = {"Authorization": f"Bearer {at}"}
+    k = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true", headers=kopf), timeout=60))
+    liste = k["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    seite = ""
+    while True:
+        d = json.load(urllib.request.urlopen(urllib.request.Request(
+            f"https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId={liste}&pageToken={seite}", headers=kopf), timeout=60))
+        for it in d.get("items", []):
+            if titel_teil.lower() in it["snippet"]["title"].lower():
+                return it["snippet"]["resourceId"]["videoId"], it["snippet"]["title"]
+        seite = d.get("nextPageToken")
+        if not seite:
+            return None, None
 
 
 if __name__ == "__main__":
     if not os.environ.get("YT_REFRESH_TOKEN"):
         sys.exit("Kein YT_REFRESH_TOKEN – YouTube übersprungen.")
+    if sys.argv[1] == "--thumbnail":                # nachträglich: --thumbnail "Titelteil" bild.jpg
+        at = token()
+        vid, t = finde_video(at, sys.argv[2])
+        print("Gefunden:", vid, t)
+        if not vid or not vorschaubild(at, vid, sys.argv[3]):
+            sys.exit(1)
+        sys.exit(0)
     for v in sys.argv[1:]:
         if not v.endswith("_story.mp4"):
             hochladen(v)
