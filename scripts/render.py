@@ -14,7 +14,7 @@ BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(BASIS, "out")
 W, H, FPS = 1080, 1920, 30
 SCHNITT = 1.9            # max. Sekunden pro Einstellung
-PAUSE = 0.22             # Pause nach jeder Szene
+PAUSE = 0.14             # Pause nach jeder Szene (29.11.: kürzer, Zuschauer springen nach 4–6 s ab)
 STIMMEN = {"de": "voices/de.onnx", "en": "voices/en.onnx"}
 GELB = "&H0000E6FF&"     # ASS-Farbe (BGR)
 LOOK = ("eq=contrast=1.18:saturation=0.80:brightness=-0.05,colorbalance=rs=-0.05:bs=0.08:bm=0.03:rh=0.05:bh=-0.04,"
@@ -367,7 +367,7 @@ def episode(pfad):
         wavs, laengen, zeitplan, t = [], [], [], 0.0
         for i, sz in enumerate(ep["szenen"]):
             wav = os.path.join(tmp, f"s{i}.wav")
-            art = stimme(sauber(sz["text"]), sprache, wav, ep.get("tempo", 0.92), ep.get("stimme", "am_michael"))
+            art = stimme(sauber(sz["text"]), sprache, wav, ep.get("tempo", 0.87), ep.get("stimme", "am_michael"))
             sprech = dauer(wav)
             wavs.append(wav); laengen.append(sprech + PAUSE)
             zeitplan.append((t, sprech, sz["text"]))

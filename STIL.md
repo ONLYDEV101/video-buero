@@ -16,7 +16,12 @@ Von jeder Kategorie mindestens 1 Folge pro Tag (8 Folgen = Mix).
 - **Tabu:** Gesundheits-/Impf-Falschinfos, Wahlbetrugs-Behauptungen, Hetze gegen Gruppen (Religion, Herkunft …), Anschuldigungen gegen lebende Privatpersonen, aktuelle Tragödien/Anschläge, Flat Earth/Fake-Wissenschaft.
 - Keine Wiederholung: vorher `episoden/gepostet/` und `episoden/warteschlange/` prüfen. Ein Thema nur in Ausnahmefällen erneut – dann mit klar neuem Blickwinkel ("Part 2") und frühestens nach 30 Tagen.
 
-## Aufbau einer Folge (25–32 Sekunden, 7–9 Szenen) – Ziel: Zuschauer bis zum Ende halten
+## Aufbau einer Folge (18–24 Sekunden, 6–7 Szenen) – Ziel: Zuschauer bis zum Ende halten
+**Messwerte 29.11.:** Durchschnittliche Wiedergabe TikTok nur **4–6 s**, Instagram 7–11 s → die ersten 2 Sekunden entscheiden alles. Kürzer = höhere Abschlussrate.
+- **Szene 1 = das Ergebnis zuerst**, nicht die Vorgeschichte. Nie mit Jahreszahl oder „In 19xx…“ anfangen. Gut: „Hundreds danced for days. Some reportedly *died.*“ Schlecht: „In 1518, a woman began dancing in a street.“ Jahreszahl kommt in Szene 2.
+- Szene 1 braucht das stärkste Bild (Archivfoto) – es ist gleichzeitig das Vorschaubild auf TikTok.
+- **YouTube-Titel-Daten:** 1.000+ Aufrufe hatten *konkretes Ding + Rätsel*: „They Lost A Hydrogen Bomb“, „The Spy Tunnel Under Berlin“, „He Jumped With $200,000“, „The Ship With No One Aboard“. **Fast 0 Aufrufe** hatten Menschenversuch-/„they did it to you“-Titel: „They Tested It On Sailors“, „They Weaponized The Rain“, „The Navy Sprayed a City“, „They Denied This Base Existed“. Solche Themen (Menschenversuche, Biowaffen, Wetterwaffen) nur selten und sachlich-historisch betiteln („The Fog Test Over San Francisco, 1950“), nie reißerisch.
+- Bevorzugt: Spionage, verlorene Atombomben, geheime Orte, verschwundene Menschen/Schiffe – das läuft auf allen drei Plattformen am besten.
 Messwerte (24.11.): Reels werden im Schnitt nur 10–14 s von 35 s geschaut, Likes/Shares fast 0. Deshalb:
 1. **Hook in Szene 1** (max. 8 Wörter): Sofort die **konkreteste, schockierendste Tatsache** – keine Floskel wie „This sounds like fiction“. Gut: „The CIA secretly owned the world's top *encryption* company.“, „A U.S. bomber dropped *two nukes* on North Carolina.“ Schlecht: „This sounds like a conspiracy theory.“
 2. **`titel` = Hook-Titel auf dem Bildschirm** (erscheint gross in den ersten 2–3 s): max. 6 Wörter, Neugier-Lücke, verrät nicht alles. Z. B. „They Hid It Under A Hotel“, „The Ship That Wasn't A Ship“.
