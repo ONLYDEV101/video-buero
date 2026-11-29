@@ -8,7 +8,7 @@ große Wort-für-Wort-Untertitel (Anton, Schlagwörter gelb – im Text mit *Wor
 Fortschrittsbalken oben, Label-Banner, düsterer Klangteppich mit Einschlägen bei Szenenwechseln.
 Ergebnis: out/<id>.mp4 und out/<id>.txt (Caption + Hashtags).
 """
-import json, math, os, random, re, shutil, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
+import json, math, os, random, re, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request, wave
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(BASIS, "out")
@@ -62,7 +62,30 @@ def kokoro(text, sprache, ziel, stimme_name, tempo):
         return False
 
 
+def edge(text, ziel, stimme_name="en-US-AndrewMultilingualNeural", rate="+8%"):
+    """Microsoft-Edge-Stimme (wie in den Dokus): klingt menschlicher als Kokoro. Kann auf GitHub blocken -> False."""
+    try:
+        import asyncio
+        import edge_tts
+        mp3 = ziel[:-4] + ".mp3"
+        for v in range(3):
+            try:
+                asyncio.run(edge_tts.Communicate(text, stimme_name, rate=rate).save(mp3))
+                if os.path.getsize(mp3) > 1000:
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ar", "24000", "-ac", "1", ziel], check=True)
+                    return True
+            except Exception as e:
+                print("  Edge Versuch", v + 1, "ging nicht:", str(e)[:120])
+                time.sleep(3 * (v + 1))
+    except ImportError:
+        pass
+    return False
+
+
 def stimme(text, sprache, ziel, tempo, stimme_name="am_michael"):
+    # User 29.11.: Stimme soll menschlicher klingen -> zuerst Edge "Andrew", Kokoro nur als Rückfall
+    if sprache == "en" and edge(text, ziel):
+        return "edge"
     if sprache == "en" and kokoro(text, sprache, ziel, stimme_name, 1.0 / tempo):
         return "kokoro"
     modell = os.path.join(BASIS, STIMMEN.get(sprache, STIMMEN["en"]))
@@ -172,7 +195,7 @@ def einstellung(nr, sek, anfragen, px, tmp, zufall, blitz=False):
     roh, ziel = os.path.join(tmp, f"roh{nr}.mp4"), os.path.join(tmp, f"e{nr}.mp4")
     lang = px.clip(anfragen, roh)
     richtung = ["(iw-ow)*t/{d}", "(iw-ow)*(1-t/{d})"][nr % 2].format(d=f"{sek:.3f}")
-    ruck = "+if(lt(t,0.3),22*sin(t*95)*(0.3-t)/0.3,0)" if blitz else ""
+    ruck = ""   # Wackeln beim Szenenwechsel abgeschaltet (User 29.11.: Bilder vibrieren), der Weißblitz bleibt
     bewegung = (f"scale={int(W*1.15)}:{int(H*1.15)}:force_original_aspect_ratio=increase,crop={int(W*1.15)}:{int(H*1.15)},"
                 f"crop={W}:{H}:x='{richtung}{ruck}':y='(ih-oh)/2{ruck}'")
     if lang:
@@ -219,12 +242,16 @@ def archivfoto(titel, ziel):
 def foto_einstellung(nr, sek, foto, tmp, film=False):
     """Foto als Abzug mit hellem Rand und langsamer Fahrt, dahinter unscharf dasselbe Bild."""
     ziel = os.path.join(tmp, f"e{nr}.mp4")
-    zoom = f"(1+0.09*t/{sek:.3f})" if nr % 2 else f"(1.09-0.09*t/{sek:.3f})"
+    # Zoom ruckelfrei: erst fertig zusammensetzen, dann 3x hochskaliert per zoompan fahren
+    # (früher scale je Frame auf gerade Pixel -> Bild "vibrierte")
+    n = max(1, round(sek * FPS))
+    zoom = f"1+0.09*on/{n}" if nr % 2 else f"1.09-0.09*on/{n}"
     filt = (f"[0:v]fps={FPS}{',tpad=stop_mode=clone:stop_duration=10' if film else ''},format=yuv420p,split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:2,"
             f"eq=brightness=-0.22:saturation=0.45:contrast=1.1,setsar=1[h];"
-            f"[b]scale=900:700:force_original_aspect_ratio=decrease,eq=contrast=1.1,pad=iw+28:ih+28:14:14:0xE9E4D6,"
-            f"scale=w='trunc(iw*{zoom}/2)*2':h='trunc(ih*{zoom}/2)*2':eval=frame:flags=bicubic[f];"
-            f"[h][f]overlay=x='(W-w)/2':y='730-h/2',vignette=PI/5,noise=alls=5:allf=t,fps={FPS},format=yuv420p[v]")
+            f"[b]scale=900:700:force_original_aspect_ratio=decrease,eq=contrast=1.1,pad=iw+28:ih+28:14:14:0xE9E4D6[f];"
+            f"[h][f]overlay=x='(W-w)/2':y='730-h/2',scale={W*3}:{H*3}:flags=bicubic,"
+            f"zoompan=z='{zoom}':x='iw/2-iw/zoom/2':y='ih*0.38-ih*0.38/zoom':d=1:s={W}x{H}:fps={FPS},"
+            f"vignette=PI/5,noise=alls=5:allf=t,format=yuv420p[v]")
     run(["ffmpeg", "-y"] + ([] if film else ["-loop", "1", "-framerate", str(FPS)]) + ["-i", foto, "-filter_complex", filt, "-map", "[v]", "-t", f"{sek:.3f}",
          "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), ziel])
     return ziel

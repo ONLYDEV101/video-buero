@@ -186,10 +186,13 @@ def e_clip(datei, sek, ziel):
 
 
 def e_foto(foto, sek, hinweis, nr, tmp, ziel):
-    z = f"(1+0.07*t/{sek:.3f})" if nr % 2 else f"(1.07-0.07*t/{sek:.3f})"
+    # Ruckelfreie Fahrt: fertig zusammensetzen, 2x hochskalieren, zoompan (früher scale je Frame -> Bild vibrierte)
+    n = max(1, round(sek * FPS))
+    z = f"1+0.07*on/{n}" if nr % 2 else f"1.07-0.07*on/{n}"
     filt = (f"[0:v]format=yuv420p,split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,"
-            f"eq=brightness=-0.25:saturation=0.4[h];[b]scale=1400:860:force_original_aspect_ratio=decrease,pad=iw+28:ih+28:14:14:{PAPIER},"
-            f"scale=w='trunc(iw*{z}/2)*2':h='trunc(ih*{z}/2)*2':eval=frame[f];[h][f]overlay=x='(W-w)/2':y='(H-h)/2-10',vignette=PI/5")
+            f"eq=brightness=-0.25:saturation=0.4[h];[b]scale=1400:860:force_original_aspect_ratio=decrease,pad=iw+28:ih+28:14:14:{PAPIER}[f];"
+            f"[h][f]overlay=x='(W-w)/2':y='(H-h)/2-10',scale={W*2}:{H*2}:flags=bicubic,"
+            f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},vignette=PI/5")
     if hinweis:
         filt += (f",drawtext=expansion=none:fontfile={pfad(ANTON)}:textfile={textdatei(tmp, f'h{nr}.txt', hinweis.upper())}:fontsize=34:fontcolor=black:"
                  f"box=1:boxcolor={GELB}:boxborderw=12:x=80:y=h-110")
@@ -297,10 +300,11 @@ def doku(pfad_json):
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", sl, "-c:a", "pcm_s16le", stimme_wav])
         gesamt = dauer(stimme_wav)
         musik = os.path.join(tmp, "musik.wav")
-        klangteppich(gesamt, schlaege, musik)
+        # User 29.11.: keine Zwischengeräusche (Einschläge/Sog bei Schnitten) -> nur leiser, ruhiger Teppich
+        klangteppich(gesamt, [], musik)
         ziel = os.path.join("out", f"{did}.mp4")
         run(["ffmpeg", "-y", "-i", bild, "-i", stimme_wav, "-i", musik, "-filter_complex",
-             "[2:a]volume=0.55[m];[1:a][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5[a]",
+             "[2:a]volume=0.32[m];[1:a][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", ziel])
         beschreibung = d.get("beschreibung", "") + "\n\nSources:\n" + "\n".join("- " + q for q in d.get("quellen", []))
         beschreibung += "\n\n" + d.get("hinweis", "AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons (public domain/CC0).")

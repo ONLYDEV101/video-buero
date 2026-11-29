@@ -45,3 +45,9 @@ Vorlage: `dokus/gepostet/doku_wirecard_en.json` (bzw. `dokus/warteschlange/…` 
 - Polarisierend im Ton, sauber im Inhalt. Meinung als Frage formulieren, nicht als Fakt.
 - Lebende Personen: nur Belegtes; laufende Verfahren → Unschuldsvermutung in Text UND Beschreibung.
 - Tabu: Wahlbetrugs-Behauptungen, Gesundheits-Falschinfos, Hetze, aktuelle Anschläge/Tragödien, Vorwürfe gegen Privatpersonen.
+
+## Qualitätsregeln (29.11., Feedback Inhaber)
+- **Echte Bilder vor Stock:** mindestens 20 `archiv`-Bilder pro Doku (echte Orte, Gebäude, Personen des Themas, historische Fotos). Messwert Shorts: echtes Archivmaterial 85 s Wiedergabe vs. ~10 s mit Stockclips. Bei `archiv` zusätzlich `suche` als Rückfall angeben.
+- **Höchstens ~25 % Texttafeln** (`karte`) – schwarze Tafeln sind langweilig, lieber Foto + Bildunterschrift.
+- **Keine Zwischengeräusche:** doku.py setzt keine Einschläge/Sog-Effekte bei Schnitten mehr, nur ein leiser Teppich.
+- **Titel:** konkretes Ding + Rätsel/Folge für den Zuschauer, verständlich ohne Vorwissen (nicht „Schufa: …“, sondern „The Secret Score That Decides Who Gets A Home In Germany“). Kein Fachbegriff/Firmenname als erstes Wort, wenn ihn international niemand kennt.

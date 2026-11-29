@@ -77,7 +77,7 @@ jobs:
           curl -sfL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C /tmp
           echo "/tmp/ffmpeg-master-latest-linux64-gpl/bin" >> "$GITHUB_PATH"
           (timeout 90 sudo apt-get install -y -qq espeak-ng fonts-dejavu-core || true)
-          pip install -q --timeout 60 piper-tts kokoro-onnx soundfile
+          pip install -q --timeout 60 piper-tts kokoro-onnx soundfile edge-tts==7.3.1
 
       - uses: actions/cache@v4
         if: steps.ep.outputs.liste != ''

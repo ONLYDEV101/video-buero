@@ -3,7 +3,7 @@
  "sprache": "en",
  "stimme": "en-US-AndrewMultilingualNeural",
  "rate": "-4%",
- "titel": "Schufa: The Secret Score That Rules Germany | Documentary",
+ "titel": "The Secret Score That Decides Who Gets A Home In Germany | Documentary",
  "beschreibung": "A private company owned largely by banks holds data on around 68 million people in Germany, and for decades its score formula was a trade secret. Then Europe's highest court stepped in, and journalists reported a hidden archive of old data. Who checks the people who check you?\n\nChapters:\n0:00 The number behind the keys\n0:59 The machine that remembers\n2:57 The black box\n4:50 Who profits?\n6:28 Luxembourg steps in\n8:37 The transparency offensive\n10:29 The shadow database\n12:51 What it means for you\n14:37 Who watches the scorekeepers?\n\nThe disputes over Schufa's historical data are ongoing. Schufa says its storage and use of this data is lawful; no court had ruled on the matter at the time of publication. Several other cases mentioned in this video are also not final.",
  "hashtags": [
   "#Schufa",
@@ -62,6 +62,8 @@
    "text": "Then Europe's highest court stepped in. Then journalists reported a hidden archive of old data that, they say, should have been deleted long ago. And just one week ago, the rules changed again. So who really decides whether you can be trusted? And who checks the people who do the checking?",
    "bilder": [
     {
+     "archiv": "File:Court of Justice of the European Union Luxembourg 01.jpg",
+     "hinweis": "Court of Justice of the EU, Luxembourg",
      "suche": [
       "european court building",
       "courtroom empty"
@@ -81,6 +83,8 @@
    "text": "To understand Schufa, we have to go back to Berlin in nineteen twenty seven. The city's electricity company, Bewag, was selling household appliances on instalment plans. Irons, stoves, vacuum cleaners. The idea was simple. People who paid their electricity bill on time could probably be trusted to pay off a new stove as well.",
    "bilder": [
     {
+     "archiv": "File:Potsdamer Platz, Berlin (Max Missmann, 1925).png",
+     "hinweis": "Berlin, 1925",
      "suche": [
       "vintage black and white city street 1920s",
       "old electric appliances"
@@ -96,6 +100,8 @@
    "text": "So a shared register was set up, recording who paid and who did not. Its name was a mouthful. Schutzgemeinschaft für allgemeine Kreditsicherung. Roughly, the protective association for general credit security. In short, Schufa. According to the city of Wiesbaden's official history, it had around one and a half million index cards just two years after it started.",
    "bilder": [
     {
+     "archiv": "File:4er Karteikasten A5 Holz (102).jpg",
+     "hinweis": "Index card file",
      "suche": [
       "old index card file cabinet",
       "vintage filing cabinet drawers"
@@ -111,6 +117,8 @@
    "text": "After the Second World War, regional Schufa companies spread across West Germany. A national umbrella association was formed in nineteen fifty two and moved to Wiesbaden in nineteen fifty seven. In the year two thousand, the regional companies merged into Schufa Holding, which is still based in Wiesbaden today.",
    "bilder": [
     {
+     "archiv": "File:Kochbrunnen in Wiesbaden.jpg",
+     "hinweis": "Wiesbaden, home of Schufa",
      "suche": [
       "office building germany",
       "corporate headquarters exterior"
@@ -126,6 +134,8 @@
    "text": "Think of Equifax or Experian. Schufa is not a government agency. It is a private company. And its owners are largely the very industry that uses its data. Savings banks, cooperative banks, private banks, and retailers.",
    "bilder": [
     {
+     "archiv": "File:Kordel, Filiale der Sparkasse Trier 20250608.jpg",
+     "hinweis": "German savings bank branch",
      "suche": [
       "bank branch exterior",
       "bank logo building facade"
@@ -194,6 +204,8 @@
    "text": "In January twenty fourteen, Germany's Federal Court of Justice agreed. A consumer from Hesse had sued to learn how their score was built. The court ruled that Schufa must tell people which of their data it stores and uses, but not the formula itself, and not how the criteria are weighted.",
    "bilder": [
     {
+     "archiv": "File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg",
+     "hinweis": "Federal Court of Justice, Karlsruhe",
      "suche": [
       "court building columns",
       "judge gavel"
@@ -224,6 +236,8 @@
    "text": "In November twenty eighteen, the news magazine Der Spiegel and the Bavarian public broadcaster BR published their analysis of around two thousand donated reports. One finding stood out. Schufa was running several versions of its score at the same time. Depending on which version a company requested, the same person could look more or less risky.",
    "bilder": [
     {
+     "archiv": "File:Hamburg - Spiegel-Gebäude Ericusspitze.jpg",
+     "hinweis": "Der Spiegel headquarters, Hamburg",
      "suche": [
       "newsroom journalists computers",
       "data analysis charts screen"
@@ -239,6 +253,8 @@
    "text": "The journalists also concluded that the system could put some groups at a disadvantage. But they admitted the sample was voluntary and not representative, and would not stand up in court. Germany's justice minister at the time, Katarina Barley, demanded more transparency from credit agencies.",
    "bilder": [
     {
+     "archiv": "File:Bundestag Plenarsaal 24.06.2023 1.jpg",
+     "hinweis": "German Bundestag",
      "suche": [
       "german parliament building",
       "politician press conference microphones"
@@ -292,6 +308,8 @@
    "text": "In February twenty twenty four, the privacy group noyb, founded by the Austrian activist Max Schrems, filed a complaint with the data protection authority in Hesse, the German state where Schufa is based. Its accusation was blunt. Schufa, it said, used manipulative design to hide the free option and push people towards the paid product.",
    "bilder": [
     {
+     "archiv": "File:2015 Max Schrems (17227117226) (cropped).jpg",
+     "hinweis": "Max Schrems, 2015",
      "suche": [
       "website on laptop screen",
       "clicking button on website"
@@ -322,6 +340,8 @@
    "text": "The business is valuable enough that investors wanted in. In twenty twenty one and twenty twenty two, the Swedish private equity firm EQT tried to take control of Schufa. Germany's competition authority cleared the plans in February twenty twenty two.",
    "bilder": [
     {
+     "archiv": "File:Skyline of Gamla Stan - panoramio.jpg",
+     "hinweis": "Stockholm",
      "suche": [
       "stockholm skyline",
       "business meeting boardroom"
@@ -337,6 +357,8 @@
    "text": "But the savings banks and cooperative banks pushed back. According to Handelsblatt and Reuters, EQT eventually broke off talks. Schufa stayed in the hands of the banking industry. Which raises a question worth asking. If the companies that judge you are owned by the companies that lend to you, whose interests does the score serve first?",
    "bilder": [
     {
+     "archiv": "File:Frankfurt am Main, Central business district (2024).jpg",
+     "hinweis": "Frankfurt banking district",
      "suche": [
       "frankfurt bank towers",
       "bank skyscrapers"
@@ -356,6 +378,8 @@
    "text": "The real blow came from Luxembourg, home of the Court of Justice of the European Union. A consumer in Germany had been refused a loan after a negative Schufa score. They asked Schufa for an explanation and got only general information. The data protection authority in Hesse declined to act.",
    "bilder": [
     {
+     "archiv": "File:Court of Justice of the European Union Luxembourg 03.jpg",
+     "hinweis": "Court of Justice of the EU",
      "suche": [
       "luxembourg city",
       "european court building"
@@ -377,6 +401,8 @@
      "unter": "Court of Justice of the EU"
     },
     {
+     "archiv": "File:EuGH (großer Saal).JPG",
+     "hinweis": "Grand Chamber, Court of Justice of the EU",
      "suche": [
       "judges courtroom",
       "court gavel close up"
@@ -435,6 +461,8 @@
      "unter": "a right to an explanation"
     },
     {
+     "archiv": "File:Wien 06 Mariahilfer Straße 095 a.jpg",
+     "hinweis": "Vienna",
      "suche": [
       "vienna city street",
       "mobile phone contract store"
@@ -446,6 +474,8 @@
    "text": "Trade secrets are no automatic excuse. A court or regulator must weigh them. Back in Wiesbaden, the administrative court applied these rulings in late twenty twenty five. Schufa, it found, must give people precise and comprehensible information about how their individual score is calculated. That ruling was not final.",
    "bilder": [
     {
+     "archiv": "File:MK1558 Justizzentrum Wiesbaden.jpg",
+     "hinweis": "Justice centre, Wiesbaden",
      "suche": [
       "sealed envelope confidential",
       "documents handed over desk"
@@ -465,6 +495,8 @@
    "text": "Schufa was under pressure. In October twenty twenty three, after years of complaints from consumer advocates, it began deleting stored data about mobile phone contracts, so called positive data. According to reports, around twenty million customers were affected.",
    "bilder": [
     {
+     "archiv": "File:Re-publica 23 - Tag 1 (52952864394).jpg",
+     "hinweis": "Schufa debate with critics, Berlin 2023",
      "suche": [
       "smartphone contract signing",
       "mobile phone store"
@@ -480,6 +512,8 @@
    "text": "But the legal fight over that data continued. In October twenty twenty five, the Federal Court of Justice ruled that phone companies may in principle pass such contract data to Schufa to prevent fraud. What Schufa may do with it, including whether it can be used for credit scores, the court left open.",
    "bilder": [
     {
+     "archiv": "File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg",
+     "hinweis": "Federal Court of Justice",
      "suche": [
       "court building germany",
       "lawyer reading file"
@@ -552,6 +586,8 @@
      "unter": "NDR and Süddeutsche Zeitung"
     },
     {
+     "archiv": "File:Zentrale NDR Hamburg.jpg",
+     "hinweis": "NDR headquarters, Hamburg",
      "suche": [
       "dark server room",
       "archive boxes storage"
@@ -661,6 +697,8 @@
      "unter": "four rulings, Federal Court of Justice"
     },
     {
+     "archiv": "File:Karlsruhe BGH 2.jpg",
+     "hinweis": "Federal Court of Justice, Karlsruhe",
      "suche": [
       "judge reading verdict",
       "courtroom wooden benches"
@@ -736,6 +774,8 @@
    "text": "Schufa began almost a century ago with index cards and a simple idea. People who pay their electricity bill will probably pay for their stove. Today, it holds something like the financial memory of a nation.",
    "bilder": [
     {
+     "archiv": "File:Wiki Loves Art - Mons - Mundaneum - archives (4).jpg",
+     "hinweis": "Card index archive",
      "suche": [
       "old filing cabinet",
       "vintage typewriter office"
@@ -759,6 +799,8 @@
      ]
     },
     {
+     "archiv": "File:Court of Justice of the European Union Luxembourg 2026 400.jpg",
+     "hinweis": "Court of Justice of the EU",
      "suche": [
       "courthouse steps",
       "european flags"
