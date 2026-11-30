@@ -1,0 +1,93 @@
+{
+  "id": "20261130-04_tsar_bomba",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Bomb Too Big To Use",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The biggest bomb ever tested was *50 megatons.*",
+      "suche": [
+        "explosion",
+        "mushroom cloud"
+      ]
+    },
+    {
+      "text": "The Soviet Union dropped it on *October 30, 1961.*",
+      "suche": [
+        "bomber aircraft",
+        "arctic sky"
+      ]
+    },
+    {
+      "text": "It was called *Tsar Bomba:* the king of bombs.",
+      "suche": [
+        "old soviet",
+        "red flag"
+      ]
+    },
+    {
+      "text": "The test site was Novaya Zemlya, in the *Arctic.*",
+      "suche": [
+        "arctic ice",
+        "snow landscape"
+      ]
+    },
+    {
+      "text": "A parachute slowed it so the bomber could *escape.*",
+      "suche": [
+        "parachute",
+        "airplane flying"
+      ]
+    },
+    {
+      "text": "It exploded about *4,000 meters* above ground.",
+      "suche": [
+        "clouds from above",
+        "bright flash"
+      ]
+    },
+    {
+      "text": "The first design was *twice* as powerful. They scaled it down.",
+      "suche": [
+        "blueprint",
+        "old documents"
+      ]
+    },
+    {
+      "text": "It was about *3,800 times* stronger than Hiroshima.",
+      "suche": [
+        "city skyline",
+        "explosion"
+      ]
+    },
+    {
+      "text": "It was never meant as a weapon. It was a *message.*",
+      "suche": [
+        "old television",
+        "radar screen"
+      ]
+    },
+    {
+      "text": "What does it say about the Cold War? Tell us below.",
+      "suche": [
+        "globe",
+        "night sky"
+      ]
+    }
+  ],
+  "caption": "The Soviet Union tested a 50-megaton bomb in 1961. It was a show of force, never an operational weapon. What do you think it was really meant to prove? Send this to someone who doesn't believe it. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#tsarbomba",
+    "#coldwar",
+    "#nuclear",
+    "#ussr",
+    "#history"
+  ],
+  "quellen": [
+    "Encyclopaedia Britannica: Tsar Bomba",
+    "Nuclear Weapon Archive: Tsar Bomba",
+    "Physics Today: Tsar Bomba detonated"
+  ],
+  "story_frage": "The biggest bomb ever tested was 50 megatons."
+}

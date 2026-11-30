@@ -1,0 +1,85 @@
+{
+  "id": "20261130-05_flight19",
+  "sprache": "en",
+  "label": "Unsolved Mystery",
+  "titel": "Five Planes Never Came Home",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Five Navy bombers vanished. *The rescue plane vanished too.*",
+      "suche": [
+        "bomber aircraft",
+        "stormy ocean"
+      ]
+    },
+    {
+      "text": "It was *December 5, 1945,* off Florida.",
+      "suche": [
+        "florida coast",
+        "ocean waves"
+      ]
+    },
+    {
+      "text": "*Flight 19* was a training run: five Avenger planes, 14 men.",
+      "suche": [
+        "propeller plane",
+        "airfield"
+      ]
+    },
+    {
+      "text": "The leader, a *combat veteran,* reported his compasses were off.",
+      "suche": [
+        "compass",
+        "cockpit"
+      ]
+    },
+    {
+      "text": "Radio messages grew faint. Then *silence.*",
+      "suche": [
+        "old radio",
+        "radio static"
+      ]
+    },
+    {
+      "text": "A rescue flying boat took off with *13 men.*",
+      "suche": [
+        "seaplane",
+        "ocean from above"
+      ]
+    },
+    {
+      "text": "It never returned either. Navy: a probable *fire.*",
+      "suche": [
+        "fire flames",
+        "night sky"
+      ]
+    },
+    {
+      "text": "The Navy blamed the leader's *disorientation.* No wreckage confirmed.",
+      "suche": [
+        "old documents",
+        "open sea"
+      ]
+    },
+    {
+      "text": "Was it error, weather or something else? What do you think?",
+      "suche": [
+        "storm clouds",
+        "dark ocean"
+      ]
+    }
+  ],
+  "caption": "Flight 19 and the rescue plane that followed disappeared in 1945. The Navy concluded the leader became disoriented, but no confirmed wreckage has been found. What do you think happened? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#flight19",
+    "#bermudatriangle",
+    "#mystery",
+    "#navy",
+    "#unsolved"
+  ],
+  "quellen": [
+    "U.S. Naval History and Heritage Command: H-Gram 057-4, The Disappearance of Flight 19 and Training 49",
+    "Smithsonian Magazine: How the Disappearance of Flight 19 Fueled the Legend of the Bermuda Triangle"
+  ],
+  "story_frage": "Five Navy planes vanished in 1945. Then so did the rescue plane."
+}

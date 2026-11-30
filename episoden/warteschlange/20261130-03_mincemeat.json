@@ -1,0 +1,93 @@
+{
+  "id": "20261130-03_mincemeat",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "The Corpse That Fooled Hitler",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A dead man floated ashore in Spain. *He fooled Hitler.*",
+      "suche": [
+        "ocean waves",
+        "rocky coast"
+      ]
+    },
+    {
+      "text": "It was *1943,* and the Allies planned to invade Sicily.",
+      "suche": [
+        "old map",
+        "warships sea"
+      ]
+    },
+    {
+      "text": "British intelligence invented a fake officer: *Major William Martin.*",
+      "suche": [
+        "military uniform",
+        "old documents"
+      ]
+    },
+    {
+      "text": "They used the body of a *homeless Welshman.*",
+      "suche": [
+        "old london street",
+        "dark corridor"
+      ]
+    },
+    {
+      "text": "Fake *secret letters* were chained to the corpse.",
+      "suche": [
+        "sealed envelope",
+        "old typewriter"
+      ]
+    },
+    {
+      "text": "Spanish officials passed the papers to *German* agents.",
+      "suche": [
+        "spy meeting",
+        "old documents"
+      ]
+    },
+    {
+      "text": "The papers hinted at an invasion *elsewhere.*",
+      "suche": [
+        "map table",
+        "military planning"
+      ]
+    },
+    {
+      "text": "The Allies landed in *Sicily* with less resistance than feared.",
+      "suche": [
+        "landing beach",
+        "ships coast"
+      ]
+    },
+    {
+      "text": "His real name stayed secret until the *late 1990s.*",
+      "suche": [
+        "old gravestone",
+        "cemetery"
+      ]
+    },
+    {
+      "text": "Would you have fallen for it? Tell us below.",
+      "suche": [
+        "old letter",
+        "fog sea"
+      ]
+    }
+  ],
+  "caption": "British intelligence used a dead man and fake documents to mislead the Germans before the invasion of Sicily. His true identity was only acknowledged decades later. Would you have fallen for it? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#mincemeat",
+    "#ww2",
+    "#spy",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "The National WWII Museum: Secret Agents, Secret Armies - Operation Mincemeat",
+    "Commonwealth War Graves Commission blog: The Man Who Never Was",
+    "NPR, 2010: Dead Man Floating - World War II's Oddest Operation"
+  ],
+  "story_frage": "British spies once fooled Hitler with a corpse and fake letters."
+}

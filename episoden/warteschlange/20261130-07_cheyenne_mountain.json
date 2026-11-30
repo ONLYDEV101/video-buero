@@ -1,0 +1,86 @@
+{
+  "id": "20261130-07_cheyenne_mountain",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Command Center On Springs",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "America built a command center *inside a mountain.* On springs.",
+      "suche": [
+        "mountain",
+        "tunnel entrance"
+      ]
+    },
+    {
+      "text": "It's *Cheyenne Mountain,* in Colorado.",
+      "suche": [
+        "colorado mountains",
+        "rocky mountain"
+      ]
+    },
+    {
+      "text": "Digging began in *May 1961,* at the height of the Cold War.",
+      "suche": [
+        "construction tunnel",
+        "excavator"
+      ]
+    },
+    {
+      "text": "Crews blasted out more than *693,000 tons* of granite.",
+      "suche": [
+        "rock blasting",
+        "drilling rock"
+      ]
+    },
+    {
+      "text": "The buildings inside sit on *937 steel springs.*",
+      "suche": [
+        "steel spring",
+        "steel beams"
+      ]
+    },
+    {
+      "text": "The springs were meant to absorb a *nuclear shockwave.*",
+      "suche": [
+        "explosion",
+        "shaking ground"
+      ]
+    },
+    {
+      "text": "Cost: about *$142 million.* It opened in *1966.*",
+      "suche": [
+        "old documents",
+        "control room"
+      ]
+    },
+    {
+      "text": "From here, NORAD tracked *threats* over North America.",
+      "suche": [
+        "radar screen",
+        "control room screens"
+      ]
+    },
+    {
+      "text": "Would you have trusted this bunker? Tell us below.",
+      "suche": [
+        "dark tunnel",
+        "mountain night"
+      ]
+    }
+  ],
+  "caption": "Cheyenne Mountain was built to survive a nuclear strike, with its buildings sitting on giant springs. Would you have trusted a bunker like this? Send this to someone who doesn't believe it. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#cheyennemountain",
+    "#norad",
+    "#coldwar",
+    "#bunker",
+    "#history"
+  ],
+  "quellen": [
+    "NORAD: Cheyenne Mountain fact sheet",
+    "U.S. Space Force / Peterson-Schriever: Beyond the Blast Doors, 50 Years Later",
+    "Army Corps of Engineers history of Cheyenne Mountain construction"
+  ],
+  "story_frage": "America built a nuclear command center on giant springs."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "20261130-06_shamrock",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "They Copied Every Telegram",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "For 30 years, the NSA secretly read *Americans' telegrams.*",
+      "suche": [
+        "telegraph machine",
+        "old typewriter"
+      ]
+    },
+    {
+      "text": "It was called *Project SHAMROCK.*",
+      "suche": [
+        "old documents",
+        "dark office"
+      ]
+    },
+    {
+      "text": "It began right after *World War II,* in 1945.",
+      "suche": [
+        "old new york",
+        "vintage office"
+      ]
+    },
+    {
+      "text": "Three big carriers handed over international *telegram copies.*",
+      "suche": [
+        "telegram paper",
+        "phone switchboard"
+      ]
+    },
+    {
+      "text": "At its peak, *150,000 messages* a month were analyzed.",
+      "suche": [
+        "stack of papers",
+        "office desk"
+      ]
+    },
+    {
+      "text": "It stayed secret until a Senate panel, the *Church Committee,* in 1975.",
+      "suche": [
+        "us capitol",
+        "senate hall"
+      ]
+    },
+    {
+      "text": "The program was shut down in *1975.*",
+      "suche": [
+        "old documents",
+        "closing door"
+      ]
+    },
+    {
+      "text": "Congress later passed *FISA* in 1978 to limit spying.",
+      "suche": [
+        "us capitol",
+        "gavel"
+      ]
+    },
+    {
+      "text": "How much privacy would you trade for security?",
+      "suche": [
+        "city night",
+        "surveillance camera"
+      ]
+    }
+  ],
+  "caption": "Project SHAMROCK let the NSA and its predecessors read copies of international telegrams for decades, until the Church Committee exposed it in 1975. Where do you draw the line between safety and privacy? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#shamrock",
+    "#nsa",
+    "#churchcommittee",
+    "#surveillance",
+    "#declassified"
+  ],
+  "quellen": [
+    "U.S. Senate Church Committee, Final Report Book III / Vol. 5: The National Security Agency and Fourth Amendment Rights, 1975-76",
+    "CIA Studies in Intelligence: Unlucky SHAMROCK (L. Britt Snider)",
+    "PBS Frontline: Telecoms and surveillance history"
+  ],
+  "story_frage": "The NSA once secretly copied telegrams of ordinary Americans."
+}
