@@ -1,0 +1,40 @@
+name: Instagram-Karussell
+
+# Einmaliger Post der "Declassified Pyramid" (User-OK 01.12.2026): 02.12. 13:00 UTC = 14:00 deutsche Zeit.
+# Bilder liegen oeffentlich auf dem Stream-Server (tp-bilder, Port 8080, nur /opt/oeffentlich).
+on:
+  schedule:
+    - cron: "0 13 2 12 *"
+  workflow_dispatch:
+    inputs:
+      posten:
+        description: "Wirklich veroeffentlichen? (sonst nur Test)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  posten:
+    runs-on: ubuntu-24.04
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_BUSINESS_ID: "1910359486633208"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pyramide posten
+        run: |
+          B=http://46.224.210.119:8080/pyramide
+          TEST="--nur-test"
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.posten }}" = "true" ]; then TEST=""; fi
+          # nur einmal posten
+          if [ -z "$TEST" ] && [ -f karussell/pyramide_gepostet ]; then echo "schon gepostet"; exit 0; fi
+          python -u scripts/post_karussell.py karussell/pyramide_caption.txt \
+            $B/01_pyramide.jpg $B/02_level1.jpg $B/03_level2.jpg $B/04_level3.jpg $B/05_level4.jpg $B/06_level5.jpg $B/07_files.jpg $TEST
+          if [ -z "$TEST" ]; then
+            date -u > karussell/pyramide_gepostet
+            git config user.name "video-buero-bot"; git config user.email "bot@users.noreply.github.com"
+            git add karussell/pyramide_gepostet; git commit -m "Pyramide gepostet"; git pull --rebase; git push
+          fi
