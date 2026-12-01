@@ -117,7 +117,9 @@ jobs:
         run: |
           # 29.11.: IG-Reichweite eingebrochen (6 Reels/Tag bei 5 Followern = Spam-Signal) -> nur 3 Reels/Tag
           # zu US-Zeiten (13/17/21 UTC). Die anderen Läufe gehen nur auf YouTube (Folge zählt trotzdem als gepostet).
-          if [ "${{ github.event_name }}" = "schedule" ] && ! echo " 13 17 21 " | grep -q " $(date -u +%-H) "; then
+          # GitHub startet geplante Läufe oft 1-2 h später -> Zeitfenster statt exakter Stunde (ergibt ~3 Reels/Tag)
+          H=$(date -u +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" -lt 13 ]; then
             echo "Instagram-Pause in diesem Lauf (nur YouTube)."; exit 0
           fi
           python -u scripts/post_instagram.py out/*.mp4
@@ -141,7 +143,8 @@ jobs:
         run: |
           # Bis 01.12. 12:00 UTC laufen die von Hand eingeplanten 5 Videos -> erst danach automatisch
           if [ "$(date -u +%Y%m%d%H)" -lt 2026120112 ]; then echo "Paket läuft noch – kein Auto-TikTok."; exit 0; fi
-          if ! echo " 9 13 17 21 " | grep -q " $(date -u +%-H) "; then echo "Kein TikTok-Lauf um diese Uhrzeit."; exit 0; fi
+          # Zeitfenster statt exakter Stunde (GitHub verspätet geplante Läufe) -> ~4 TikToks/Tag, nachts keine
+          H=$(date -u +%-H); if [ "$H" -lt 9 ]; then echo "Nachts kein TikTok."; exit 0; fi
           python scripts/post_tiktok.py out/*.mp4
 
       - name: Folge als gepostet ablegen
