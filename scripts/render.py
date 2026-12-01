@@ -394,6 +394,13 @@ def episode(pfad):
         wavs, laengen, zeitplan, t = [], [], [], 0.0
         arten = [stimme(sauber(sz["text"]), sprache, os.path.join(tmp, f"s{i}.wav"), ep.get("tempo", 0.87), ep.get("stimme", "am_michael"))
                  for i, sz in enumerate(ep["szenen"])]
+        if sprache == "en" and "edge" in arten and len(set(arten)) > 1:
+            # Edge blockt GitHub-Server zeitweise: fehlende Szenen nach einer Minute nochmal mit Edge versuchen
+            print("  Edge fehlte bei", arten.count("kokoro"), "Szene(n) -> zweiter Durchgang in 60 s")
+            time.sleep(60)
+            for i, sz in enumerate(ep["szenen"]):
+                if arten[i] != "edge" and edge(sauber(sz["text"]), os.path.join(tmp, f"s{i}.wav")):
+                    arten[i] = "edge"
         if len(set(arten)) > 1:
             # Nie zwei Stimmen in einem Video: hat Edge bei einer Szene versagt, alles mit Kokoro sprechen
             print("  Gemischte Stimmen", arten, "-> alle Szenen mit Kokoro")
