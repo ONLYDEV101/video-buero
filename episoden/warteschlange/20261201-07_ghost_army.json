@@ -1,0 +1,85 @@
+{
+  "id": "20261201-07_ghost_army",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Army Made Of Rubber Tanks",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "America fooled the Nazis with *inflatable tanks.*",
+      "suche": [
+        "inflatable object",
+        "tank field"
+      ]
+    },
+    {
+      "text": "It was the *Ghost Army,* about 1,100 soldiers.",
+      "suche": [
+        "soldiers marching",
+        "army camp"
+      ]
+    },
+    {
+      "text": "Many were *artists,* sent to France in 1944.",
+      "suche": [
+        "painter studio",
+        "sketch drawing"
+      ]
+    },
+    {
+      "text": "They inflated fake *tanks,* jeeps and artillery.",
+      "suche": [
+        "air pump",
+        "army trucks"
+      ]
+    },
+    {
+      "text": "Speakers *blasted* recorded sounds of whole armies.",
+      "suche": [
+        "loudspeaker",
+        "truck convoy"
+      ]
+    },
+    {
+      "text": "They ran about *20* deceptions in Europe.",
+      "suche": [
+        "map europe",
+        "forest road"
+      ]
+    },
+    {
+      "text": "Their work stayed *classified* for decades, until 1996.",
+      "suche": [
+        "classified stamp",
+        "old documents"
+      ]
+    },
+    {
+      "text": "In 2022, Congress honored them with a *gold medal.*",
+      "suche": [
+        "gold medal",
+        "capitol building"
+      ]
+    },
+    {
+      "text": "Could a fake army fool anyone today?",
+      "suche": [
+        "night sky drones",
+        "empty field"
+      ]
+    }
+  ],
+  "caption": "The Ghost Army used rubber tanks and sound trucks to fool German forces. The story was secret until 1996. Could a fake army work today? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#ghostarmy",
+    "#ww2",
+    "#declassified",
+    "#militaryhistory",
+    "#history"
+  ],
+  "quellen": [
+    "National WWII Museum: The Ghost Army - Canvas and Camouflage",
+    "Ghost Army Congressional Gold Medal Act, signed February 2022"
+  ],
+  "story_frage": "The U.S. Army once fooled the Nazis with inflatable tanks."
+}

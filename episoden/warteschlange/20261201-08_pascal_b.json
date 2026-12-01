@@ -1,0 +1,86 @@
+{
+  "id": "20261201-08_pascal_b",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Manhole Cover In Space",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A nuclear test may have launched a *manhole cover* into space.",
+      "suche": [
+        "nuclear explosion",
+        "space earth"
+      ]
+    },
+    {
+      "text": "Nevada, *August 1957.* Test name: Pascal-B.",
+      "suche": [
+        "nevada desert",
+        "old documents"
+      ]
+    },
+    {
+      "text": "A bomb sat at the bottom of a *500-foot* shaft.",
+      "suche": [
+        "underground tunnel",
+        "drill rig"
+      ]
+    },
+    {
+      "text": "On top: a *heavy steel cap,* about 900 kilograms.",
+      "suche": [
+        "steel plate",
+        "welding sparks"
+      ]
+    },
+    {
+      "text": "A high-speed camera caught it in *one frame.*",
+      "suche": [
+        "film camera",
+        "film reel"
+      ]
+    },
+    {
+      "text": "A physicist estimated *5 times* Earth's escape velocity.",
+      "suche": [
+        "rocket launch",
+        "speed blur"
+      ]
+    },
+    {
+      "text": "The cap was *never found.*",
+      "suche": [
+        "empty desert",
+        "dust wind"
+      ]
+    },
+    {
+      "text": "Most scientists think it simply *vaporized* in the air.",
+      "suche": [
+        "fire sky",
+        "atmosphere from space"
+      ]
+    },
+    {
+      "text": "Do you think it left Earth?",
+      "suche": [
+        "stars space",
+        "night sky stars"
+      ]
+    }
+  ],
+  "caption": "In 1957 a steel cap on a Nevada nuclear test may have shot upward at insane speed. It was never found, and it probably burned up. Do you think it left Earth? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#nuclear",
+    "#coldwar",
+    "#plumbbob",
+    "#science",
+    "#history"
+  ],
+  "quellen": [
+    "Los Alamos physicist Robert Brownlee, interviews on Pascal-B (Operation Plumbbob, 27 August 1957)",
+    "Operation Plumbbob test series records, Nevada 1957",
+    "Gizmodo analysis: no, a nuclear explosion did not launch a manhole cover"
+  ],
+  "story_frage": "A 1957 nuclear test may have launched a steel cap into space."
+}

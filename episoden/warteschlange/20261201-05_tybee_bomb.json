@@ -1,0 +1,86 @@
+{
+  "id": "20261201-05_tybee_bomb",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Hydrogen Bomb Still Missing",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A U.S. hydrogen bomb is *still missing* off Georgia.",
+      "suche": [
+        "ocean waves coast",
+        "bomber jet"
+      ]
+    },
+    {
+      "text": "It was *February 1958.* A B-47 bomber collided with a fighter.",
+      "suche": [
+        "bomber aircraft",
+        "fighter jet"
+      ]
+    },
+    {
+      "text": "The pilot *dropped* the bomb to save the plane.",
+      "suche": [
+        "aircraft cockpit",
+        "jet landing"
+      ]
+    },
+    {
+      "text": "It was a *Mark 15,* weighing about 7,600 pounds.",
+      "suche": [
+        "metal casing",
+        "military hangar"
+      ]
+    },
+    {
+      "text": "It fell near *Tybee Island,* by Savannah.",
+      "suche": [
+        "savannah georgia coast",
+        "beach island"
+      ]
+    },
+    {
+      "text": "The Navy searched for weeks. In April it was declared *lost.*",
+      "suche": [
+        "navy diver",
+        "search boat sea"
+      ]
+    },
+    {
+      "text": "The Air Force says it had *no plutonium core.*",
+      "suche": [
+        "old documents",
+        "stack of files"
+      ]
+    },
+    {
+      "text": "A 2001 survey found it likely *buried* under silt.",
+      "suche": [
+        "sonar screen",
+        "muddy water"
+      ]
+    },
+    {
+      "text": "Should they ever dig it up? What do you think?",
+      "suche": [
+        "ocean horizon",
+        "dark water"
+      ]
+    }
+  ],
+  "caption": "In 1958 the Air Force lost a nuclear bomb off Georgia and never got it back. The official line is it's harmless. Should they dig it up? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#coldwar",
+    "#nuclear",
+    "#brokenarrow",
+    "#lostbomb",
+    "#history"
+  ],
+  "quellen": [
+    "U.S. Air Force: B-47/F-86 Aircraft Mishap Report, 5 February 1958 (archived at The Black Vault)",
+    "Center for Arms Control and Non-Proliferation: Fact Sheet - The Missing Tybee Bomb",
+    "U.S. Air Force 2001 assessment of the Tybee Island weapon"
+  ],
+  "story_frage": "The U.S. lost a Mark 15 hydrogen bomb off Georgia in 1958."
+}

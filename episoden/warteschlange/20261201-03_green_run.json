@@ -1,0 +1,86 @@
+{
+  "id": "20261201-03_green_run",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Secret Cloud Over Washington",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The U.S. *released* radiation on purpose. Nobody was told.",
+      "suche": [
+        "nuclear plant",
+        "radiation warning sign"
+      ]
+    },
+    {
+      "text": "It was called the *Green Run.*",
+      "suche": [
+        "old documents",
+        "green fields"
+      ]
+    },
+    {
+      "text": "It happened at *Hanford,* Washington, in December 1949.",
+      "suche": [
+        "industrial plant",
+        "river valley"
+      ]
+    },
+    {
+      "text": "Workers *switched off* the filters on a processing plant.",
+      "suche": [
+        "factory chimney",
+        "control panel"
+      ]
+    },
+    {
+      "text": "About *8,000 curies* of iodine-131 went into the air.",
+      "suche": [
+        "smoke sky",
+        "geiger counter"
+      ]
+    },
+    {
+      "text": "The goal: learn to *detect* Soviet plutonium production.",
+      "suche": [
+        "radar screen",
+        "map cold war"
+      ]
+    },
+    {
+      "text": "The public learned of it only in *1986.*",
+      "suche": [
+        "newspaper stack",
+        "declassified stamp"
+      ]
+    },
+    {
+      "text": "Records were released after citizen groups *demanded* them.",
+      "suche": [
+        "old documents",
+        "archive shelves"
+      ]
+    },
+    {
+      "text": "Should a government ever test this on its own people?",
+      "suche": [
+        "empty road desert",
+        "dark clouds"
+      ]
+    }
+  ],
+  "caption": "In 1949 the U.S. deliberately released radioactive iodine at Hanford to test spy detection. It stayed secret until 1986. Should a government ever do this? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#hanford",
+    "#declassified",
+    "#coldwar",
+    "#statesecret",
+    "#history"
+  ],
+  "quellen": [
+    "U.S. GAO fact sheet RCED-94-51FS on Hanford Green Run",
+    "Advisory Committee on Human Radiation Experiments Final Report, 1995 (Hanford chapter)",
+    "National Park Service: The Green Run"
+  ],
+  "story_frage": "In 1949 the U.S. deliberately released radiation at Hanford."
+}
