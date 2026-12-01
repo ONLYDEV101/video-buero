@@ -68,7 +68,7 @@ def edge(text, ziel, stimme_name="en-US-AndrewMultilingualNeural", rate="+8%"):
         import asyncio
         import edge_tts
         mp3 = ziel[:-4] + ".mp3"
-        for v in range(3):
+        for v in range(6):   # Edge liefert auf GitHub oft erst beim 2.-4. Versuch
             try:
                 asyncio.run(edge_tts.Communicate(text, stimme_name, rate=rate).save(mp3))
                 if os.path.getsize(mp3) > 1000:
@@ -76,7 +76,7 @@ def edge(text, ziel, stimme_name="en-US-AndrewMultilingualNeural", rate="+8%"):
                     return True
             except Exception as e:
                 print("  Edge Versuch", v + 1, "ging nicht:", str(e)[:120])
-                time.sleep(3 * (v + 1))
+                time.sleep(4 * (v + 1))
     except ImportError:
         pass
     return False
