@@ -325,6 +325,9 @@ def doku(pfad_json):
                     thumbnail(tb, os.path.join("out", f"{did}.jpg"), zeilen)
                     print("Thumbnail:", f)
                     break
+            else:   # keine Archivfotos -> Standbild aus dem Video (nach 20 % der Laufzeit)
+                thumbnail(ziel, os.path.join("out", f"{did}.jpg"), zeilen, sek=round(gesamt * .2, 1))
+                print("Thumbnail: Standbild aus dem Video")
         except Exception as e:
             print("Thumbnail ging nicht:", str(e)[:200])
         print(f"Fertig: {ziel} ({gesamt / 60:.1f} Min., {len(teile)} Einstellungen)")

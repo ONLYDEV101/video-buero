@@ -392,9 +392,16 @@ def episode(pfad):
         shutil.copytree(os.path.join(BASIS, "fonts"), os.path.join(tmp, "fonts"))
         # 1) Stimme je Szene
         wavs, laengen, zeitplan, t = [], [], [], 0.0
+        arten = [stimme(sauber(sz["text"]), sprache, os.path.join(tmp, f"s{i}.wav"), ep.get("tempo", 0.87), ep.get("stimme", "am_michael"))
+                 for i, sz in enumerate(ep["szenen"])]
+        if len(set(arten)) > 1:
+            # Nie zwei Stimmen in einem Video: hat Edge bei einer Szene versagt, alles mit Kokoro sprechen
+            print("  Gemischte Stimmen", arten, "-> alle Szenen mit Kokoro")
+            for i, sz in enumerate(ep["szenen"]):
+                kokoro(sauber(sz["text"]), sprache, os.path.join(tmp, f"s{i}.wav"), ep.get("stimme", "am_michael"), 1.0 / ep.get("tempo", 0.87))
+            arten = ["kokoro"] * len(arten)
         for i, sz in enumerate(ep["szenen"]):
-            wav = os.path.join(tmp, f"s{i}.wav")
-            art = stimme(sauber(sz["text"]), sprache, wav, ep.get("tempo", 0.87), ep.get("stimme", "am_michael"))
+            wav = os.path.join(tmp, f"s{i}.wav"); art = arten[i]
             sprech = dauer(wav)
             wavs.append(wav); laengen.append(sprech + PAUSE)
             zeitplan.append((t, sprech, sz["text"]))
