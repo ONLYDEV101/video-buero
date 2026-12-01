@@ -1,0 +1,901 @@
+{
+ "id": "doku_ftx_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "The Secret Code That Let A Crypto Empire Spend Its Customers' Money | Documentary",
+ "beschreibung": "In November 2022, customers of one of the world's biggest crypto exchanges pressed withdraw, and the money wasn't there. A jury later found that a secret setting in FTX's code let its sister firm Alameda Research borrow from customers almost without limit. How did a 32-billion-dollar darling of investors, celebrities and politicians hide an 8-billion-dollar hole?\n\nChapters:\n0:00 The button that stopped working\n0:55 The Wunderkind\n2:16 The Machine\n4:09 The Secret Door\n6:05 Six Days In November\n7:49 The Reckoning\n11:23 Who Is To Blame?\n12:26 What It Means For You\n14:36 Don't Miss Out\n\nSam Bankman-Fried was convicted on all seven counts in November 2023; the conviction and 25-year sentence were upheld on appeal in June 2026. He continues to deny that he committed fraud. His pardon application was reported as pending at the time of production. Other people named in this video are mentioned only in connection with their court-documented roles.",
+ "hashtags": [
+  "#FTX",
+  "#documentary",
+  "#crypto",
+  "#fraud",
+  "#SamBankmanFried"
+ ],
+ "quellen": [
+  "U.S. v. Samuel Bankman-Fried, S.D.N.Y.: jury verdict 2 November 2023; sentencing by Judge Lewis A. Kaplan, 28 March 2024 (reported by AP, Bloomberg, CNBC)",
+  "Trial testimony of Gary Wang (5-6 October 2023) and Caroline Ellison (10 October 2023), reported by Fortune, NPR, CBS News and Bloomberg Law",
+  "John J. Ray III, First Day Declaration, U.S. Bankruptcy Court for the District of Delaware, In re FTX Trading Ltd., 17 November 2022",
+  "CoinDesk, 'Divisions in Sam Bankman-Fried's Crypto Empire Blur on His Trading Titan Alameda's Balance Sheet', 2 November 2022",
+  "U.S. Court of Appeals for the Second Circuit, decision upholding conviction and sentence, 12 June 2026 (reported by Bloomberg Law, Al Jazeera, ABC News)",
+  "S.D.N.Y., order denying motion for a new trial, 28 April 2026 (reported by ABC News, The Block, Decrypt)",
+  "U.S. Bankruptcy Court, D. Del., confirmation of FTX Chapter 11 plan, 7 October 2024; FTX Recovery Trust distribution notices 2025-2026",
+  "U.S. Attorney's Office S.D.N.Y. filing on the campaign finance count, 27 July 2023; bail revocation, 11 August 2023 (reported by CNBC, NPR, PBS)",
+  "White House pardon of Changpeng Zhao, 23 October 2025 (AP/PBS, Axios); Zhao sentencing, W.D. Wash., 30 April 2024",
+  "CNBC, 'Sam Bankman-Fried files formal request for presidential pardon', 8 June 2026; The Block, FTX $32 billion valuation, January 2022"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay.",
+ "abschnitte": [
+  {
+   "text": "In the first week of November 2022, customers around the world opened the same app and pressed the same button. Withdraw. In just seventy two hours, around six billion dollars tried to leave one of the biggest crypto exchanges in the world. Then the button stopped working.",
+   "bilder": [
+    {
+     "suche": [
+      "smartphone app finger tapping screen",
+      "phone screen night"
+     ]
+    },
+    {
+     "karte": "$6 BILLION",
+     "unter": "withdrawn in 72 hours"
+    },
+    {
+     "suche": [
+      "loading screen error phone",
+      "person staring at phone night"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The exchange was called FTX. Ten months earlier, investors had valued it at thirty two billion dollars. Its founder, a thirty year old in shorts and a T-shirt, had testified before the United States Congress. Now, around eight billion dollars of customer money was missing.",
+   "bilder": [
+    {
+     "karte": "$32 BILLION",
+     "unter": "valuation, January 2022"
+    },
+    {
+     "suche": [
+      "young man t-shirt laptop office",
+      "startup office night"
+     ]
+    },
+    {
+     "karte": "$8 BILLION",
+     "unter": "customer money, gone"
+    }
+   ]
+  },
+  {
+   "text": "A jury would later decide that this was no accident. Hidden inside the company's software was a secret door. So who built it? Why did nobody see it? And could the same thing happen to the money in the app on your phone?",
+   "bilder": [
+    {
+     "suche": [
+      "computer code scrolling screen dark",
+      "programmer code monitor night"
+     ]
+    },
+    {
+     "suche": [
+      "dark corridor door light",
+      "hidden door"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Wunderkind"
+  },
+  {
+   "text": "Sam Bankman-Fried grew up in California, the son of two law professors at Stanford University. He studied physics at the Massachusetts Institute of Technology. There he was drawn to a movement called effective altruism. One idea in it was simple: earn as much money as you can, then give it away to do the most good.",
+   "bilder": [
+    {
+     "suche": [
+      "stanford university campus",
+      "university campus california"
+     ]
+    },
+    {
+     "suche": [
+      "mit massachusetts campus",
+      "physics lecture blackboard"
+     ]
+    },
+    {
+     "suche": [
+      "charity donation money",
+      "money in hands giving"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "After university, he joined Jane Street, a Wall Street trading firm famous for hiring maths prodigies. In 2017, he left to start his own trading company in a young and wild market. Cryptocurrency. He called it Alameda Research.",
+   "bilder": [
+    {
+     "suche": [
+      "trading floor screens",
+      "stock trader multiple monitors"
+     ]
+    },
+    {
+     "suche": [
+      "bitcoin coin closeup",
+      "cryptocurrency chart screen"
+     ]
+    },
+    {
+     "karte": "2017",
+     "unter": "Alameda Research is founded"
+    }
+   ]
+  },
+  {
+   "text": "Alameda made money from price gaps. For a while, a bitcoin could cost more in Asia than in America. A fast trader could buy cheap in one place and sell expensive in the other. It was a high risk business, but it made Bankman-Fried a known name in the crypto world.",
+   "bilder": [
+    {
+     "suche": [
+      "world map trading screens",
+      "tokyo night city lights"
+     ]
+    },
+    {
+     "suche": [
+      "crypto trading chart green",
+      "bitcoin price chart"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In May 2019, together with his college friend and programmer Gary Wang, he launched his own exchange. A marketplace where customers could deposit money and trade crypto around the clock. He called it FTX. Later, the company moved its headquarters from Hong Kong to the Bahamas.",
+   "bilder": [
+    {
+     "karte": "MAY 2019",
+     "unter": "FTX launches"
+    },
+    {
+     "suche": [
+      "hong kong skyline night",
+      "hong kong harbour"
+     ]
+    },
+    {
+     "suche": [
+      "bahamas nassau aerial",
+      "caribbean island resort aerial"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "The Machine"
+  },
+  {
+   "text": "FTX grew at a speed that is hard to believe. Within about two years, it was one of the largest crypto exchanges on the planet. In January 2022, it raised four hundred million dollars from investors including SoftBank and Temasek, Singapore's state investment company. The new valuation: thirty two billion dollars.",
+   "bilder": [
+    {
+     "suche": [
+      "business people handshake deal",
+      "venture capital meeting boardroom"
+     ]
+    },
+    {
+     "karte": "$32 BILLION",
+     "unter": "January 2022 · Series C"
+    },
+    {
+     "suche": [
+      "singapore skyline marina bay",
+      "financial district skyscrapers"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And FTX spent money like a company that expected to live forever. It agreed to pay one hundred and thirty five million dollars over nineteen years for the naming rights to the arena of the Miami Heat basketball team.",
+   "bilder": [
+    {
+     "suche": [
+      "basketball arena crowd lights",
+      "miami downtown night"
+     ]
+    },
+    {
+     "karte": "$135 MILLION",
+     "unter": "19-year arena naming deal, Miami"
+    }
+   ]
+  },
+  {
+   "text": "It bought a Super Bowl commercial with the comedian Larry David, who played a man in history rejecting every great invention, from the wheel to the light bulb. The message at the end was aimed at anyone still hesitating about crypto. Don't miss out.",
+   "bilder": [
+    {
+     "suche": [
+      "american football stadium night",
+      "super bowl crowd"
+     ]
+    },
+    {
+     "suche": [
+      "television commercial living room tv",
+      "family watching tv"
+     ]
+    },
+    {
+     "karte": "DON'T MISS OUT",
+     "unter": "FTX Super Bowl ad, 2022"
+    }
+   ]
+  },
+  {
+   "text": "Bankman-Fried became the friendly face of crypto. He gave interviews in shorts, was famous for sleeping on a beanbag in the office, and testified before the United States Congress in December 2021. He talked about rules, about protecting customers. Politicians in Washington listened.",
+   "bilder": [
+    {
+     "suche": [
+      "beanbag chair office",
+      "messy startup office desk"
+     ]
+    },
+    {
+     "suche": [
+      "us capitol building washington",
+      "congress hearing room"
+     ]
+    },
+    {
+     "karte": "DECEMBER 2021",
+     "unter": "testimony before Congress"
+    }
+   ]
+  },
+  {
+   "text": "He also gave money to politics. Lots of it, and to both parties. Prosecutors later alleged that some donations were made in other people's names. That charge was dropped before trial, because the Bahamas had not agreed to extradite him on it. No jury ever ruled on it.",
+   "bilder": [
+    {
+     "suche": [
+      "political campaign rally flags",
+      "election campaign signs"
+     ]
+    },
+    {
+     "suche": [
+      "washington dc monument",
+      "capitol hill street"
+     ]
+    },
+    {
+     "karte": "CHARGE DROPPED",
+     "unter": "extradition treaty with the Bahamas"
+    }
+   ]
+  },
+  {
+   "text": "To his fans, he was proof that crypto had grown up. A billionaire genius who wanted to give his fortune away. But behind the image stood a second company. And the line between the two was much thinner than anyone outside knew.",
+   "bilder": [
+    {
+     "suche": [
+      "man silhouette window city night",
+      "businessman shadow office"
+     ]
+    },
+    {
+     "suche": [
+      "two office buildings",
+      "glass office tower"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The Secret Door"
+  },
+  {
+   "text": "Remember Alameda Research, the trading firm? It was still owned by Bankman-Fried. And it traded on FTX, his own exchange. Picture a casino owner who also gambles at his own tables. Now picture that he can also reach into the cashier's drawer.",
+   "bilder": [
+    {
+     "suche": [
+      "casino table chips",
+      "roulette wheel spinning"
+     ]
+    },
+    {
+     "suche": [
+      "cash register drawer money",
+      "cashier counting cash"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At the trial, Gary Wang, the co-founder and chief technology officer, explained what had been built into the code. In 2019, he testified, Bankman-Fried told him and the engineering director Nishad Singh to add a special setting for Alameda's account. It was called allow negative.",
+   "bilder": [
+    {
+     "suche": [
+      "programmer typing code dark",
+      "computer code screen green"
+     ]
+    },
+    {
+     "karte": "\"ALLOW NEGATIVE\"",
+     "unter": "a secret setting for one account"
+    },
+    {
+     "suche": [
+      "courtroom sketch",
+      "federal courthouse new york"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Every normal customer needed money in their account to trade. Alameda did not. Its balance could go below zero. No other customer had a credit line of more than one billion dollars. Alameda's limit was raised again and again. In the end, Wang testified, it stood at sixty five billion dollars.",
+   "bilder": [
+    {
+     "suche": [
+      "bank account balance screen",
+      "spreadsheet numbers screen"
+     ]
+    },
+    {
+     "karte": "$65 BILLION",
+     "unter": "Alameda's credit line on FTX"
+    },
+    {
+     "suche": [
+      "red numbers screen",
+      "financial data screen dark"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Where did that money come from? From customers. When people deposited dollars with FTX, a large part of it, according to the evidence at trial, was sent to bank accounts controlled by Alameda. On their screens, customers still saw their balance. But much of the money was already gone.",
+   "bilder": [
+    {
+     "suche": [
+      "wire transfer bank",
+      "online banking laptop"
+     ]
+    },
+    {
+     "suche": [
+      "phone banking app balance",
+      "man checking phone app"
+     ]
+    },
+    {
+     "karte": "WHERE IS IT?",
+     "unter": "customer money moved to Alameda"
+    }
+   ]
+  },
+  {
+   "text": "Caroline Ellison, the head of Alameda and Bankman-Fried's former girlfriend, told the jury that Alameda took several billion dollars of FTX customer money. She testified that she also sent lenders balance sheets that hid the risks, and that she did it on his instructions.",
+   "bilder": [
+    {
+     "suche": [
+      "woman office documents",
+      "balance sheet paper desk"
+     ]
+    },
+    {
+     "zitat": "He directed me to commit these crimes.",
+     "quelle": "Caroline Ellison, testimony in court, 10 October 2023"
+    }
+   ]
+  },
+  {
+   "text": "Then, in 2022, the crypto market crashed. Prices fell, crypto lenders went bankrupt, and Alameda's own lenders wanted their money back. According to Ellison, it was repaid largely with customer money from FTX. The hole grew deeper. And still, from the outside, everything looked fine.",
+   "bilder": [
+    {
+     "suche": [
+      "crypto crash red chart",
+      "bitcoin falling chart"
+     ]
+    },
+    {
+     "karte": "2022",
+     "unter": "the crypto crash"
+    },
+    {
+     "suche": [
+      "glass office calm",
+      "modern office lobby"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "Six Days In November"
+  },
+  {
+   "text": "On the second of November 2022, the crypto news site CoinDesk published a leaked balance sheet of Alameda Research. Of around fourteen point six billion dollars in assets, almost six billion were in FTT. A token that FTX itself had created. Think about what that means. The trading firm's fortune rested largely on a coin printed by its sister company. If trust in that coin fell, both companies could fall together.",
+   "bilder": [
+    {
+     "suche": [
+      "news website laptop",
+      "journalist reading screen"
+     ]
+    },
+    {
+     "karte": "$14.6 BILLION",
+     "unter": "Alameda's assets"
+    },
+    {
+     "karte": "≈ $6 BILLION",
+     "unter": "in FTX's own token, FTT"
+    }
+   ]
+  },
+  {
+   "text": "On the sixth of November, the head of the world's biggest crypto exchange made his move. Changpeng Zhao of Binance announced that Binance would sell its FTT tokens. Binance had received them when it sold its stake in FTX in 2021. Many customers read it as a warning.",
+   "bilder": [
+    {
+     "suche": [
+      "phone social media scrolling",
+      "man reading phone shocked"
+     ]
+    },
+    {
+     "karte": "6 NOVEMBER 2022",
+     "unter": "Binance: we will sell our FTT"
+    }
+   ]
+  },
+  {
+   "text": "The bank run began. In seventy two hours, customers tried to withdraw around six billion dollars. Bankman-Fried posted on Twitter that FTX was fine. He later deleted it. On the eighth of November, FTX stopped processing most withdrawals.",
+   "bilder": [
+    {
+     "suche": [
+      "people queue bank",
+      "crowd waiting line"
+     ]
+    },
+    {
+     "zitat": "FTX is fine. Assets are fine.",
+     "quelle": "Sam Bankman-Fried on Twitter, 7 November 2022 (later deleted)"
+    },
+    {
+     "karte": "8 NOVEMBER",
+     "unter": "withdrawals halted"
+    }
+   ]
+  },
+  {
+   "text": "That same day, Binance said it would take over FTX. One day later, after looking at the books, it walked away. On the eleventh of November 2022, FTX, Alameda and around one hundred and thirty related companies filed for bankruptcy in the United States. Bankman-Fried resigned as chief executive.",
+   "bilder": [
+    {
+     "suche": [
+      "business documents shredder",
+      "signing documents pen"
+     ]
+    },
+    {
+     "karte": "11 NOVEMBER 2022",
+     "unter": "bankruptcy · about 130 companies"
+    },
+    {
+     "suche": [
+      "empty office chairs",
+      "abandoned office night"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In nine days, a company valued at thirty two billion dollars that same year had collapsed. More than a million customers and other creditors were left waiting for their money. And nobody yet knew how big the hole really was.",
+   "bilder": [
+    {
+     "suche": [
+      "stock market crash screen",
+      "red ticker falling"
+     ]
+    },
+    {
+     "suche": [
+      "worried man looking at laptop night",
+      "person head in hands desk"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Reckoning"
+  },
+  {
+   "text": "To take over the wreckage, FTX appointed John J. Ray the third, a veteran restructuring expert who had once overseen the clean-up of Enron after its collapse. Few people alive had seen more corporate disasters. Within a week, he filed a sworn statement with the bankruptcy court in Delaware.",
+   "bilder": [
+    {
+     "suche": [
+      "lawyer office files",
+      "courthouse steps"
+     ]
+    },
+    {
+     "suche": [
+      "old documents boxes",
+      "file archive boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "What he found shocked even him. He could not put together a complete list of the company's employees. Expenses had been requested in a chat and approved with emojis. He had no confidence in the balance sheets of FTX or Alameda.",
+   "bilder": [
+    {
+     "zitat": "Never in my career have I seen such a complete failure of corporate controls and such a complete absence of trustworthy financial information as occurred here.",
+     "quelle": "John J. Ray III, declaration to the U.S. Bankruptcy Court in Delaware, 17 November 2022"
+    },
+    {
+     "suche": [
+      "chat app emoji phone",
+      "messaging app screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In December 2022, Bankman-Fried was arrested in the Bahamas at the request of the United States and extradited to New York. He was released on a bond of two hundred and fifty million dollars and lived under strict conditions at his parents' home in California.",
+   "bilder": [
+    {
+     "suche": [
+      "police car lights night",
+      "handcuffs"
+     ]
+    },
+    {
+     "suche": [
+      "airplane landing new york",
+      "new york skyline"
+     ]
+    },
+    {
+     "karte": "$250 MILLION",
+     "unter": "bond"
+    }
+   ]
+  },
+  {
+   "text": "Three members of his inner circle, Caroline Ellison, Gary Wang and Nishad Singh, pleaded guilty and agreed to cooperate with prosecutors. Bankman-Fried did not. He admitted that mistakes had been made, but he denied committing fraud.",
+   "bilder": [
+    {
+     "suche": [
+      "lawyers walking courthouse",
+      "new york courthouse"
+     ]
+    },
+    {
+     "karte": "3 GUILTY PLEAS",
+     "unter": "Ellison · Wang · Singh"
+    }
+   ]
+  },
+  {
+   "text": "In August 2023, the judge revoked his bail. He found probable cause that Bankman-Fried had tried to tamper with witnesses, among other things by showing private writings of Caroline Ellison to a reporter from the New York Times. He went to jail before his trial even began.",
+   "bilder": [
+    {
+     "suche": [
+      "prison cell door",
+      "jail bars"
+     ]
+    },
+    {
+     "karte": "AUGUST 2023",
+     "unter": "bail revoked"
+    }
+   ]
+  },
+  {
+   "text": "The trial began in October 2023 in federal court in Manhattan, before Judge Lewis Kaplan. For weeks, his former friends and colleagues testified against him. Then Bankman-Fried did something risky. He took the stand himself.",
+   "bilder": [
+    {
+     "suche": [
+      "manhattan federal courthouse",
+      "courtroom empty"
+     ]
+    },
+    {
+     "suche": [
+      "judge gavel",
+      "court witness stand"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Under cross-examination by the prosecutor Danielle Sassoon, he said again and again that he could not recall. Reporters in the courtroom concluded that it did not go well for him. Was it the last chance he had to explain himself, or the moment he lost the jury?",
+   "bilder": [
+    {
+     "suche": [
+      "courtroom wooden benches",
+      "lawyer speaking courtroom"
+     ]
+    },
+    {
+     "karte": "\"I DON'T RECALL\"",
+     "unter": "again and again"
+    }
+   ]
+  },
+  {
+   "text": "On the second of November 2023, almost exactly one year after the CoinDesk article, the jury needed only a few hours. Guilty, on all seven counts. Fraud and conspiracy.",
+   "bilder": [
+    {
+     "karte": "GUILTY",
+     "unter": "all seven counts · 2 November 2023"
+    },
+    {
+     "suche": [
+      "courthouse exterior new york",
+      "press cameras outside courthouse"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the twenty eighth of March 2024, Judge Kaplan sentenced him to twenty five years in prison and ordered him to forfeit eleven billion dollars. The judge put the losses at about eight billion dollars for customers, one point seven billion for investors and one point three billion for lenders.",
+   "bilder": [
+    {
+     "karte": "25 YEARS",
+     "unter": "sentence, 28 March 2024"
+    },
+    {
+     "zitat": "There is a risk that this man will be in position to do something very bad in the future.",
+     "quelle": "Judge Lewis Kaplan, sentencing, 28 March 2024"
+    },
+    {
+     "karte": "$11 BILLION",
+     "unter": "forfeiture order"
+    }
+   ]
+  },
+  {
+   "text": "Bankman-Fried appealed. His lawyers argued that the jury had only seen half the picture, because he had not been allowed to show that FTX had enough assets to pay everyone back. In April 2026, Judge Kaplan rejected a request for a new trial and called the claims of government threats against witnesses wildly conspiratorial.",
+   "bilder": [
+    {
+     "suche": [
+      "legal documents stack",
+      "lawyer reading papers"
+     ]
+    },
+    {
+     "karte": "APRIL 2026",
+     "unter": "new trial denied"
+    }
+   ]
+  },
+  {
+   "text": "On the twelfth of June 2026, a federal appeals court in New York upheld the conviction and the twenty five year sentence. Whether assets later rose in value, the court said, does not change whether a fraud took place.",
+   "bilder": [
+    {
+     "suche": [
+      "appeals court building columns",
+      "courthouse columns"
+     ]
+    },
+    {
+     "karte": "12 JUNE 2026",
+     "unter": "conviction upheld on appeal"
+    }
+   ]
+  },
+  {
+   "text": "The others received far shorter sentences. Caroline Ellison was sentenced to two years in prison. Ryan Salame, another former FTX executive, received seven and a half years. Gary Wang and Nishad Singh, who cooperated closely with prosecutors, were sentenced to time served.",
+   "bilder": [
+    {
+     "suche": [
+      "prison fence",
+      "federal prison building"
+     ]
+    },
+    {
+     "karte": "2 YEARS · 7.5 YEARS",
+     "unter": "Ellison · Salame"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Who Is To Blame?"
+  },
+  {
+   "text": "So who is responsible? For Bankman-Fried, the courts have given a clear answer. But was he the only one who failed? Some of the most famous investors in the world put money into FTX. Did anyone ask who controlled the customer money? Did anyone check whether a trading firm could secretly borrow from the exchange?",
+   "bilder": [
+    {
+     "suche": [
+      "investors meeting boardroom",
+      "venture capital office"
+     ]
+    },
+    {
+     "karte": "WHO CHECKED?",
+     "unter": "investors · auditors · regulators"
+    }
+   ]
+  },
+  {
+   "text": "Celebrities were paid to promote the exchange to millions of fans. Politicians accepted his donations and his ideas on how crypto should be regulated. Auditors signed off on financial statements. And FTX itself sat in the Bahamas, largely outside the reach of American supervisors.",
+   "bilder": [
+    {
+     "suche": [
+      "celebrity red carpet cameras",
+      "paparazzi flash"
+     ]
+    },
+    {
+     "suche": [
+      "nassau bahamas harbor",
+      "bahamas aerial coast"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Here is the uncomfortable question. When a young billionaire says all the right things, wears the right clothes and promises to give his money to good causes, do we stop asking questions? Is it simply easier to believe in a genius than to read a balance sheet?",
+   "bilder": [
+    {
+     "suche": [
+      "crowd applauding speaker",
+      "audience clapping conference"
+     ]
+    },
+    {
+     "suche": [
+      "magnifying glass documents",
+      "reading financial report"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "Now comes the twist. In October 2024, a bankruptcy judge approved a plan to repay FTX customers. Most of them were promised around one hundred and nineteen percent of their claims. On paper, more than they lost. Since February 2025, billions of dollars have been paid out in several rounds.",
+   "bilder": [
+    {
+     "karte": "119%",
+     "unter": "of claims, on paper"
+    },
+    {
+     "suche": [
+      "money transfer bank",
+      "dollar bills counting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But there is a catch. The claims were valued in dollars, at the prices of November 2022, when crypto was near its lowest point. Bitcoin then cost around seventeen thousand dollars. It has since traded far higher. So a customer who had one bitcoin on FTX got back the dollar value from 2022, plus a bit of interest. Not the bitcoin.",
+   "bilder": [
+    {
+     "suche": [
+      "bitcoin price chart rising",
+      "crypto chart green rising"
+     ]
+    },
+    {
+     "karte": "≈ $17,000",
+     "unter": "bitcoin price at the bankruptcy"
+    },
+    {
+     "suche": [
+      "disappointed man laptop",
+      "man reading letter frustrated"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Some customers say they were robbed twice. Once by the fraud. And once by a bankruptcy that paid them in old prices while the market recovered. Is that fair? Or is getting your money back at all already a small miracle?",
+   "bilder": [
+    {
+     "suche": [
+      "angry man phone",
+      "frustrated woman laptop"
+     ]
+    },
+    {
+     "karte": "ROBBED TWICE?",
+     "unter": "the customers' complaint"
+    }
+   ]
+  },
+  {
+   "text": "And the man at the centre? Bankman-Fried has applied to President Donald Trump for a pardon. In January 2026, Trump told the New York Times he had no plans to pardon him. According to the latest reports we could find, the application was still pending.",
+   "bilder": [
+    {
+     "suche": [
+      "white house exterior",
+      "washington white house"
+     ]
+    },
+    {
+     "karte": "PARDON?",
+     "unter": "application pending"
+    }
+   ]
+  },
+  {
+   "text": "But in October 2025, Trump did pardon Changpeng Zhao, the Binance founder, who had pleaded guilty to failing to maintain an effective anti money laundering programme and served four months in prison. The same man whose announcement started the run on FTX.",
+   "bilder": [
+    {
+     "suche": [
+      "presidential document signing pen",
+      "official document signature"
+     ]
+    },
+    {
+     "karte": "OCTOBER 2025",
+     "unter": "Binance founder pardoned"
+    }
+   ]
+  },
+  {
+   "text": "What does all this mean for you? When you keep money on an exchange or in an app, you do not always own what you see on the screen. You own a promise. And a promise is only as good as the people who keep the books. So ask who holds your money. Ask who checks them. And ask yourself what would happen if everyone pressed withdraw on the same day.",
+   "bilder": [
+    {
+     "suche": [
+      "phone banking app",
+      "smartphone finance app"
+     ]
+    },
+    {
+     "suche": [
+      "contract signature closeup",
+      "fine print document"
+     ]
+    },
+    {
+     "suche": [
+      "finger pressing button phone",
+      "atm cash withdrawal"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Epilogue",
+   "untertitel": "Don't Miss Out"
+  },
+  {
+   "text": "Four years after the collapse, crypto is back. New exchanges, new stars, new promises. And the industry is courting politicians in Washington once again. Sam Bankman-Fried sits in a federal prison. He still argues that FTX was never truly broke. The courts have rejected that argument.",
+   "bilder": [
+    {
+     "suche": [
+      "bitcoin atm city",
+      "crypto conference crowd"
+     ]
+    },
+    {
+     "suche": [
+      "prison exterior fence",
+      "barbed wire fence"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So here is my question to you. Was FTX one man's fraud, or a whole system that wanted to believe? And should someone convicted of taking eight billion dollars from his customers ever be pardoned? Tell me in the comments. And if you want more stories like this, subscribe.",
+   "bilder": [
+    {
+     "karte": "FRAUD OR SYSTEM?",
+     "unter": "tell us in the comments"
+    },
+    {
+     "suche": [
+      "city lights night aerial",
+      "night city timelapse"
+     ]
+    }
+   ]
+  }
+ ]
+}
