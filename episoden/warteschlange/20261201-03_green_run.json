@@ -10,21 +10,42 @@
       "suche": [
         "nuclear plant",
         "radiation warning sign"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hanford purex facility.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was called the *Green Run.*",
       "suche": [
         "old documents",
         "green fields"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hanford N Reactor adjusted.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It happened at *Hanford,* Washington, in December 1949.",
       "suche": [
         "industrial plant",
         "river valley"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hanford Site map.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Workers *switched off* the filters on a processing plant.",
@@ -38,7 +59,14 @@
       "suche": [
         "smoke sky",
         "geiger counter"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Map of Hanford Site.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The goal: learn to *detect* Soviet plutonium production.",
@@ -52,14 +80,28 @@
       "suche": [
         "newspaper stack",
         "declassified stamp"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:HanfordContamination.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Records were released after citizen groups *demanded* them.",
       "suche": [
         "old documents",
         "archive shelves"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hanford site tank interior.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Should a government ever test this on its own people?",
@@ -69,7 +111,7 @@
       ]
     }
   ],
-  "caption": "In 1949 the U.S. deliberately released radioactive iodine at Hanford to test spy detection. It stayed secret until 1986. Should a government ever do this? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "In 1949 the U.S. deliberately released radioactive iodine at Hanford to test spy detection. It stayed secret until 1986. Should a government ever do this? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#hanford",
     "#declassified",
@@ -82,5 +124,9 @@
     "Advisory Committee on Human Radiation Experiments Final Report, 1995 (Hanford chapter)",
     "National Park Service: The Green Run"
   ],
-  "story_frage": "In 1949 the U.S. deliberately released radiation at Hanford."
+  "story_frage": "In 1949 the U.S. deliberately released radiation at Hanford.",
+  "archiv_begriffe": [
+    "Hanford Site",
+    "Hanford B Reactor"
+  ]
 }

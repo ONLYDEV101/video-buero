@@ -10,7 +10,14 @@
       "suche": [
         "arctic ice ship",
         "frozen sea"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Baychimo.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was the *SS Baychimo,* a cargo ship.",
@@ -69,7 +76,7 @@
       ]
     }
   ],
-  "caption": "A ship abandoned in 1931 kept turning up in the Arctic for nearly four decades. Its fate is still unknown. What's your theory? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "A ship abandoned in 1931 kept turning up in the Arctic for nearly four decades. Its fate is still unknown. What's your theory? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#mystery",
     "#ghostship",
@@ -81,5 +88,9 @@
     "Manitoba Museum: SS Baychimo (HBC ship, abandoned 1931)",
     "Alaska Dispatch News / ADN, The mysterious fate of the Baychimo, 2023"
   ],
-  "story_frage": "A ship abandoned in 1931 was still sighted in 1969."
+  "story_frage": "A ship abandoned in 1931 was still sighted in 1969.",
+  "archiv_begriffe": [
+    "SS Baychimo",
+    "Hudson's Bay Company ship arctic ice"
+  ]
 }

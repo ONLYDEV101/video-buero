@@ -10,21 +10,42 @@
       "suche": [
         "submarine underwater",
         "navy warship"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:U.S. naval officers on the conning tower of the captured German submarine U-505, in June 1944 (NH 10585).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *U-505,* taken in June *1944.*",
       "suche": [
         "submarine periscope",
         "ocean waves"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Captured German submarine U-505 lies near USS Guadalcanal (CVE-60) on 4 June 1944 (80-G-49170).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Navy ships cornered it off *West Africa.*",
       "suche": [
         "destroyer ship",
         "africa coast"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Captain Daniel V. Gallery, USN, on the bridge of the captured German submarine U-505 on 4 June 1944 (80-G-49176).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The crew abandoned ship. *58* men were pulled from the sea.",
@@ -38,7 +59,14 @@
       "suche": [
         "submarine hatch",
         "engine room"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Grumman TBM Avenger of VC-8 flies over the captured German submarine U-505, 4 June 1944 (80-G-49168).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Aboard: *codebooks* and Enigma machines.",
@@ -52,14 +80,28 @@
       "suche": [
         "ship towing",
         "bermuda beach"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:U.S. Navy salvage crew working to save the captured German submarine U-505, 4 June 1944 (80-G-324313).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The world was told only in *May 1945.*",
       "suche": [
         "old newspaper",
         "radio vintage"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:USS Guadalcanal (CVE-60) tows the captured German submarine U-505 in the Atlantic Ocean on 4 June 1944.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "What secret would you have hidden from the Nazis?",
@@ -69,7 +111,7 @@
       ]
     }
   ],
-  "caption": "The U.S. captured a German submarine and kept it secret for nearly a year so Germany wouldn't change its codes. What secret would you have kept? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "The U.S. captured a German submarine and kept it secret for nearly a year so Germany wouldn't change its codes. What secret would you have kept? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#ww2",
     "#uboat",
@@ -81,5 +123,9 @@
     "U.S. Naval History and Heritage Command: Defeating the Sharks, The Capture of U-505",
     "Museum of Science and Industry, Chicago: U-505 exhibit"
   ],
-  "story_frage": "The U.S. Navy captured a German U-boat in 1944 and hid it for a year."
+  "story_frage": "The U.S. Navy captured a German U-boat in 1944 and hid it for a year.",
+  "archiv_begriffe": [
+    "U-505 capture",
+    "U-505 submarine"
+  ]
 }

@@ -10,42 +10,84 @@
       "suche": [
         "cargo plane flying",
         "parachute in sky"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:C-119J satellite catching gear.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The public was told it was *space research.*",
       "suche": [
         "rocket launch",
         "space capsule"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Satellite image of Singapore (Corona, KH-4, mission 9053) - 19630401.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The program was called *Discoverer.* Its real name was Corona.",
       "suche": [
         "rocket launch pad",
         "old documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Jiuquan Satellite Launch Center imaged by a KH-4 on 1961-08-30 - DS009023006DV115.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "On *19 August 1960,* a C-119 plane snagged a capsule.",
       "suche": [
         "cargo plane flying",
         "parachute descending"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Lop Nur Test Base image by KH-4 Corona on 1964-10-08 DS1011-1038DF069.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It carried film shot from orbit above the *Soviet Union.*",
       "suche": [
         "earth from orbit",
         "aerial map view"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Baikonur Cosmodrome imaged by a KH-4A on 1965-08-23 - DS1023-2102DF024 - 51830148908.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In 1995, about *850,000* images were declassified.",
       "suche": [
         "stack of photographs",
         "archive shelves"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Lop Nur Test Base image by KH-4 Corona on 1964-10-20 DS1012-1038DF135.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "What other *secret programs* hide in plain sight?",
@@ -55,7 +97,7 @@
       ]
     }
   ],
-  "caption": "The U.S. hid its first spy satellite program behind a space-science cover story. Planes caught the film capsules in mid-air, and the images stayed classified until 1995. What other programs are hidden in plain sight? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "The U.S. hid its first spy satellite program behind a space-science cover story. Planes caught the film capsules in mid-air, and the images stayed classified until 1995. What other programs are hidden in plain sight? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#coldwar",
     "#spysatellite",
@@ -68,5 +110,9 @@
     "CIA Center for the Study of Intelligence: Corona and Discoverer XIV recovery, 19 August 1960",
     "Christian Science Monitor, 24 May 1995: CIA release of Corona imagery (about 850,000 images, 1960-1972)"
   ],
-  "story_frage": "The U.S. caught spy satellite film in mid-air in 1960."
+  "story_frage": "The U.S. caught spy satellite film in mid-air in 1960.",
+  "archiv_begriffe": [
+    "Corona film capsule recovery",
+    "Corona KH-4 satellite"
+  ]
 }

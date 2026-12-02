@@ -10,42 +10,84 @@
       "suche": [
         "tropical coast",
         "spy plane"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Cuban missiles.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The real number was over *40,000.*",
       "suche": [
         "soldiers marching",
         "military ships"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:LeMay Cuban Missile Crisis.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *October 1962.*",
       "suche": [
         "cargo ship ocean",
         "calendar"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The operation was code-named *Anadyr,* after a Siberian river.",
       "suche": [
         "siberia snow",
         "cold river"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Cuban missiles alt.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Troops were told it was a *northern exercise.*",
       "suche": [
         "snow soldiers",
         "winter military"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:History told by its witnesses, Marines, civilians remember Cuban Missle Crisis 121024-M-AF823-030.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Many *didn't know* where they were going.",
       "suche": [
         "ship at night",
         "cargo ship port"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Kennedy presents AFOUA to 363 TRW.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Could a secret that big *happen today?*",
@@ -55,7 +97,7 @@
       ]
     }
   ],
-  "caption": "In 1962 the CIA believed there were up to 8,000 Soviet troops in Cuba. There were over 40,000, moved in under a cover story. Could that happen today? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "In 1962 the CIA believed there were up to 8,000 Soviet troops in Cuba. There were over 40,000, moved in under a cover story. Could that happen today? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#coldwar",
     "#cubanmissilecrisis",
@@ -68,5 +110,9 @@
     "National Security Archive (GWU): Cuban Missile Crisis documents, NSAEBB 449",
     "Russian-archive accounts of Operation Anadyr (Cold War International History Project)"
   ],
-  "story_frage": "The Soviets hid 40,000 troops in Cuba under a Siberian code name."
+  "story_frage": "The Soviets hid 40,000 troops in Cuba under a Siberian code name.",
+  "archiv_begriffe": [
+    "Cuban Missile Crisis reconnaissance photograph",
+    "San Cristobal missile site 1962"
+  ]
 }

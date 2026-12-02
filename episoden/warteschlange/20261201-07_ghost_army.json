@@ -10,14 +10,28 @@
       "suche": [
         "inflatable object",
         "tank field"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Ghost Army Medal.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was the *Ghost Army,* about 1,100 soldiers.",
       "suche": [
         "soldiers marching",
         "army camp"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Ghost Army dummy tank, International Spy Museum.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Many were *artists,* sent to France in 1944.",
@@ -69,7 +83,7 @@
       ]
     }
   ],
-  "caption": "The Ghost Army used rubber tanks and sound trucks to fool German forces. The story was secret until 1996. Could a fake army work today? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "The Ghost Army used rubber tanks and sound trucks to fool German forces. The story was secret until 1996. Could a fake army work today? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#ghostarmy",
     "#ww2",
@@ -81,5 +95,9 @@
     "National WWII Museum: The Ghost Army - Canvas and Camouflage",
     "Ghost Army Congressional Gold Medal Act, signed February 2022"
   ],
-  "story_frage": "The U.S. Army once fooled the Nazis with inflatable tanks."
+  "story_frage": "The U.S. Army once fooled the Nazis with inflatable tanks.",
+  "archiv_begriffe": [
+    "Ghost Army inflatable tank",
+    "Ghost Army"
+  ]
 }

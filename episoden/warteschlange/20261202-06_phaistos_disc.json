@@ -10,14 +10,28 @@
       "suche": [
         "clay tablet",
         "ancient artifact"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Phaistos Disc — Side A.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "An archaeologist found it on *3 July 1908.*",
       "suche": [
         "archaeological dig",
         "ancient ruins"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Phaistos Disc — Side B.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It came from the Minoan palace of *Phaistos.*",
@@ -55,7 +69,7 @@
       ]
     }
   ],
-  "caption": "A small clay disc found on Crete in 1908 has resisted every decipherment attempt. What do you think it says, if anything? Send this to someone who loves ancient mysteries. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "A small clay disc found on Crete in 1908 has resisted every decipherment attempt. What do you think it says, if anything? Send this to someone who loves ancient mysteries. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#unsolvedmystery",
     "#ancienthistory",
@@ -68,5 +82,8 @@
     "National Geographic: 'This ancient script has remained unsolved for over a century'",
     "Nature 453, 990 (2008): Phaistos Disc"
   ],
-  "story_frage": "The Phaistos Disc was found in 1908 and is still undeciphered."
+  "story_frage": "The Phaistos Disc was found in 1908 and is still undeciphered.",
+  "archiv_begriffe": [
+    "Phaistos Disc"
+  ]
 }

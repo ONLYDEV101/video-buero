@@ -100,6 +100,12 @@ jobs:
           curl -sfL -o voices/en.onnx.json $HF/en/en_US/ryan/high/en_US-ryan-high.onnx.json
           ls -la voices
 
+      - name: Archivfotos ergänzen (Cloud-Agent erreicht Wikimedia nicht)
+        if: steps.ep.outputs.liste != ''
+        timeout-minutes: 4
+        continue-on-error: true
+        run: python -u scripts/archiv_auto.py ${{ steps.ep.outputs.liste }}
+
       - name: Video bauen
         if: steps.ep.outputs.liste != ''
         run: python -u scripts/render.py ${{ steps.ep.outputs.liste }}

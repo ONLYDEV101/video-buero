@@ -10,21 +10,42 @@
       "suche": [
         "vintage airplane",
         "pacific ocean"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "She was *Amelia Earhart,* flying around the world.",
       "suche": [
         "old propeller plane",
         "airfield sunrise"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Two poses of Amelia Earhart, 1928 by Times Wide World.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *July 1937.* She left Lae, New Guinea.",
       "suche": [
         "tropical airstrip",
         "map pacific"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Amelia Earhart LOC hec.40747.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The target: tiny *Howland Island,* 2,556 miles away.",
@@ -38,7 +59,14 @@
       "suche": [
         "coast guard ship",
         "radio equipment"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Amelia Earhart from page 35 of 20 Hours 40 Min.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Her last words: *fuel* was running low.",
@@ -52,14 +80,28 @@
       "suche": [
         "navy ship ocean",
         "search aircraft"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Face detail, Earhart (cropped).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "She was declared *lost* in 1939. The wreck was never found.",
       "suche": [
         "old documents",
         "deep ocean"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Amelia Earhart on horseback from 20 Hrs 40 Min.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Where do you think she went down?",
@@ -69,7 +111,7 @@
       ]
     }
   ],
-  "caption": "Earhart and her navigator vanished over the Pacific in 1937 and no wreck has ever been confirmed. Where do you think she went down? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "Earhart and her navigator vanished over the Pacific in 1937 and no wreck has ever been confirmed. Where do you think she went down? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#ameliaearhart",
     "#mystery",
@@ -82,5 +124,10 @@
     "U.S. Navy search report, 1937",
     "Smithsonian National Air and Space Museum: Amelia Earhart biography"
   ],
-  "story_frage": "Amelia Earhart's wreck has never been confirmed."
+  "story_frage": "Amelia Earhart's wreck has never been confirmed.",
+  "archiv_begriffe": [
+    "Amelia Earhart",
+    "Amelia Earhart Electra",
+    "Howland Island"
+  ]
 }

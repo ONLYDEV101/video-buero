@@ -10,21 +10,42 @@
       "suche": [
         "nuclear explosion",
         "space earth"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Franklin Prime test, Operation Plumbbob, Yucca Flat, Nevada - 19570830.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Nevada, *August 1957.* Test name: Pascal-B.",
       "suche": [
         "nevada desert",
         "old documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Operation Plumbbob - Priscilla 2.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A bomb sat at the bottom of a *500-foot* shaft.",
       "suche": [
         "underground tunnel",
         "drill rig"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Operation Plumbbob - Camp Mercury.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "On top: a *heavy steel cap,* about 900 kilograms.",
@@ -38,7 +59,14 @@
       "suche": [
         "film camera",
         "film reel"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Operation Plumbbob - Diablo tower.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A physicist estimated *5 times* Earth's escape velocity.",
@@ -59,7 +87,14 @@
       "suche": [
         "fire sky",
         "atmosphere from space"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Operation Plumbbob - Shasta.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Do you think it left Earth?",
@@ -69,7 +104,7 @@
       ]
     }
   ],
-  "caption": "In 1957 a steel cap on a Nevada nuclear test may have shot upward at insane speed. It was never found, and it probably burned up. Do you think it left Earth? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "In 1957 a steel cap on a Nevada nuclear test may have shot upward at insane speed. It was never found, and it probably burned up. Do you think it left Earth? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#nuclear",
     "#coldwar",
@@ -82,5 +117,9 @@
     "Operation Plumbbob test series records, Nevada 1957",
     "Gizmodo analysis: no, a nuclear explosion did not launch a manhole cover"
   ],
-  "story_frage": "A 1957 nuclear test may have launched a steel cap into space."
+  "story_frage": "A 1957 nuclear test may have launched a steel cap into space.",
+  "archiv_begriffe": [
+    "Operation Plumbbob",
+    "Nevada Test Site"
+  ]
 }

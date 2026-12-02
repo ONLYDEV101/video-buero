@@ -10,28 +10,56 @@
       "suche": [
         "satellite in orbit",
         "ocean from above"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:SMC Receives Northrop Grumman Vela Satellite Model (6639910).jpeg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *22 September 1979,* near the South Atlantic.",
       "suche": [
         "ocean waves",
         "world map"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:SMC Receives Northrop Grumman Vela Satellite Model (6639912).jpeg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "That pattern matches a *nuclear explosion.*",
       "suche": [
         "explosion cloud",
         "radar screen"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:SMC Receives Northrop Grumman Vela Satellite Model (6639915).jpeg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "No country has ever *officially claimed* it.",
       "suche": [
         "empty ocean",
         "flag waving"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Stir Colgate at LASL discussing Vela Satellite results.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A 1980 White House panel said it probably *wasn't* a bomb.",
@@ -45,7 +73,14 @@
       "suche": [
         "laboratory scientist",
         "radar screen"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Atlas 225D with Vela 3A (Vela 5), Vela 3B (Vela 6) and ERS-17 satellites, July 20 1965.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "What do you think *happened?*",
@@ -55,7 +90,7 @@
       ]
     }
   ],
-  "caption": "In 1979 a U.S. satellite recorded a flash that looked like a nuclear test. Officially, it was never settled. What do you think it was? Send this to someone who loves a Cold War mystery. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "In 1979 a U.S. satellite recorded a flash that looked like a nuclear test. Officially, it was never settled. What do you think it was? Send this to someone who loves a Cold War mystery. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#coldwar",
     "#nuclear",
@@ -68,5 +103,9 @@
     "Los Alamos National Laboratory report on the Vela incident, 1981",
     "Ad hoc White House panel report on the Vela incident, 1980"
   ],
-  "story_frage": "A U.S. satellite recorded an unexplained nuclear-style flash in 1979."
+  "story_frage": "A U.S. satellite recorded an unexplained nuclear-style flash in 1979.",
+  "archiv_begriffe": [
+    "Vela satellite",
+    "Vela 5 satellite"
+  ]
 }

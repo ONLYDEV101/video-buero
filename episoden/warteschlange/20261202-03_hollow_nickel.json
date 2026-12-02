@@ -10,14 +10,28 @@
       "suche": [
         "coin in hand",
         "old coins"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hollow Nickel.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Inside was *microfilm* covered in numbers.",
       "suche": [
         "microfilm reader",
         "old documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Indicted as Spy--Rudolf Ivanovich Abel, above, was indicted today in New York, charged with conspiring to commit espionage for a Soviet Union spy ring.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *June 1953,* in Brooklyn.",
@@ -45,7 +59,14 @@
       "suche": [
         "bridge at night",
         "spy silhouette"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Indicted as Spy--Rudolf Ivanovich Abel, above, was indicted today in New York, charged with conspiring to commit espionage for a Soviet Union spy ring Trim.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Could a coin hide a secret *today?*",
@@ -55,7 +76,7 @@
       ]
     }
   ],
-  "caption": "A paperboy's lost coin cracked open a Soviet spy ring. The FBI held the mystery nickel for years before a defector explained it. Would you have noticed a coin like that? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "A paperboy's lost coin cracked open a Soviet spy ring. The FBI held the mystery nickel for years before a defector explained it. Would you have noticed a coin like that? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#coldwar",
     "#spy",
@@ -68,5 +89,9 @@
     "FBI Famous Cases: Rudolf Abel (Hollow Nickel Case), 1953-1957",
     "U.S. v. Abel, convicted 25 October 1957; exchange for Francis Gary Powers, February 1962"
   ],
-  "story_frage": "A paperboy's dropped nickel exposed a Soviet spy ring in 1953."
+  "story_frage": "A paperboy's dropped nickel exposed a Soviet spy ring in 1953.",
+  "archiv_begriffe": [
+    "Hollow Nickel Case",
+    "Rudolf Abel"
+  ]
 }

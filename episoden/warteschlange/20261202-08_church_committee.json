@@ -10,7 +10,14 @@
       "suche": [
         "newsroom",
         "printing press"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Church Committee report (Book II) (page 1 crop).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Senate's *Church Committee* looked into it.",
@@ -38,14 +45,28 @@
       "suche": [
         "calendar",
         "old newspaper"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Jimmy Carter with Senator Frank Church - NARA - 175897.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Afterward the CIA announced a *new policy* limiting the practice.",
       "suche": [
         "cia headquarters",
         "press conference"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Jimmy Carter with Senator Frank Church - NARA - 175897.tif",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Do you trust the *news* you read?",
@@ -55,7 +76,7 @@
       ]
     }
   ],
-  "caption": "A Senate investigation found the CIA had secret relationships with American journalists. The report was published in 1976. Do you trust the news you read? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "A Senate investigation found the CIA had secret relationships with American journalists. The report was published in 1976. Do you trust the news you read? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#declassified",
     "#cia",
@@ -68,5 +89,9 @@
     "Carl Bernstein, 'The CIA and the Media', Rolling Stone, October 1977",
     "U.S. Senate: Church Committee overview (senate.gov)"
   ],
-  "story_frage": "The CIA once had secret relationships with American journalists."
+  "story_frage": "The CIA once had secret relationships with American journalists.",
+  "archiv_begriffe": [
+    "Church Committee",
+    "Frank Church senator"
+  ]
 }

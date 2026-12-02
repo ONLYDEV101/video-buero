@@ -10,7 +10,14 @@
       "suche": [
         "light bulb glowing",
         "old light bulbs"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Phoebus Cartel structure chart.gif",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *December 1924,* in Geneva.",
@@ -55,7 +62,7 @@
       ]
     }
   ],
-  "caption": "A real cartel agreed to shorten the life of your light bulbs. It was a documented deal between major makers in 1924, running until 1940. What else do you think is built to fail? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "A real cartel agreed to shorten the life of your light bulbs. It was a documented deal between major makers in 1924, running until 1940. What else do you think is built to fail? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#conspiracy",
     "#lightbulb",
@@ -67,5 +74,9 @@
     "Phoebus cartel: founding agreement, Geneva, December 1924 (IEEE Spectrum, 'The Great Lightbulb Conspiracy'; historians' accounts)",
     "Phoebus cartel life-test figures 1926-1934 (published lifetime data cited in secondary histories)"
   ],
-  "story_frage": "The Phoebus cartel fined makers whose bulbs lasted too long."
+  "story_frage": "The Phoebus cartel fined makers whose bulbs lasted too long.",
+  "archiv_begriffe": [
+    "Phoebus cartel",
+    "incandescent light bulb antique"
+  ]
 }

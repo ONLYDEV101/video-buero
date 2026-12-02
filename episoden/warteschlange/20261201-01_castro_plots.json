@@ -10,14 +10,28 @@
       "suche": [
         "casino neon lights",
         "old documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Fidel Castro - MATS Terminal Washington 1959.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The target was Cuba's leader, *Fidel Castro.*",
       "suche": [
         "cuba havana street",
         "cuban flag"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Fidel Castro in Washington.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The plots began in *1960,* under the Eisenhower years.",
@@ -38,7 +52,14 @@
       "suche": [
         "senate building",
         "capitol building"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Fidel Castro with Augusto Martinez Sanchez 1960.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Not one of them *worked.*",
@@ -52,14 +73,28 @@
       "suche": [
         "courtroom",
         "stack of files"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Fidel Castro and his men in the Sierra Maestra.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Castro died in *2016,* of natural causes.",
       "suche": [
         "old photographs",
         "calendar pages"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Vilma Espín, Fidel Castro, Raúl Castro y Celia Sánchez en el II Frente Oriental.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Would you have believed this before 1975?",
@@ -69,7 +104,7 @@
       ]
     }
   ],
-  "caption": "The CIA recruited organized crime to try to kill Castro. A Senate report confirmed it. Would you have believed it before 1975? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "caption": "The CIA recruited organized crime to try to kill Castro. A Senate report confirmed it. Would you have believed it before 1975? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.\n\nArchive images: Wikimedia Commons (public domain/CC0).",
   "hashtags": [
     "#cia",
     "#declassified",
@@ -80,5 +115,9 @@
   "quellen": [
     "U.S. Senate Church Committee, Alleged Assassination Plots Involving Foreign Leaders (interim report), 1975"
   ],
-  "story_frage": "The CIA once recruited the Mafia to kill a foreign leader."
+  "story_frage": "The CIA once recruited the Mafia to kill a foreign leader.",
+  "archiv_begriffe": [
+    "Fidel Castro",
+    "CIA headquarters Langley"
+  ]
 }
