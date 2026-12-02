@@ -33,7 +33,8 @@ def metadaten(video):
     # Partnerlink (02.12.): nur wenn der User einen Amazon-Partner-Tag als Secret AMAZON_TAG hinterlegt hat
     tag, suche = os.environ.get("AMAZON_TAG", "").strip(), (ep.get("buch_suche") or "").strip()
     if tag and suche:
-        link = "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": suche, "tag": tag})
+        domain = "amazon.de" if tag.endswith("-21") else "amazon.com"     # -21 = EU/.de-Programm, -20 = USA
+        link = f"https://www.{domain}/s?" + urllib.parse.urlencode({"k": suche, "tag": tag})
         beschreibung = ("📚 Read the full story: " + link
                         + "\n(As an Amazon Associate I earn from qualifying purchases.)\n\n" + beschreibung)
     beschreibung = beschreibung[:4800]
