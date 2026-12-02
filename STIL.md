@@ -64,4 +64,10 @@ Dateiname: `episoden/warteschlange/JJJJMMTT-NN_stichwort.json` (NN = 01..08, bes
 
 ## Test 02.12.: Kurzformat (User-Freigabe)
 TikTok-Zuschauer springen nach 3–5 s ab. Deshalb täglich **2 von 8 Folgen** im Kurzformat: Feld `"format": "kurz"`, 4–5 Szenen, 30–40 gesprochene Wörter (12–15 s), nur EINE verblüffende Tatsache + Beweis + Frage. Nach ~1 Woche Aufrufe/Wiedergabezeit gegen normale Folgen vergleichen (Vorschlag in vorschlaege/).
+## Test 02.12.: Langformat für TikTok-Auszahlung (User-Freigabe)
+TikTok zahlt (Creator Rewards) nur für Videos **über 1 Minute**. Deshalb täglich **2 von 8 Folgen** (NN 01 und NN 05) im Langformat: Feld `"format": "lang"`, 10–12 Szenen, 160–180 gesprochene Wörter (65–75 s). Gleicher Stil und gleicher Hook, aber die Geschichte hat Platz: Hook → Hintergrund → Wendung → Beweis/Archivfoto → zweite Wendung → Frage. Alle 2–3 Szenen eine neue Überraschung, sonst springen die Leute ab. Nach ~1 Woche Wiedergabezeit gegen normale Folgen vergleichen (Vorschlag in vorschlaege/).
+
+## Buch-Tipp (Partnerlink, ab 02.12.)
+Jede Folge bekommt das Feld `"buch_suche"`: 2–5 englische Wörter, mit denen man auf Amazon ein seriöses Sachbuch oder eine Doku zum Thema findet (z. B. "Flight 19 Bermuda Triangle book"). Der Link wird nur in YouTube-Beschreibungen eingesetzt und nur, wenn der Partner-Tag hinterlegt ist.
+
 Archivfotos: Feld `"archiv_begriffe"` (2–4 genaue Commons-Suchbegriffe) – der GitHub-Build sucht die Fotos selbst (scripts/archiv_auto.py).

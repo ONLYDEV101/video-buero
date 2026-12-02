@@ -20,7 +20,7 @@ def metadaten(video):
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
     ep = {}
     eid = os.path.basename(basis)
-    for ordner in ("episoden/warteschlange", "episoden/gepostet", "episoden"):
+    for ordner in ("episoden/warteschlange", "episoden/gepostet", "episoden", "dokus/warteschlange", "dokus/gepostet"):
         p = os.path.join(ordner, eid + ".json")
         if os.path.exists(p):
             ep = json.load(open(p, encoding="utf-8"))
@@ -29,7 +29,14 @@ def metadaten(video):
     lang = os.path.basename(basis).startswith(("kompilation", "doku"))   # langes Video: kein #shorts
     titel = re.sub(r"[<>]", "", titel)[:90] + ("" if lang else " #shorts")
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)][:10]
-    beschreibung = re.sub(r"[<>]", "", caption)[:4800]
+    beschreibung = re.sub(r"[<>]", "", caption)
+    # Partnerlink (02.12.): nur wenn der User einen Amazon-Partner-Tag als Secret AMAZON_TAG hinterlegt hat
+    tag, suche = os.environ.get("AMAZON_TAG", "").strip(), (ep.get("buch_suche") or "").strip()
+    if tag and suche:
+        link = "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": suche, "tag": tag})
+        beschreibung = ("📚 Read the full story: " + link
+                        + "\n(As an Amazon Associate I earn from qualifying purchases.)\n\n" + beschreibung)
+    beschreibung = beschreibung[:4800]
     return {"snippet": {"title": titel, "description": beschreibung, "tags": tags, "categoryId": "27"},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
 
