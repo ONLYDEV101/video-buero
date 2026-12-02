@@ -1,0 +1,72 @@
+{
+  "id": "20261202-04_vela_incident",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Flash Nobody Explained",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A U.S. satellite saw a *double flash* over the ocean.",
+      "suche": [
+        "satellite in orbit",
+        "ocean from above"
+      ]
+    },
+    {
+      "text": "It was *22 September 1979,* near the South Atlantic.",
+      "suche": [
+        "ocean waves",
+        "world map"
+      ]
+    },
+    {
+      "text": "That pattern matches a *nuclear explosion.*",
+      "suche": [
+        "explosion cloud",
+        "radar screen"
+      ]
+    },
+    {
+      "text": "No country has ever *officially claimed* it.",
+      "suche": [
+        "empty ocean",
+        "flag waving"
+      ]
+    },
+    {
+      "text": "A 1980 White House panel said it probably *wasn't* a bomb.",
+      "suche": [
+        "old documents",
+        "conference room"
+      ]
+    },
+    {
+      "text": "Other scientists *still disagree.* Some say it was a test.",
+      "suche": [
+        "laboratory scientist",
+        "radar screen"
+      ]
+    },
+    {
+      "text": "What do you think *happened?*",
+      "suche": [
+        "night sky",
+        "ocean horizon"
+      ]
+    }
+  ],
+  "caption": "In 1979 a U.S. satellite recorded a flash that looked like a nuclear test. Officially, it was never settled. What do you think it was? Send this to someone who loves a Cold War mystery. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#coldwar",
+    "#nuclear",
+    "#unsolved",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "Wright & De Geer, 'The 22 September 1979 Vela Incident: The Detected Double-Flash', Science & Global Security, 2017",
+    "Los Alamos National Laboratory report on the Vela incident, 1981",
+    "Ad hoc White House panel report on the Vela incident, 1980"
+  ],
+  "story_frage": "A U.S. satellite recorded an unexplained nuclear-style flash in 1979."
+}

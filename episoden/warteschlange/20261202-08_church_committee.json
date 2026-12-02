@@ -1,0 +1,72 @@
+{
+  "id": "20261202-08_church_committee",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "The CIA's Secret Newsroom Ties",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The CIA had *secret ties* to American journalists.",
+      "suche": [
+        "newsroom",
+        "printing press"
+      ]
+    },
+    {
+      "text": "The Senate's *Church Committee* looked into it.",
+      "suche": [
+        "senate building",
+        "capitol building"
+      ]
+    },
+    {
+      "text": "Its report described dozens of *covert relationships.*",
+      "suche": [
+        "old documents",
+        "stack of files"
+      ]
+    },
+    {
+      "text": "Reporters abroad *shared* information with the agency.",
+      "suche": [
+        "old typewriter",
+        "newspaper pages"
+      ]
+    },
+    {
+      "text": "The report came out in *April 1976.*",
+      "suche": [
+        "calendar",
+        "old newspaper"
+      ]
+    },
+    {
+      "text": "Afterward the CIA announced a *new policy* limiting the practice.",
+      "suche": [
+        "cia headquarters",
+        "press conference"
+      ]
+    },
+    {
+      "text": "Do you trust the *news* you read?",
+      "suche": [
+        "newspaper stack",
+        "tv screens"
+      ]
+    }
+  ],
+  "caption": "A Senate investigation found the CIA had secret relationships with American journalists. The report was published in 1976. Do you trust the news you read? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#declassified",
+    "#cia",
+    "#churchcommittee",
+    "#history",
+    "#media"
+  ],
+  "quellen": [
+    "U.S. Senate Select Committee (Church Committee), Final Report Book I: Foreign and Military Intelligence, April 1976",
+    "Carl Bernstein, 'The CIA and the Media', Rolling Stone, October 1977",
+    "U.S. Senate: Church Committee overview (senate.gov)"
+  ],
+  "story_frage": "The CIA once had secret relationships with American journalists."
+}

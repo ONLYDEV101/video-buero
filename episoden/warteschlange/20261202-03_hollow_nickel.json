@@ -1,0 +1,72 @@
+{
+  "id": "20261202-03_hollow_nickel",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Nickel With A Secret",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A paperboy dropped a nickel. It *split open.*",
+      "suche": [
+        "coin in hand",
+        "old coins"
+      ]
+    },
+    {
+      "text": "Inside was *microfilm* covered in numbers.",
+      "suche": [
+        "microfilm reader",
+        "old documents"
+      ]
+    },
+    {
+      "text": "It was *June 1953,* in Brooklyn.",
+      "suche": [
+        "brooklyn street",
+        "old apartment building"
+      ]
+    },
+    {
+      "text": "The FBI couldn't crack the code for *nearly four years.*",
+      "suche": [
+        "code numbers",
+        "fbi building"
+      ]
+    },
+    {
+      "text": "Then a Soviet agent *defected* and explained it.",
+      "suche": [
+        "interrogation room",
+        "dark corridor"
+      ]
+    },
+    {
+      "text": "It led to spy *Rudolf Abel.* He was swapped for pilot Powers in 1962.",
+      "suche": [
+        "bridge at night",
+        "spy silhouette"
+      ]
+    },
+    {
+      "text": "Could a coin hide a secret *today?*",
+      "suche": [
+        "coin close up",
+        "hand holding coin"
+      ]
+    }
+  ],
+  "caption": "A paperboy's lost coin cracked open a Soviet spy ring. The FBI held the mystery nickel for years before a defector explained it. Would you have noticed a coin like that? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#coldwar",
+    "#spy",
+    "#fbi",
+    "#history",
+    "#declassified"
+  ],
+  "quellen": [
+    "FBI: 'A Byte Out of History - Hollow Nickel', 2004",
+    "FBI Famous Cases: Rudolf Abel (Hollow Nickel Case), 1953-1957",
+    "U.S. v. Abel, convicted 25 October 1957; exchange for Francis Gary Powers, February 1962"
+  ],
+  "story_frage": "A paperboy's dropped nickel exposed a Soviet spy ring in 1953."
+}

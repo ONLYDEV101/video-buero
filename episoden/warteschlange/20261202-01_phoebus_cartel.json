@@ -1,0 +1,71 @@
+{
+  "id": "20261202-01_phoebus_cartel",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "The Light Bulb Cartel",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Light bulb makers *secretly agreed* to make bulbs die sooner.",
+      "suche": [
+        "light bulb glowing",
+        "old light bulbs"
+      ]
+    },
+    {
+      "text": "It was *December 1924,* in Geneva.",
+      "suche": [
+        "geneva city",
+        "old city street"
+      ]
+    },
+    {
+      "text": "Osram, Philips and others formed the *Phoebus cartel.*",
+      "suche": [
+        "factory machines",
+        "glass factory"
+      ]
+    },
+    {
+      "text": "Their target life: just *1,000 hours.*",
+      "suche": [
+        "clock ticking",
+        "filament light bulb"
+      ]
+    },
+    {
+      "text": "Makers were *fined* if their bulbs lasted too long.",
+      "suche": [
+        "old documents",
+        "stack of money"
+      ]
+    },
+    {
+      "text": "Average bulb life reportedly fell from *1,800* hours to about 1,200.",
+      "suche": [
+        "flickering light bulb",
+        "dark room lamp"
+      ]
+    },
+    {
+      "text": "The pact ended in 1940. What else is built to *fail?*",
+      "suche": [
+        "broken light bulb",
+        "old appliances"
+      ]
+    }
+  ],
+  "caption": "A real cartel agreed to shorten the life of your light bulbs. It was a documented deal between major makers in 1924, running until 1940. What else do you think is built to fail? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#conspiracy",
+    "#lightbulb",
+    "#history",
+    "#plannedobsolescence",
+    "#declassified"
+  ],
+  "quellen": [
+    "Phoebus cartel: founding agreement, Geneva, December 1924 (IEEE Spectrum, 'The Great Lightbulb Conspiracy'; historians' accounts)",
+    "Phoebus cartel life-test figures 1926-1934 (published lifetime data cited in secondary histories)"
+  ],
+  "story_frage": "The Phoebus cartel fined makers whose bulbs lasted too long."
+}

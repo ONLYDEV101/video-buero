@@ -1,0 +1,72 @@
+{
+  "id": "20261202-02_waratah",
+  "sprache": "en",
+  "label": "Unsolved Mystery",
+  "titel": "The Ship That Never Arrived",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A ship with *211 people* vanished without a trace.",
+      "suche": [
+        "ship at sea",
+        "stormy ocean"
+      ]
+    },
+    {
+      "text": "SS Waratah left *Durban* on 26 July 1909.",
+      "suche": [
+        "steamship harbor",
+        "old ship port"
+      ]
+    },
+    {
+      "text": "She was due in Cape Town *three days* later.",
+      "suche": [
+        "coast cape town",
+        "ocean horizon"
+      ]
+    },
+    {
+      "text": "Another ship saw her the next morning. It was the *last sighting.*",
+      "suche": [
+        "ship in fog",
+        "ocean waves"
+      ]
+    },
+    {
+      "text": "She never arrived. No confirmed wreck was ever *found.*",
+      "suche": [
+        "empty ocean",
+        "sea fog"
+      ]
+    },
+    {
+      "text": "A British inquiry heard evidence for months. The cause is still *debated.*",
+      "suche": [
+        "old documents",
+        "courtroom"
+      ]
+    },
+    {
+      "text": "What do you think happened to *the Waratah?*",
+      "suche": [
+        "dark water",
+        "stormy sky"
+      ]
+    }
+  ],
+  "caption": "A passenger ship left port in 1909 and never reached its destination. 211 people were aboard and the cause remains debated. What's your theory? Send this to someone who loves a good mystery. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#unsolvedmystery",
+    "#shipwreck",
+    "#history",
+    "#mystery",
+    "#1909"
+  ],
+  "quellen": [
+    "Hansard (UK House of Commons): 'Missing Steamship Waratah', 13 September 1909; 'Loss of the SS Waratah', 5 July 1910",
+    "Board of Trade formal investigation into the loss of SS Waratah, 1910-1911 (reported in Papers Past, NZ newspapers, Jan 1911)",
+    "State Library of South Australia: Australia's Titanic - the sinking of SS Waratah"
+  ],
+  "story_frage": "The SS Waratah vanished in 1909 and no confirmed wreck has been found."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "20261202-07_anadyr",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Soviets Hid 40,000 Troops",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The CIA thought *8,000* Soviet troops were in Cuba.",
+      "suche": [
+        "tropical coast",
+        "spy plane"
+      ]
+    },
+    {
+      "text": "The real number was over *40,000.*",
+      "suche": [
+        "soldiers marching",
+        "military ships"
+      ]
+    },
+    {
+      "text": "It was *October 1962.*",
+      "suche": [
+        "cargo ship ocean",
+        "calendar"
+      ]
+    },
+    {
+      "text": "The operation was code-named *Anadyr,* after a Siberian river.",
+      "suche": [
+        "siberia snow",
+        "cold river"
+      ]
+    },
+    {
+      "text": "Troops were told it was a *northern exercise.*",
+      "suche": [
+        "snow soldiers",
+        "winter military"
+      ]
+    },
+    {
+      "text": "Many *didn't know* where they were going.",
+      "suche": [
+        "ship at night",
+        "cargo ship port"
+      ]
+    },
+    {
+      "text": "Could a secret that big *happen today?*",
+      "suche": [
+        "satellite dish",
+        "ocean horizon"
+      ]
+    }
+  ],
+  "caption": "In 1962 the CIA believed there were up to 8,000 Soviet troops in Cuba. There were over 40,000, moved in under a cover story. Could that happen today? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels.",
+  "hashtags": [
+    "#coldwar",
+    "#cubanmissilecrisis",
+    "#declassified",
+    "#history",
+    "#1962"
+  ],
+  "quellen": [
+    "CIA Studies in Intelligence: 'Soviet Deception in the Cuban Missile Crisis'",
+    "National Security Archive (GWU): Cuban Missile Crisis documents, NSAEBB 449",
+    "Russian-archive accounts of Operation Anadyr (Cold War International History Project)"
+  ],
+  "story_frage": "The Soviets hid 40,000 troops in Cuba under a Siberian code name."
+}
