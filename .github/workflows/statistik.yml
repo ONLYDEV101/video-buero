@@ -1,5 +1,10 @@
 name: Statistik
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 3 * * *"    # täglich vor dem Folgen-Agenten (05:13 UTC): Zahlen ins Repo, damit er daraus lernt
+permissions:
+  contents: write
 jobs:
   statistik:
     runs-on: ubuntu-24.04
@@ -14,5 +19,11 @@ jobs:
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/statistik.py
+      - run: |
+          mkdir -p statistik
+          python3 scripts/statistik.py | tee statistik/aktuell.txt
       - run: python3 scripts/kommentare.py holen
+      - run: |
+          git config user.name "video-buero-bot"; git config user.email "actions@users.noreply.github.com"
+          git add statistik/ kommentare/
+          if ! git diff --cached --quiet; then git commit -qm "Statistik aktualisiert"; git pull --rebase -q && git push -q; fi
