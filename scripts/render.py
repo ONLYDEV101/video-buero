@@ -294,7 +294,7 @@ def untertitel(szenen, gesamt, label, ziel, titel="", fotos=()):
               "Style: Cap,Anton,140,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,1,0,1,8,5,5,70,70,0,1",
               "Style: Label,Anton,62,&H00FFFFFF,&H00FFFFFF,&H001A1AD8,&H00000000,0,0,0,0,100,100,3,0,3,16,0,8,40,40,0,1",
               "Style: Stamp,Anton,150,&H002020E0,&H00FFFFFF,&H002020E0,&H00000000,0,0,0,0,100,100,6,0,1,9,0,5,40,40,0,1",
-              "Style: Hook,Anton,104,&H0000E5FF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,0,1",
+              "Style: Hook,Anton,120,&H0000E5FF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,0,1",
               "Style: Foto,Anton,50,&H00000000,&H00FFFFFF,&H0000E5FF,&H00000000,0,0,0,0,100,100,3,0,3,12,0,5,40,40,0,1",
               "Style: CTA,Anton,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,2,0,1,5,3,5,40,40,0,1",
               "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
@@ -409,6 +409,13 @@ def episode(pfad):
             arten = ["kokoro"] * len(arten)
         for i, sz in enumerate(ep["szenen"]):
             wav = os.path.join(tmp, f"s{i}.wav"); art = arten[i]
+            # 02.12. TikTok-Einstieg: Stille am Anfang jeder Szene weg -> Stimme ab dem ersten Frame
+            try:
+                run(["ffmpeg", "-y", "-i", wav, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03", wav + ".k.wav"])
+                if dauer(wav + ".k.wav") > 0.3:
+                    os.replace(wav + ".k.wav", wav)
+            except Exception as e:
+                print("  Stille-Schnitt übersprungen:", e)
             sprech = dauer(wav)
             wavs.append(wav); laengen.append(sprech + PAUSE)
             zeitplan.append((t, sprech, sz["text"]))

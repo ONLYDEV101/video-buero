@@ -61,3 +61,7 @@ Dateiname: `episoden/warteschlange/JJJJMMTT-NN_stichwort.json` (NN = 01..08, bes
   "story_frage": "Kurze TRUE-or-FAKE-Behauptung für die Story, max. 12 Wörter, z. B. \"The CIA once tried to bug a cat.\""
 }
 ```
+
+## Test 02.12.: Kurzformat (User-Freigabe)
+TikTok-Zuschauer springen nach 3–5 s ab. Deshalb täglich **2 von 8 Folgen** im Kurzformat: Feld `"format": "kurz"`, 4–5 Szenen, 30–40 gesprochene Wörter (12–15 s), nur EINE verblüffende Tatsache + Beweis + Frage. Nach ~1 Woche Aufrufe/Wiedergabezeit gegen normale Folgen vergleichen (Vorschlag in vorschlaege/).
+Archivfotos: Feld `"archiv_begriffe"` (2–4 genaue Commons-Suchbegriffe) – der GitHub-Build sucht die Fotos selbst (scripts/archiv_auto.py).
