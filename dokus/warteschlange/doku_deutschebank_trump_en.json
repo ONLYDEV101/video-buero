@@ -1,0 +1,929 @@
+{
+ "id": "doku_deutschebank_trump_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "The Bank That Lent Trump $2 Billion When Wall Street Said No | Documentary",
+ "beschreibung": "In the 1990s, many big banks were wary of lending to Donald Trump. Germany's largest bank went the other way: for two decades it lent him well over $2 billion, after a default, after he sued it, and while its own staff marked down his numbers. Then a New York court ruled his financial statements were fraudulent. So who was really fooled?\n\nChapters:\n0:00 Seventy-two banks\n1:04 The Client Nobody Wanted\n2:34 An Act of God\n4:27 Whale Hunting\n6:51 The Warning Signs\n9:10 The Break\n10:21 The Verdict\n13:15 Who Was Fooled?\n14:54 The Whale\n\nThis is a civil case, not a criminal one. Donald Trump denies all wrongdoing. The fraud finding in People v. Trump was under appeal at the New York Court of Appeals at the time of publication and is not final; the monetary penalty was vacated by the Appellate Division in August 2025. Deutsche Bank was not a defendant in the case.",
+ "hashtags": [
+  "#documentary",
+  "#DeutscheBank",
+  "#Trump",
+  "#finance",
+  "#banking"
+ ],
+ "quellen": [
+  "Supreme Court of the State of New York, People v. Trump, Decision and Order (Justice Arthur Engoron), 16 February 2024",
+  "New York Appellate Division, First Department, People v. Trump, decision of 21 August 2025",
+  "New York Attorney General, complaint People v. Trump et al. and trial exhibits on Deutsche Bank credit facilities, 2022-2023",
+  "Supreme Court of the United States, Trump v. Mazars USA, LLP, 591 U.S. 848, 9 July 2020",
+  "The New York Times, 'A Mar-a-Lago Weekend and an Act of God: Trump's History With Deutsche Bank', 18 March 2019",
+  "NPR Planet Money, 'Trump And Deutsche Bank, A Long Affair', 2019; NPR on Trump's 1990s finances, 3 October 2016",
+  "Associated Press / PBS NewsHour, trial testimony of Deutsche Bank witnesses incl. Rosemary Vrablic, October-November 2023",
+  "UK Financial Conduct Authority Final Notice and New York DFS consent order against Deutsche Bank (Russian mirror trades), 30-31 January 2017",
+  "CNN, 'Trump's private bankers resign from Deutsche Bank', 22 December 2020; Bloomberg/NYT reports on the bank ending ties, January 2021",
+  "Insurance Journal / AP, '17 State Attorneys General Urge NY Court to Uphold Business Fraud Suit Against Trump', 5 November 2026"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "In the early nineteen nineties, Donald Trump owed money to seventy-two banks. His casinos in Atlantic City were going bankrupt, one after another. And on Wall Street, many lenders had learned a painful lesson. Be very careful with this client.",
+   "bilder": [
+    {
+     "archiv": "File:Trump Taj Mahal, 2007.jpg",
+     "hinweis": "Trump Taj Mahal, Atlantic City",
+     "suche": [
+      "atlantic city casino night",
+      "casino neon lights"
+     ]
+    },
+    {
+     "karte": "72 BANKS",
+     "unter": "owed money in the early 1990s"
+    }
+   ]
+  },
+  {
+   "text": "And yet, according to the New York Times, one bank went on to lend him well over two billion dollars. It lent to him after his companies defaulted. It lent to him after he sued it. It lent to him while its own staff quietly marked down his numbers. That bank was Deutsche Bank, Germany's largest lender.",
+   "bilder": [
+    {
+     "archiv": "File:Frankfurt Deutsche Bank.jpg",
+     "hinweis": "Deutsche Bank towers, Frankfurt",
+     "suche": [
+      "bank skyscraper glass",
+      "financial district towers"
+     ]
+    },
+    {
+     "karte": "$2 BILLION+",
+     "unter": "lent over two decades"
+    }
+   ]
+  },
+  {
+   "text": "Today, the man at the centre of this story is President of the United States again. A New York judge ruled that the financial statements he gave the bank were fraudulent. An appeals court threw out the half a billion dollar penalty. And the loans were paid back. So who exactly was fooled here? And why did Germany's biggest bank keep coming back for more?",
+   "bilder": [
+    {
+     "archiv": "File:Donald Trump official portrait.jpg",
+     "hinweis": "Donald Trump, official portrait 2017",
+     "suche": [
+      "white house exterior",
+      "washington dc night"
+     ]
+    },
+    {
+     "archiv": "File:New York County Courthouse, Manhattan, New York (7237323614).jpg",
+     "hinweis": "New York County Courthouse",
+     "suche": [
+      "courthouse columns",
+      "court building steps"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Client Nobody Wanted"
+  },
+  {
+   "text": "To understand this story, go back to Atlantic City in nineteen ninety. Trump opened the Taj Mahal, a giant casino he called the eighth wonder of the world. Just over a year later, in July nineteen ninety-one, it filed for bankruptcy protection. His two other casinos in the city soon followed.",
+   "bilder": [
+    {
+     "archiv": "File:Taj Mahal Atlantic City New Jersey.jpg",
+     "hinweis": "Taj Mahal entrance, Atlantic City",
+     "suche": [
+      "casino entrance lights",
+      "boardwalk night"
+     ]
+    },
+    {
+     "suche": [
+      "slot machines casino",
+      "roulette table"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The lawyer who represented his banks as a group later told NPR that Trump came very close to personal bankruptcy. His lenders had to renegotiate his debts. For years afterwards, many big American banks were reluctant to lend him serious money again.",
+   "bilder": [
+    {
+     "suche": [
+      "old office documents",
+      "stack of papers desk"
+     ]
+    },
+    {
+     "suche": [
+      "bank lobby marble",
+      "vintage bank interior"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, in Frankfurt, Deutsche Bank had very different worries. Germany's biggest bank wanted to become a real power on Wall Street. In nineteen ninety-eight it agreed to buy Bankers Trust, a large American bank. It was hungry for American deals and big American clients.",
+   "bilder": [
+    {
+     "archiv": "File:Deutsche Bank Taunusanlage.jpg",
+     "hinweis": "Deutsche Bank HQ, Frankfurt",
+     "suche": [
+      "frankfurt skyline",
+      "bank towers frankfurt"
+     ]
+    },
+    {
+     "karte": "1998",
+     "unter": "Deutsche Bank buys Bankers Trust"
+    }
+   ]
+  },
+  {
+   "text": "That same year, Deutsche Bank's commercial real estate team in New York agreed to lend Trump one hundred and twenty-five million dollars to renovate 40 Wall Street, a historic skyscraper in Lower Manhattan. It was the start of a relationship that would last more than twenty years.",
+   "bilder": [
+    {
+     "archiv": "File:Trump Building (40 Wall Street) (7236974336).jpg",
+     "hinweis": "40 Wall Street, Manhattan",
+     "suche": [
+      "wall street new york",
+      "lower manhattan skyscrapers"
+     ]
+    },
+    {
+     "karte": "$125 MILLION",
+     "unter": "40 Wall Street, 1998"
+    }
+   ]
+  },
+  {
+   "text": "For Deutsche Bank, it was a way into New York real estate. For Trump, it was money when many lenders still kept their distance. Both sides got what they wanted. For now.",
+   "bilder": [
+    {
+     "suche": [
+      "manhattan skyline evening",
+      "new york skyscrapers aerial"
+     ]
+    },
+    {
+     "suche": [
+      "handshake business deal",
+      "signing contract pen"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "An Act of God"
+  },
+  {
+   "text": "The first serious warning came in the early two thousands. In two thousand and three, Deutsche Bank's bond team helped sell hundreds of millions of dollars in high-risk bonds for Trump's casino company. The next year, that company went bankrupt again. The bank's own clients took heavy losses.",
+   "bilder": [
+    {
+     "suche": [
+      "stock market red screen",
+      "falling stock chart"
+     ]
+    },
+    {
+     "archiv": "File:Trump Taj Mahal and Chairman Tower.JPG",
+     "hinweis": "Trump Taj Mahal, Atlantic City",
+     "suche": [
+      "atlantic city boardwalk",
+      "casino tower"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But another part of the bank was already planning something much bigger. In two thousand and five, Deutsche Bank led a group of lenders that agreed to a construction loan of up to six hundred and forty million dollars for a new skyscraper in Chicago. The Trump International Hotel and Tower.",
+   "bilder": [
+    {
+     "archiv": "File:Trump International Hotel and Tower, Chicago, September 2016-2.jpg",
+     "hinweis": "Trump Tower Chicago",
+     "suche": [
+      "chicago skyline river",
+      "chicago skyscraper"
+     ]
+    },
+    {
+     "karte": "$640 MILLION",
+     "unter": "Chicago construction loan"
+    }
+   ]
+  },
+  {
+   "text": "Trump personally guaranteed forty million dollars of that loan. In plain words, if the project failed, the bank could come after him personally for that amount. Then came two thousand and eight.",
+   "bilder": [
+    {
+     "archiv": "File:20090518 Trump International Hotel and Tower, Chicago.jpg",
+     "hinweis": "Trump Tower Chicago, 2009",
+     "suche": [
+      "construction crane skyscraper",
+      "chicago river buildings"
+     ]
+    },
+    {
+     "suche": [
+      "signing documents close up",
+      "contract signature"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The global financial crisis hit. Condo sales slowed. And the loan came due. Trump did not pay. Instead, in late two thousand and eight, he sued Deutsche Bank for three billion dollars.",
+   "bilder": [
+    {
+     "suche": [
+      "financial crisis news screen",
+      "stock market crash"
+     ]
+    },
+    {
+     "karte": "$3 BILLION",
+     "unter": "Trump sues his own lender"
+    }
+   ]
+  },
+  {
+   "text": "His argument was remarkable. The loan contract contained a force majeure clause, which is meant for disasters nobody can control, like earthquakes or wars. Trump's side argued the financial crisis was exactly that. In effect, an act of God. And he blamed banks like Deutsche Bank for helping to cause it.",
+   "bilder": [
+    {
+     "suche": [
+      "storm clouds city",
+      "lightning over city"
+     ]
+    },
+    {
+     "suche": [
+      "lawyer reading documents",
+      "courtroom gavel"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Deutsche Bank sued back and demanded the forty million dollar guarantee. Trump's lawsuit went nowhere, and the two sides later settled. According to the New York Times, the bank's investment banking side decided it was done with him.",
+   "bilder": [
+    {
+     "suche": [
+      "courthouse steps",
+      "legal documents stack"
+     ]
+    },
+    {
+     "archiv": "File:60 Wall St lobby by Matthew Bisanz.JPG",
+     "hinweis": "Deutsche Bank's New York HQ, 2010",
+     "suche": [
+      "bank lobby",
+      "office tower lobby"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Most client relationships would have ended right there. This one did not. Deutsche Bank simply sent Trump to a different department, on another floor.",
+   "bilder": [
+    {
+     "suche": [
+      "office corridor glass doors",
+      "elevator doors office"
+     ]
+    },
+    {
+     "karte": "NEXT DOOR",
+     "unter": "a different department"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "Whale Hunting"
+  },
+  {
+   "text": "Rosemary Vrablic was a senior private banker at Deutsche Bank in New York. Private banking means looking after very rich clients, and often lending to them on generous terms, in the hope of winning more of their business.",
+   "bilder": [
+    {
+     "suche": [
+      "luxury office manhattan view",
+      "private bank meeting room"
+     ]
+    },
+    {
+     "suche": [
+      "businesswoman office window",
+      "executive office city view"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In two thousand and eleven, Trump's son-in-law, Jared Kushner, connected her with Trump. Trump wanted to buy the Doral golf resort near Miami. In November that year, Vrablic wrote to her colleagues. Documents shown at trial later made the email famous.",
+   "bilder": [
+    {
+     "archiv": "File:Doral Golf Resort & Spa Clubhouse - back.jpg",
+     "hinweis": "Doral golf resort, Miami",
+     "suche": [
+      "golf course resort florida",
+      "miami palm trees resort"
+     ]
+    },
+    {
+     "suche": [
+      "email on laptop screen",
+      "typing email office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A whale, in banking, is a client so rich that one relationship can be worth more than thousands of ordinary customers. And the private bank offered this whale something remarkable.",
+   "bilder": [
+    {
+     "zitat": "We are whale hunting.",
+     "quelle": "Rosemary Vrablic, Deutsche Bank email, Nov. 2011"
+    },
+    {
+     "suche": [
+      "whale tail ocean",
+      "deep ocean water"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The deal worked like this. Trump personally guaranteed the loans. In return, he got interest rates that, according to the judge who later ruled on the case, were roughly between two and four percent. A loan from the commercial real estate side, without his guarantee, would have been far more expensive.",
+   "bilder": [
+    {
+     "suche": [
+      "interest rate chart",
+      "calculator financial documents"
+     ]
+    },
+    {
+     "karte": "≈ 2–4 %",
+     "unter": "private bank rates"
+    }
+   ]
+  },
+  {
+   "text": "But a personal guarantee is only worth something if the person giving it is truly rich. So the bank set conditions. Under the Doral loan, Trump had to keep a net worth of at least two point five billion dollars, and fifty million dollars in liquid assets. And every year, he had to prove it with his statement of financial condition.",
+   "bilder": [
+    {
+     "karte": "$2.5 BILLION",
+     "unter": "minimum net worth, Doral loan"
+    },
+    {
+     "suche": [
+      "financial statement papers",
+      "accountant reviewing documents"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the money flowed. One hundred and twenty-five million dollars for Doral. Around one hundred million dollars more, secured by the Chicago tower, which was used to repay what he still owed to Deutsche Bank's own commercial division. Yes, one part of the bank lent him money to pay off another part of the same bank.",
+   "bilder": [
+    {
+     "archiv": "File:Trump International Hotel and Tower, Chicago, September 2016-2.jpg",
+     "hinweis": "Trump Tower Chicago",
+     "suche": [
+      "chicago skyscraper",
+      "chicago river"
+     ]
+    },
+    {
+     "suche": [
+      "money transfer bank",
+      "cash counting machine"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Next came one hundred and seventy million dollars to turn the Old Post Office in Washington, a federal landmark on Pennsylvania Avenue, into a luxury Trump hotel. It opened in September two thousand and sixteen, weeks before Trump won the presidency.",
+   "bilder": [
+    {
+     "archiv": "File:Old Post Office Pavilion, 1911.jpg",
+     "hinweis": "Old Post Office, Washington, 1911",
+     "suche": [
+      "washington dc historic building",
+      "pennsylvania avenue"
+     ]
+    },
+    {
+     "archiv": "File:2021 Old Post Office, Washington DC.jpg",
+     "hinweis": "Old Post Office, Washington DC",
+     "suche": [
+      "luxury hotel lobby",
+      "washington dc street"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By the time he moved into the White House in two thousand and seventeen, Deutsche Bank had become his biggest lender. A German bank, with hundreds of millions of dollars riding on a sitting president.",
+   "bilder": [
+    {
+     "archiv": "File:United States Capitol - west front.jpg",
+     "hinweis": "U.S. Capitol, Washington",
+     "suche": [
+      "white house",
+      "washington dc monument"
+     ]
+    },
+    {
+     "karte": "$300 MILLION+",
+     "unter": "owed to Deutsche Bank"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Warning Signs"
+  },
+  {
+   "text": "Inside the bank, there were signs that the numbers were not quite what they seemed. Trump's financial statement for two thousand and eleven put his net worth at four point three billion dollars. Deutsche Bank's credit officers did their own maths. In one internal report, they put it at around two point four billion.",
+   "bilder": [
+    {
+     "karte": "$4.3B → $2.4B",
+     "unter": "Trump's figure vs. the bank's"
+    },
+    {
+     "suche": [
+      "red pen editing documents",
+      "spreadsheet on screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A former risk officer later testified that the bank routinely cut his values, sometimes by large amounts, as a kind of sanity check. So why keep lending? Were the guarantee and the relationship simply worth more than the doubts?",
+   "bilder": [
+    {
+     "suche": [
+      "magnifying glass document",
+      "auditor checking files"
+     ]
+    },
+    {
+     "suche": [
+      "bank meeting boardroom",
+      "businessmen discussion table"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the bank itself got into trouble. In January two thousand and seventeen, regulators in New York and London fined Deutsche Bank about six hundred and thirty million dollars over so-called mirror trades. A scheme that moved around ten billion dollars out of Russia through its offices in Moscow, London and New York.",
+   "bilder": [
+    {
+     "archiv": "File:Deutsche Bank neue Fassade.jpg",
+     "hinweis": "Deutsche Bank HQ, Frankfurt",
+     "suche": [
+      "bank tower facade",
+      "glass skyscraper"
+     ]
+    },
+    {
+     "karte": "$630 MILLION",
+     "unter": "fines over Russian mirror trades"
+    }
+   ]
+  },
+  {
+   "text": "Nobody alleged that Trump had anything to do with those trades. But regulators described a bank whose controls had failed badly. And this was the bank that held the debts of the new president.",
+   "bilder": [
+    {
+     "suche": [
+      "moscow city skyline",
+      "london financial district"
+     ]
+    },
+    {
+     "suche": [
+      "computer trading screens",
+      "bank trading floor"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "There was one more signal. During the two thousand and sixteen campaign, Trump asked for a loan for his golf resort at Turnberry in Scotland. This time, the answer was no. The Trump Organization called reports of the refusal false. But years later, Vrablic herself explained it under oath.",
+   "bilder": [
+    {
+     "archiv": "File:Trump Turnberry - geograph.org.uk - 6040030.jpg",
+     "hinweis": "Turnberry, Scotland",
+     "suche": [
+      "scotland golf course coast",
+      "scottish coastline hotel"
+     ]
+    },
+    {
+     "suche": [
+      "courtroom witness stand",
+      "court hearing room"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In other words, even the bank that had stuck with Trump for two decades thought a president as a borrower was a risk of its own.",
+   "bilder": [
+    {
+     "zitat": "It was an unprecedented situation to have a customer who was about to become president of the United States.",
+     "quelle": "Rosemary Vrablic, testimony, Nov. 2023"
+    },
+    {
+     "suche": [
+      "presidential motorcade",
+      "american flags government building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In April two thousand and nineteen, two committees of the House of Representatives subpoenaed Deutsche Bank for years of Trump's financial records. Trump, three of his children and his company sued to stop the bank from handing them over.",
+   "bilder": [
+    {
+     "archiv": "File:United States Capitol - west front.jpg",
+     "hinweis": "U.S. Capitol",
+     "suche": [
+      "capitol building washington",
+      "congress hearing room"
+     ]
+    },
+    {
+     "karte": "APRIL 2019",
+     "unter": "Congress subpoenas the bank"
+    }
+   ]
+  },
+  {
+   "text": "The fight went all the way to the Supreme Court. In July two thousand and twenty, the justices ruled seven to two that courts must weigh the separation of powers when Congress demands a president's personal records, and sent the case back to the lower courts.",
+   "bilder": [
+    {
+     "archiv": "File:USSupremeCourtWestFacade.JPG",
+     "hinweis": "U.S. Supreme Court",
+     "suche": [
+      "supreme court building",
+      "marble columns court"
+     ]
+    },
+    {
+     "karte": "7–2",
+     "unter": "Supreme Court, July 2020"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Break"
+  },
+  {
+   "text": "Then came January sixth, two thousand and twenty-one. After the attack on the Capitol, the New York Times and Bloomberg reported that Deutsche Bank had decided not to do any new business with Trump or his companies. The bank did not comment publicly.",
+   "bilder": [
+    {
+     "suche": [
+      "capitol dome night",
+      "washington dc night"
+     ]
+    },
+    {
+     "karte": "JAN 6, 2021",
+     "unter": "the bank walks away"
+    }
+   ]
+  },
+  {
+   "text": "His key banker was already gone. Rosemary Vrablic had left Deutsche Bank at the end of two thousand and twenty. More than three hundred million dollars in loans were still outstanding.",
+   "bilder": [
+    {
+     "suche": [
+      "empty office desk",
+      "office boxes moving out"
+     ]
+    },
+    {
+     "karte": "≈ $340 MILLION",
+     "unter": "still outstanding"
+    }
+   ]
+  },
+  {
+   "text": "And Trump paid. In May two thousand and twenty-two, his company sold its lease on the Washington hotel and paid off the one hundred and seventy million dollar loan. A smaller lender in California, Axos Bank, refinanced the debt on Doral. By two thousand and twenty-three, his Deutsche Bank loans were paid off.",
+   "bilder": [
+    {
+     "archiv": "File:2021 Old Post Office, Washington DC.jpg",
+     "hinweis": "Former Trump hotel, Washington",
+     "suche": [
+      "hotel exterior washington",
+      "pennsylvania avenue building"
+     ]
+    },
+    {
+     "suche": [
+      "bank transfer document",
+      "paid stamp document"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So the bank got its money back, with interest. End of story? Not quite. In September two thousand and twenty-two, New York's Attorney General Letitia James filed a civil lawsuit. And Trump's dealings with Deutsche Bank were right at the heart of it.",
+   "bilder": [
+    {
+     "archiv": "File:Letitia James 2013.jpg",
+     "hinweis": "Letitia James, 2013",
+     "suche": [
+      "new york city hall",
+      "press conference microphones"
+     ]
+    },
+    {
+     "karte": "SEPT 2022",
+     "unter": "New York sues"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "The Verdict"
+  },
+  {
+   "text": "The lawsuit accused Trump, his company, his sons Donald Junior and Eric, and two former executives of inflating his net worth by billions of dollars, year after year, to win better terms from banks and insurers. Trump called it a political witch hunt.",
+   "bilder": [
+    {
+     "archiv": "File:Trump Tower at 721 Fifth Avenue in NYC.jpg",
+     "hinweis": "Trump Tower, Fifth Avenue",
+     "suche": [
+      "fifth avenue new york",
+      "manhattan tower"
+     ]
+    },
+    {
+     "suche": [
+      "legal documents stack",
+      "courtroom"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Take Mar-a-Lago, Trump's club in Florida. The local county appraiser valued it at roughly eighteen to twenty-eight million dollars a year between two thousand and eleven and two thousand and twenty-one. Trump's statements put it at between four hundred and twenty-six and six hundred and twelve million.",
+   "bilder": [
+    {
+     "archiv": "File:Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg",
+     "hinweis": "Mar-a-Lago, 1999",
+     "suche": [
+      "palm beach mansion",
+      "florida estate palm trees"
+     ]
+    },
+    {
+     "karte": "$18M vs $612M",
+     "unter": "county value vs. Trump's statement"
+    }
+   ]
+  },
+  {
+   "text": "The judge called that an overvaluation of at least two thousand three hundred percent. Trump's defenders argue that a county tax value is far below what a real buyer would pay. Critics answer that Mar-a-Lago is legally restricted to use as a club, which makes it worth much less than a private mansion.",
+   "bilder": [
+    {
+     "karte": "2,300 %",
+     "unter": "overvaluation, per the judge"
+    },
+    {
+     "suche": [
+      "luxury mansion aerial",
+      "real estate appraisal"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Or take Trump's own apartment at the top of Trump Tower. For years his statements valued it as if it were around thirty thousand square feet. It is just under eleven thousand.",
+   "bilder": [
+    {
+     "archiv": "File:Trump Tower at 721 Fifth Avenue in NYC.jpg",
+     "hinweis": "Trump Tower, Manhattan",
+     "suche": [
+      "luxury penthouse interior",
+      "manhattan tower night"
+     ]
+    },
+    {
+     "karte": "30,000 vs 10,996",
+     "unter": "square feet"
+    }
+   ]
+  },
+  {
+   "text": "In September two thousand and twenty-three, before the trial even began, Justice Arthur Engoron ruled that the statements were fraudulent. At trial, Deutsche Bank people testified for both sides. A former risk officer said the statements were key to approving the loans. A former executive called by the defence said the bank wanted more of Trump's business.",
+   "bilder": [
+    {
+     "archiv": "File:New York State Supreme Courthouse 60 Centre Street from southwest.jpg",
+     "hinweis": "New York State Supreme Court",
+     "suche": [
+      "courthouse exterior",
+      "court building new york"
+     ]
+    },
+    {
+     "suche": [
+      "courtroom witness stand",
+      "court hearing room"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On February sixteenth, two thousand and twenty-four, the judge ordered Trump to pay about three hundred and fifty-five million dollars, plus interest. With interest, the total eventually grew to more than half a billion. The largest single part, about one hundred and sixty-eight million dollars, was the interest Trump had saved on his Deutsche Bank loans.",
+   "bilder": [
+    {
+     "karte": "$355 MILLION",
+     "unter": "+ interest, Feb. 2024"
+    },
+    {
+     "karte": "$168 MILLION",
+     "unter": "interest saved on Deutsche Bank loans"
+    }
+   ]
+  },
+  {
+   "text": "The judge wrote that the frauds shocked the conscience. But in August two thousand and twenty-five, the Appellate Division threw out the entire money penalty as an excessive fine under the Eighth Amendment of the US Constitution. The judges were deeply split. Two said the fraud finding was correct. Two others said the case should have been tried again.",
+   "bilder": [
+    {
+     "zitat": "The frauds found here leap off the page and shock the conscience.",
+     "quelle": "Justice Arthur Engoron, ruling, Feb. 16, 2024"
+    },
+    {
+     "archiv": "File:New York County Courthouse, Manhattan, New York (7237323614).jpg",
+     "hinweis": "New York County Courthouse",
+     "suche": [
+      "court building columns",
+      "appeals court"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The finding of liability survived, at least for now. Both sides took the case to New York's highest court, the Court of Appeals. In November two thousand and twenty-six, seventeen state attorneys general filed a brief supporting New York. At the time of this video, the court had not ruled.",
+   "bilder": [
+    {
+     "archiv": "File:Court of Appeals, 20 Eagle Street, Albany, New York.jpg",
+     "hinweis": "NY Court of Appeals, Albany",
+     "suche": [
+      "state court building",
+      "albany new york"
+     ]
+    },
+    {
+     "karte": "PENDING",
+     "unter": "New York Court of Appeals"
+    }
+   ]
+  },
+  {
+   "text": "To be clear, this was a civil case, not a criminal one. Donald Trump denies any wrongdoing, and his appeal is still pending. None of the findings are final.",
+   "bilder": [
+    {
+     "karte": "NOT FINAL",
+     "unter": "civil case · appeal pending"
+    },
+    {
+     "suche": [
+      "scales of justice",
+      "law books library"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "Who Was Fooled?"
+  },
+  {
+   "text": "Trump's lawyers make an argument that is hard to brush aside. No bank lost money. The loans were repaid. At a hearing in two thousand and twenty-four, one appellate judge asked whether there was any precedent for suing over deals where nobody lost anything.",
+   "bilder": [
+    {
+     "suche": [
+      "lawyer speaking court",
+      "appeals court hearing"
+     ]
+    },
+    {
+     "suche": [
+      "handshake bankers",
+      "bank office meeting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The Attorney General's office answers that New York law does not require a victim. Lying on financial statements is illegal, it argues, whether or not the money comes back. Markets only work if the numbers are honest. Otherwise, those who lie get cheaper money than those who don't.",
+   "bilder": [
+    {
+     "suche": [
+      "financial statement magnifying glass",
+      "stock market numbers"
+     ]
+    },
+    {
+     "karte": "NO VICTIM NEEDED?",
+     "unter": "the core of the dispute"
+    }
+   ]
+  },
+  {
+   "text": "And what about Deutsche Bank? It kept lending after a default and after a lawsuit against itself. Its own credit officers had lower numbers on their desks. Yet it was not a defendant in the New York case. Is a bank that knowingly discounts a client's figures, and lends anyway, a victim? Or a willing partner?",
+   "bilder": [
+    {
+     "archiv": "File:Frankfurt Deutsche Bank.jpg",
+     "hinweis": "Deutsche Bank towers, Frankfurt",
+     "suche": [
+      "bank skyscraper glass",
+      "financial district towers"
+     ]
+    },
+    {
+     "suche": [
+      "bank vault door",
+      "bank tower night"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So what does this mean for you? If you apply for a mortgage, the bank checks your payslips, your credit score and your bank statements. In many countries, a false statement on that form can be a crime.",
+   "bilder": [
+    {
+     "suche": [
+      "mortgage application form",
+      "person signing loan papers"
+     ]
+    },
+    {
+     "suche": [
+      "couple looking at house",
+      "house keys hand"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For the very richest clients, it works differently. Private banks lend against a personal guarantee, backed by a statement of wealth that the client's own company prepares. The bank may cut the numbers, but it keeps the relationship. Is that a different set of rules for billionaires? Or simply how banking works at that level?",
+   "bilder": [
+    {
+     "suche": [
+      "private jet airport",
+      "luxury yacht marina"
+     ]
+    },
+    {
+     "karte": "TWO SETS OF RULES?",
+     "unter": "you decide"
+    }
+   ]
+  },
+  {
+   "kapitel": "Epilogue",
+   "untertitel": "The Whale"
+  },
+  {
+   "text": "Deutsche Bank went whale hunting and caught exactly the client it wanted. It earned interest for two decades. It got its money back. And along the way it ended up in front of Congress, the Supreme Court and a New York fraud trial.",
+   "bilder": [
+    {
+     "archiv": "File:Frankfurt Deutsche Bank Headquarters.20140221.jpg",
+     "hinweis": "Deutsche Bank HQ, Frankfurt",
+     "suche": [
+      "frankfurt skyline night",
+      "bank skyscraper night"
+     ]
+    },
+    {
+     "suche": [
+      "whale ocean surface",
+      "ocean waves dark"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So here is the question. If a billionaire inflates his wealth, but the bank gets every dollar back, was anyone really harmed? Or is that exactly why the rules have to apply to everyone? Tell me in the comments. And for more stories about power and money, subscribe.",
+   "bilder": [
+    {
+     "karte": "WAS ANYONE HARMED?",
+     "unter": "tell us in the comments"
+    },
+    {
+     "suche": [
+      "city lights night timelapse",
+      "wall street night"
+     ]
+    }
+   ]
+  }
+ ]
+}
