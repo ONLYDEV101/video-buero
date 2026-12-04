@@ -380,6 +380,77 @@ def klangteppich(gesamt, schlaege, ziel, klicks=(), wischer=(), zufall=None):
 
 
 # ------------------------------------------------------------------ Episode
+def hook_hinter_person(tmp, titel, ende):
+    """05.12. Test: Hook-Titel HINTER der Person (Person freigestellt davor). Nur wenn im Anfang klar ein Mensch zu sehen ist.
+    Baut bild.mp4 im Anfang neu und gibt True zurueck; sonst False -> normaler Hook-Untertitel."""
+    if os.environ.get("HOOK_PERSON", "1") != "1" or not titel or ende < 1.0:
+        return False
+    try:
+        from rembg import remove, new_session
+        from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    except ImportError:
+        print("  Hook hinter Person: rembg fehlt -> normaler Hook"); return False
+    hk = os.path.join(tmp, "hk"); os.makedirs(hk, exist_ok=True)
+    run(["ffmpeg", "-y", "-i", "bild.mp4", "-t", f"{ende:.3f}", os.path.join("hk", "%04d.png")], cwd=tmp)
+    bilder = sorted(os.path.join(hk, f) for f in os.listdir(hk) if f.endswith(".png"))
+    if not bilder:
+        return False
+    sitzung = new_session("u2net_human_seg")
+    def maske(b):
+        return remove(b, session=sitzung, only_mask=True, post_process_mask=True)
+    erste = maske(Image.open(bilder[0]).convert("RGB"))
+    anteil = sum(erste.histogram()[128:]) / (W * H)
+    band = erste.crop((0, 300, W, 950)); im_band = sum(band.histogram()[128:]) / (W * 650)
+    if not (0.06 < anteil < 0.65 and im_band > 0.05):
+        print(f"  Hook hinter Person: keine klare Person (Anteil {anteil:.2f}, Band {im_band:.2f}) -> normaler Hook"); return False
+    worte = sauber(titel).upper().split()
+    for groesse in range(270, 110, -10):        # groesste Schrift, die in max. 3 Zeilen passt
+        schrift = ImageFont.truetype(os.path.join(tmp, "fonts", "Anton-Regular.ttf"), groesse)
+        zeilen, akt = [], ""
+        for w in worte:
+            probe = (akt + " " + w).strip()
+            if schrift.getlength(probe) <= W - 100 or not akt:
+                akt = probe
+            else:
+                zeilen.append(akt); akt = w
+        zeilen.append(akt)
+        if len(zeilen) <= 3 and all(schrift.getlength(z) <= W - 100 for z in zeilen):
+            break
+    hoehe = int(groesse * 1.05)
+    def verdeckt(o):          # Anteil der Schrift, den die Person verdeckt (Lesbarkeit!)
+        tm = Image.new("L", (W, H), 0); dd = ImageDraw.Draw(tm)
+        for k, z in enumerate(zeilen):
+            dd.text(((W - schrift.getlength(z)) / 2, o + k * hoehe), z, font=schrift, fill=255)
+        ges = sum(tm.histogram()[128:]) or 1
+        from PIL import ImageChops
+        return sum(ImageChops.multiply(tm, erste.point(lambda v: 255 if v > 128 else 0)).histogram()[128:]) / ges
+    oben, anteil_weg = min(((o, verdeckt(o)) for o in (230, 330, 450)), key=lambda x: x[1])
+    if anteil_weg > 0.22:
+        print(f"  Hook hinter Person: Person verdeckt {anteil_weg:.0%} der Schrift -> normaler Hook"); return False
+    for i, b in enumerate(bilder):
+        bild = Image.open(b).convert("RGB")
+        m = erste if i == 0 else maske(bild)
+        m = m.filter(ImageFilter.GaussianBlur(1.5))
+        t = min(1.0, i / 6)
+        ebene = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ebene)
+        for k, z in enumerate(zeilen):
+            x = (W - schrift.getlength(z)) / 2; y = oben + k * hoehe - int((1 - t) * 50)
+            d.text((x + 6, y + 8), z, font=schrift, fill=(0, 0, 0, int(150 * t)))
+            d.text((x, y), z, font=schrift, fill=(255, 229, 0, int(255 * t)) if k == len(zeilen) - 1 else (255, 255, 255, int(255 * t)))
+        bunt = Image.alpha_composite(bild.convert("RGBA"), ebene).convert("RGB")
+        bunt.paste(bild, (0, 0), m)
+        bunt.save(b)
+    run(["ffmpeg", "-y", "-framerate", str(FPS), "-i", os.path.join("hk", "%04d.png"), "-c:v", "libx264", "-preset", "veryfast",
+         "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "hook.mp4"], cwd=tmp)
+    n = len(bilder) / FPS
+    run(["ffmpeg", "-y", "-i", "hook.mp4", "-i", "bild.mp4", "-filter_complex",
+         f"[1:v]trim=start={n:.3f},setpts=PTS-STARTPTS[r];[0:v][r]concat=n=2:v=1:a=0[v]", "-map", "[v]",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild2.mp4"], cwd=tmp)
+    os.replace(os.path.join(tmp, "bild2.mp4"), os.path.join(tmp, "bild.mp4"))
+    print(f"  Hook hinter Person: {len(bilder)} Bilder, Person {anteil:.0%}, verdeckt {anteil_weg:.0%}, Schrift {groesse}, {len(zeilen)} Zeile(n)")
+    return True
+
+
 def episode(pfad):
     ep = json.load(open(pfad, encoding="utf-8"))
     eid = ep.get("id") or os.path.splitext(os.path.basename(pfad))[0]
@@ -463,7 +534,13 @@ def episode(pfad):
              "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild.mp4"], cwd=tmp)
         print(f"  {nr} Einstellungen, davon {pex} Stockclips und {len(fotos)} Archivfotos")
         # 4) Untertitel + Klang
-        untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), ep.get("titel", ""), fotos)
+        hook_ok = False
+        if len(zeitplan) > 1:
+            try:
+                hook_ok = hook_hinter_person(tmp, ep.get("hook_kurz") or ep.get("titel", ""), min(zeitplan[1][0], 3.0))
+            except Exception as e:
+                print("  Hook hinter Person übersprungen:", e)
+        untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), "" if hook_ok else ep.get("titel", ""), fotos)
         wechsel = [z[0] for z in zeitplan]
         klangteppich(gesamt, wechsel, os.path.join(tmp, "musik.wav"), [x[0] for x in fotos],
                      wechsel[1:] if ep.get("klang") == "voll" else [], zufall=random.Random(eid + "klang"))

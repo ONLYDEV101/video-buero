@@ -25,6 +25,7 @@ Von jeder Kategorie mindestens 1 Folge pro Tag (8 Folgen = Mix).
 Messwerte (24.11.): Reels werden im Schnitt nur 10–14 s von 35 s geschaut, Likes/Shares fast 0. Deshalb:
 1. **Hook in Szene 1** (max. 8 Wörter): Sofort die **konkreteste, schockierendste Tatsache** – keine Floskel wie „This sounds like fiction“. Gut: „The CIA secretly owned the world's top *encryption* company.“, „A U.S. bomber dropped *two nukes* on North Carolina.“ Schlecht: „This sounds like a conspiracy theory.“
 2. **`titel` = Hook-Titel auf dem Bildschirm** (erscheint gross in den ersten 2–3 s): max. 6 Wörter, Neugier-Lücke, verrät nicht alles. Z. B. „They Hid It Under A Hotel“, „The Ship That Wasn't A Ship“.
+   **`hook_kurz`** (Test seit 05.12.): 1–3 Wörter, z. B. „THEY LIED“, „IT WAS REAL“. Steht in Szene 1 ein Mensch im Bild (Archivfoto/Clip), wird dieser Text riesig HINTER die Person gesetzt (Person freigestellt davor) – ersetzt dann den `titel`-Hook. Fehlt eine Person, gilt `titel` wie gehabt.
 3. Szenen 2–6: Fakten in kurzen Sätzen (max. ~12 Wörter pro Szene), jede Szene bringt etwas Neues. Zahlen und Jahreszahlen machen es glaubwürdig. Ab Szene 3 eine **offene Schleife**: „But the strangest part came later.“
 4. Wendepunkt/Beweis: „In 1997, the documents were *declassified.*“
 5. Schluss: **eine Frage, auf die man kommentieren will** (Meinung, kein Ja/Nein-Wissen): „Would you have believed it in 1975?“, „What do you think they're hiding today?“ – dann „Follow for more files.“
