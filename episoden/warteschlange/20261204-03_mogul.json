@@ -1,0 +1,57 @@
+{
+  "id": "20261204-03_mogul",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Balloon That Fooled America",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "The 'Roswell crash' was a *top secret* spy balloon.",
+      "suche": [
+        "weather balloon sky",
+        "desert new mexico"
+      ]
+    },
+    {
+      "text": "It was *Project Mogul.* Its balloons listened for Soviet nuclear tests.",
+      "suche": [
+        "radar antenna",
+        "high altitude balloon"
+      ]
+    },
+    {
+      "text": "The Air Force admitted this in *1994.*",
+      "suche": [
+        "old documents",
+        "air force base"
+      ]
+    },
+    {
+      "text": "So what did *you* think was really inside?",
+      "suche": [
+        "military hangar",
+        "desert sunset"
+      ]
+    }
+  ],
+  "caption": "The most famous 'UFO crash' turned out to be a classified balloon built to spy on Soviet bomb tests. The Air Force said so in 1994. Did you know that? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#roswell",
+    "#statesecret",
+    "#declassified",
+    "#coldwar",
+    "#history"
+  ],
+  "quellen": [
+    "Report of Air Force Research Regarding the 'Roswell Incident' (USAF, July 1994)",
+    "The Roswell Report: Case Closed (USAF, 1997)"
+  ],
+  "story_frage": "The Roswell debris was a secret Air Force spy balloon.",
+  "archiv_begriffe": [
+    "Project Mogul",
+    "Roswell balloon",
+    "Roswell Army Air Field"
+  ],
+  "buch_suche": "Roswell Project Mogul book"
+}

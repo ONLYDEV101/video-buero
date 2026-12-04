@@ -1,0 +1,106 @@
+{
+  "id": "20261204-05_pluto",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Nuclear Engine Called The Flying Crowbar",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "America built a *nuclear-powered missile* that never needed to land, powered by a reactor.",
+      "suche": [
+        "nuclear reactor",
+        "missile in flight"
+      ]
+    },
+    {
+      "text": "It was *Project Pluto,* a program run from 1957 by the Air Force and the AEC.",
+      "suche": [
+        "desert nevada",
+        "old documents"
+      ]
+    },
+    {
+      "text": "A nuclear reactor would *heat the air* to drive a ramjet engine, with no fuel tanks.",
+      "suche": [
+        "jet engine",
+        "glowing hot metal"
+      ]
+    },
+    {
+      "text": "The goal: a *supersonic, low-altitude* cruise missile with a huge range.",
+      "suche": [
+        "supersonic jet",
+        "radar screen"
+      ]
+    },
+    {
+      "text": "The program's own nickname was the *Flying Crowbar,* a name that stuck.",
+      "suche": [
+        "crowbar tool",
+        "industrial machinery"
+      ]
+    },
+    {
+      "text": "In May 1961, the first engine, *Tory-IIA,* roared to life on a railroad car for a few seconds.",
+      "suche": [
+        "railroad tracks",
+        "engine test fire"
+      ]
+    },
+    {
+      "text": "The test site was built on eight square miles of *Nevada desert,* at Jackass Flats.",
+      "suche": [
+        "desert flats",
+        "test site fence"
+      ]
+    },
+    {
+      "text": "The problem: its exhaust would be *radioactive.* It would have left a trail of dust over everything below.",
+      "suche": [
+        "radiation warning sign",
+        "dust cloud"
+      ]
+    },
+    {
+      "text": "Testing stayed in the remote *Nevada desert,* so the full engine was never flown.",
+      "suche": [
+        "empty desert road",
+        "warning sign"
+      ]
+    },
+    {
+      "text": "In 1964, the Air Force and the AEC *cancelled* it. The total cost was about $260 million.",
+      "suche": [
+        "cancelled stamp",
+        "stack of money"
+      ]
+    },
+    {
+      "text": "A weapon too *dangerous* even for a war. Would you have *built* it?",
+      "suche": [
+        "nuclear explosion",
+        "dark sky"
+      ]
+    }
+  ],
+  "caption": "The U.S. once built and ran a nuclear ramjet engine on a railroad car in the Nevada desert. It was meant to power a cruise missile that spread radioactive exhaust. Would you have built it? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#nuclear",
+    "#declassified",
+    "#statesecret",
+    "#history"
+  ],
+  "quellen": [
+    "Nevada Field Office, U.S. DOE: 'Project Pluto Studied Nuclear Ramjet Propulsion' (DOE/NV-763, Nevada National Security Site)",
+    "OSTI record 7049026: 'The flying crowbar' (Project Pluto development history)"
+  ],
+  "story_frage": "The U.S. once built a nuclear-powered cruise missile engine.",
+  "archiv_begriffe": [
+    "Project Pluto",
+    "Tory-IIA",
+    "Supersonic Low Altitude Missile"
+  ],
+  "buch_suche": "Project Pluto nuclear ramjet book"
+}

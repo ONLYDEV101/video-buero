@@ -1,0 +1,72 @@
+{
+  "id": "20261204-07_kyshtym",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Disaster Moscow Denied",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A Soviet nuclear waste tank *exploded.* The world didn't hear.",
+      "suche": [
+        "nuclear plant",
+        "dark winter forest"
+      ]
+    },
+    {
+      "text": "It happened on *29 September 1957* at the Mayak plant near Kyshtym.",
+      "suche": [
+        "russian landscape",
+        "factory chimney"
+      ]
+    },
+    {
+      "text": "The Soviets kept it *secret.*",
+      "suche": [
+        "barbed wire fence",
+        "old map"
+      ]
+    },
+    {
+      "text": "In 1976, exiled biologist *Zhores Medvedev* wrote about it in the West.",
+      "suche": [
+        "old newspaper",
+        "typewriter"
+      ]
+    },
+    {
+      "text": "Moscow kept *denying* it until 1989.",
+      "suche": [
+        "old documents",
+        "soviet flag"
+      ]
+    },
+    {
+      "text": "The CIA knew of an accident, yet some files called early accounts *exaggerated.* Who do you trust?",
+      "suche": [
+        "cia headquarters",
+        "file folders"
+      ]
+    }
+  ],
+  "caption": "A Soviet nuclear accident in 1957 stayed hidden for decades. A scientist told the West in 1976, and Moscow only admitted it in 1989. Who do you think should have spoken up first? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#kyshtym",
+    "#declassified",
+    "#nuclear",
+    "#history"
+  ],
+  "quellen": [
+    "Environment & Society Portal (Arcadia): 'Nuclear Disaster at Kyshtym, 1957, and the Politics of the Cold War'",
+    "Zhores Medvedev, New Scientist, 1976",
+    "CIA Reading Room: Kyshtym-related document (1523219)",
+    "OSTI 5254763: Analysis of the alleged Kyshtym disaster"
+  ],
+  "story_frage": "The Soviets denied a 1957 nuclear disaster until 1989.",
+  "archiv_begriffe": [
+    "Kyshtym disaster",
+    "Mayak plutonium plant",
+    "Chelyabinsk"
+  ],
+  "buch_suche": "Kyshtym disaster Mayak book"
+}

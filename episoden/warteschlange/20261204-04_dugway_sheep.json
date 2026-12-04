@@ -1,0 +1,71 @@
+{
+  "id": "20261204-04_dugway_sheep",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "The Sheep Of Skull Valley",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Thousands of sheep dropped dead in *one valley.*",
+      "suche": [
+        "sheep flock field",
+        "utah desert"
+      ]
+    },
+    {
+      "text": "It was *March 1968,* near the Dugway Proving Ground in Utah.",
+      "suche": [
+        "desert military base",
+        "road sign utah"
+      ]
+    },
+    {
+      "text": "The Army said it had run *no dangerous tests.*",
+      "suche": [
+        "army officer",
+        "old newspaper"
+      ]
+    },
+    {
+      "text": "A leaked report then showed a jet had *sprayed nerve agent VX.*",
+      "suche": [
+        "military jet",
+        "document stamp"
+      ]
+    },
+    {
+      "text": "Estimates of the dead range from about *3,800 to 6,000.*",
+      "suche": [
+        "empty pasture",
+        "fence farm"
+      ]
+    },
+    {
+      "text": "The Army later paid the main rancher *$376,685.* Did they tell the full story?",
+      "suche": [
+        "money cash",
+        "old farmhouse"
+      ]
+    }
+  ],
+  "caption": "A nerve agent test drifted into a Utah valley in 1968 and killed thousands of sheep. The Army first denied it, then a leaked report told another story. Should the public have been told sooner? Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#declassified",
+    "#conspiracy",
+    "#utah",
+    "#coldwar",
+    "#history"
+  ],
+  "quellen": [
+    "Smithsonian Magazine: 'How the Death of 6,000 Sheep Spurred an American Debate on Chemical Weapons'",
+    "Salt Lake Tribune reporting (1998) on the Army's report confirming VX",
+    "Axios Salt Lake City, 11 March 2024: Dugway sheep incident"
+  ],
+  "story_frage": "The Army once denied a nerve gas test killed thousands of sheep.",
+  "archiv_begriffe": [
+    "Dugway Proving Ground",
+    "Skull Valley Utah",
+    "VX nerve agent"
+  ],
+  "buch_suche": "Dugway sheep incident chemical weapons book"
+}

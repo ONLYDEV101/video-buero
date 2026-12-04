@@ -1,0 +1,71 @@
+{
+  "id": "20261204-08_orion",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "The Spaceship Powered By Bombs",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The U.S. designed a *spaceship* pushed by atomic bombs.",
+      "suche": [
+        "rocket launch",
+        "atomic explosion"
+      ]
+    },
+    {
+      "text": "It was *Project Orion,* started at General Atomics in 1958.",
+      "suche": [
+        "blueprint",
+        "old laboratory"
+      ]
+    },
+    {
+      "text": "Bombs would explode *behind* a huge steel pusher plate.",
+      "suche": [
+        "steel plate",
+        "shock wave"
+      ]
+    },
+    {
+      "text": "In 1959, a small model called *Hot Rod* flew on conventional explosives.",
+      "suche": [
+        "model rocket",
+        "rocket test fire"
+      ]
+    },
+    {
+      "text": "The 1963 test ban treaty *killed* the idea.",
+      "suche": [
+        "old treaty document",
+        "space earth"
+      ]
+    },
+    {
+      "text": "Planners dreamed of *Saturn.* Would you have flown on it?",
+      "suche": [
+        "saturn planet",
+        "astronaut"
+      ]
+    }
+  ],
+  "caption": "A real U.S. project planned a spaceship driven by nuclear bombs. A small model flew in 1959 on chemical explosives, then the 1963 test ban ended the dream. Would you have boarded it? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#space",
+    "#nuclear",
+    "#declassified",
+    "#coldwar",
+    "#history"
+  ],
+  "quellen": [
+    "Smithsonian National Air and Space Museum: Propulsion Test Vehicle, Project Orion (Hot Rod), Point Loma 1959",
+    "Centauri Dreams: Project Orion articles",
+    "Project Orion at General Atomics, 1958 (Physics Today review of 'Project Orion: The True Story of the Atomic Spaceship')"
+  ],
+  "story_frage": "The U.S. once designed a spaceship powered by nuclear bombs.",
+  "archiv_begriffe": [
+    "Project Orion nuclear",
+    "Orion Hot Rod model",
+    "nuclear pulse propulsion"
+  ],
+  "buch_suche": "Project Orion atomic spaceship book"
+}

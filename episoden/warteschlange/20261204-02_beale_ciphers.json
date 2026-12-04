@@ -1,0 +1,77 @@
+{
+  "id": "20261204-02_beale_ciphers",
+  "sprache": "en",
+  "label": "Unsolved Mystery",
+  "titel": "The Treasure Code Nobody Cracked",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Three coded pages may point to *buried treasure.*",
+      "suche": [
+        "old cipher paper",
+        "treasure map"
+      ]
+    },
+    {
+      "text": "They appeared in an *1885 pamphlet* from Lynchburg, Virginia.",
+      "suche": [
+        "old pamphlet",
+        "vintage printing press"
+      ]
+    },
+    {
+      "text": "It says Beale buried *gold and silver* in Bedford County.",
+      "suche": [
+        "virginia mountains",
+        "gold coins"
+      ]
+    },
+    {
+      "text": "Cipher number two was solved. Its key was the *Declaration of Independence.*",
+      "suche": [
+        "declaration of independence",
+        "old handwriting"
+      ]
+    },
+    {
+      "text": "The other two *ciphers* have resisted every attempt.",
+      "suche": [
+        "codebreaker computer",
+        "numbers screen"
+      ]
+    },
+    {
+      "text": "It was *never found.* Some doubt it was real.",
+      "suche": [
+        "digging shovel",
+        "forest trail"
+      ]
+    },
+    {
+      "text": "Real vault, or clever hoax? *What's your guess?*",
+      "suche": [
+        "old safe",
+        "treasure chest"
+      ]
+    }
+  ],
+  "caption": "A coded pamphlet from 1885 claims a fortune is buried in Virginia, and two of the three codes are still unbroken. Real treasure or a hoax? Tell us what you think. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#unsolved",
+    "#mystery",
+    "#cipher",
+    "#treasure",
+    "#history"
+  ],
+  "quellen": [
+    "The Beale Papers (pamphlet, Lynchburg, Virginia, 1885)",
+    "NSA declassified documents: 'The Beale Papers' (nsa.gov)"
+  ],
+  "story_frage": "The Beale cipher treasure has never been found.",
+  "archiv_begriffe": [
+    "Beale ciphers",
+    "Beale Papers",
+    "Bedford County Virginia"
+  ],
+  "buch_suche": "Beale ciphers treasure book"
+}
