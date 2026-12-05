@@ -1,0 +1,674 @@
+{
+ "id": "doku_ruestung_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "The Arms Maker That Rose 20x When War Came To Europe | Documentary",
+ "hashtags": [
+  "#documentary",
+  "#defense",
+  "#stockmarket",
+  "#Rheinmetall",
+  "#war"
+ ],
+ "quellen": [
+  "SIPRI, 'Trends in World Military Expenditure, 2025', fact sheet and press release, 27 April 2026",
+  "SIPRI, 'The SIPRI Top 100 Arms-producing and Military Services Companies, 2024', 1 December 2025",
+  "Dwight D. Eisenhower, Farewell Address, 17 January 1961 (National Archives / Eisenhower Presidential Library)",
+  "Olaf Scholz, government statement to the Bundestag, 27 February 2022 (bundesregierung.de)",
+  "Deutsche Börse / STOXX, 'Rheinmetall to be included in DAX', 3 March 2023",
+  "Rheinmetall AG, annual report 2025 (11 March 2026), Q2 2026 (29 July 2026) and Q3 2026 (5 November 2026) releases; opening of Unterlüß plant, 27 August 2025",
+  "NATO, The Hague Summit Declaration, 25 June 2025; Reuters reporting on Adm. Rob Bauer, October 2023",
+  "German Bundestag, constitutional amendment on the debt brake, 18 March 2025; federal budgets 2026 and 2027",
+  "CNN, Bloomberg, NYT, July 2024: reported Russian plot against Rheinmetall CEO; AFP, 29 July 2026; boerse.de share data, December 2026",
+  "CSIS (Mark Cancian), analyses of U.S. aid to Ukraine, 2023–2024; Morningstar, 'How ESG Funds Learned to Love Weapons', 2025; European Commission notice on sustainable finance and defence, 17 June 2025"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay.",
+ "thumbnail": {
+  "zeilen": [
+   "WAR MADE IT 20x",
+   "WHO GETS RICH?"
+  ]
+ },
+ "abschnitte": [
+  {
+   "text": "On the twenty third of February, twenty twenty two, one share of a German arms maker called Rheinmetall cost about ninety seven euros. The next morning, Russian tanks rolled into Ukraine. Three and a half years later, that same share traded at just over two thousand euros. More than twenty times as much.",
+   "bilder": [
+    {
+     "karte": "€96.80",
+     "unter": "one Rheinmetall share, 23 Feb 2022"
+    },
+    {
+     "suche": [
+      "stock market screen numbers",
+      "trading screen red green"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hundreds of thousands of soldiers and civilians have been killed or wounded in this war. Cities have been flattened. And on the other side of the ledger, the world's biggest weapons companies have booked record revenues, year after year.",
+   "bilder": [
+    {
+     "suche": [
+      "destroyed city buildings ruins",
+      "war ruins street"
+     ]
+    },
+    {
+     "suche": [
+      "weapons factory workers",
+      "military equipment production"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then something strange happened. While the war was still raging, the champion of this boom lost more than sixty percent of its value. Every time diplomats talked about peace, the shares fell. So who really gets rich when war comes back to Europe? And is it possible that, without knowing it, one of them is you?",
+   "bilder": [
+    {
+     "suche": [
+      "stock chart falling red",
+      "financial newspaper stock pages"
+     ]
+    },
+    {
+     "karte": "WHO PROFITS?",
+     "unter": "from the war in Europe"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Warning"
+  },
+  {
+   "text": "To understand this story, we have to go back to January nineteen sixty one. In a farewell speech to the nation, three days before leaving office, President Dwight D. Eisenhower issued a warning. It was not a pacifist talking. It was the five star general who had led the Allied invasion of Normandy.",
+   "bilder": [
+    {
+     "suche": [
+      "vintage television broadcast 1960s",
+      "old tv set black and white"
+     ]
+    },
+    {
+     "suche": [
+      "old microphone radio studio",
+      "vintage film projector"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Eisenhower explained that America now had something it had never had before. A permanent armaments industry of vast proportions. Millions of people worked in it, and it absorbed enormous sums of money. Then he said the sentence that would become famous.",
+   "bilder": [
+    {
+     "suche": [
+      "factory assembly line vintage",
+      "industrial plant smoke chimneys"
+     ]
+    },
+    {
+     "zitat": "In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.",
+     "quelle": "Dwight D. Eisenhower, 17 January 1961"
+    }
+   ]
+  },
+  {
+   "text": "His point was simple. When an industry earns its money from preparing for war, it develops its own interests. It hires lobbyists, it creates jobs in important constituencies, and it has every reason to argue that the danger is growing. That does not make the danger fake. But it means that someone has a stake in the answer.",
+   "bilder": [
+    {
+     "suche": [
+      "government building columns",
+      "capitol building washington"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For decades after the Cold War ended, Europe largely ignored that question, because there was not much money to fight over. Armies shrank. Budgets were cut. Many banks and pension funds refused to touch weapons makers at all. In Germany, defense spending stayed well below two percent of economic output for more than three decades.",
+   "bilder": [
+    {
+     "suche": [
+      "empty military barracks",
+      "old army trucks parked"
+     ]
+    },
+    {
+     "karte": "BELOW 2%",
+     "unter": "German defense spending, 1990s to 2024"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "The Turning Point"
+  },
+  {
+   "text": "On the twenty fourth of February, twenty twenty two, that world ended. Russia launched its full scale invasion of Ukraine. Three days later, on a Sunday, German Chancellor Olaf Scholz stood in front of the Bundestag, the German parliament, and gave a speech that changed the country's course.",
+   "bilder": [
+    {
+     "suche": [
+      "tanks moving on road",
+      "military convoy highway"
+     ]
+    },
+    {
+     "suche": [
+      "parliament plenary hall",
+      "politician speech podium"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He called the invasion a Zeitenwende, a turning point in history. And he promised two things. A one off special fund of one hundred billion euros, roughly one hundred and ten billion dollars, to modernise Germany's armed forces. And from now on, more than two percent of economic output for defense, every year.",
+   "bilder": [
+    {
+     "karte": "€100 BILLION",
+     "unter": "special fund for the armed forces"
+    },
+    {
+     "zitat": "The 24th of February 2022 marks a Zeitenwende in the history of our continent.",
+     "quelle": "Olaf Scholz, Bundestag, 27 February 2022"
+    }
+   ]
+  },
+  {
+   "text": "Investors understood immediately what this meant. Within about a month, Rheinmetall's share price had more than doubled. A Swedish financial site counted it as the best performer among the twenty largest defense stocks in the world.",
+   "bilder": [
+    {
+     "suche": [
+      "stock exchange trading floor",
+      "stock ticker screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A year later, the company reached a milestone that would have been unthinkable a few years earlier. On the twentieth of March, twenty twenty three, Rheinmetall entered the DAX, Germany's index of its forty biggest listed companies. It took the place of a dialysis company, Fresenius Medical Care. A weapons maker replaced a healthcare company in the heart of the German stock market.",
+   "bilder": [
+    {
+     "suche": [
+      "frankfurt stock exchange",
+      "stock exchange building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Rheinmetall was not alone. Across Europe, shares of tank makers, radar specialists, missile builders and shipyards climbed. According to the index provider Stoxx, a European aerospace and defense index rose by one hundred and sixty five percent in the three years from March twenty twenty two.",
+   "bilder": [
+    {
+     "suche": [
+      "radar antenna military",
+      "military aircraft hangar"
+     ]
+    },
+    {
+     "karte": "+165%",
+     "unter": "European defense index, 2022–2025"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The Gold Rush"
+  },
+  {
+   "text": "Wars are fought with ammunition, and this one consumes it on a scale Europe had not seen in generations. Artillery shells of the NATO standard caliber, one hundred and fifty five millimeters, became the most wanted product on the continent. And suddenly, sellers set the price.",
+   "bilder": [
+    {
+     "suche": [
+      "artillery shells factory",
+      "ammunition production line"
+     ]
+    },
+    {
+     "suche": [
+      "artillery cannon firing",
+      "howitzer firing field"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In October twenty twenty three, NATO's most senior military officer, Dutch Admiral Rob Bauer, said publicly that the price of one such shell had risen from around two thousand euros before the invasion to around eight thousand. Other contracts came in lower. But the direction was clear.",
+   "bilder": [
+    {
+     "karte": "€2,000 → €8,000",
+     "unter": "price per shell, per NATO's Adm. Bauer"
+    },
+    {
+     "suche": [
+      "military officer press conference",
+      "nato flags"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In August twenty twenty five, Rheinmetall opened a new ammunition plant in Unterlüß, a village in northern Germany. NATO Secretary General Mark Rutte came to the ceremony. The company said it had invested nearly half a billion euros and that the plant should produce three hundred and fifty thousand artillery shells a year by twenty twenty seven.",
+   "bilder": [
+    {
+     "suche": [
+      "factory opening ceremony",
+      "industrial factory exterior germany"
+     ]
+    },
+    {
+     "suche": [
+      "artillery shells stacked",
+      "metal factory production"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The numbers on the balance sheet followed. For twenty twenty five, Rheinmetall reported sales of nine point nine billion euros, up twenty nine percent, and an operating profit of one point eight billion. Its order backlog stood at almost sixty four billion euros. Shareholders were offered a dividend of eleven euros fifty per share.",
+   "bilder": [
+    {
+     "karte": "€63.8 BILLION",
+     "unter": "Rheinmetall backlog, end of 2025"
+    },
+    {
+     "suche": [
+      "annual report documents",
+      "business meeting boardroom"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Worldwide, the picture was the same. The Stockholm International Peace Research Institute, known as SIPRI, tracks the hundred largest arms companies on the planet. In twenty twenty four, their combined arms revenues reached a record six hundred and seventy nine billion dollars.",
+   "bilder": [
+    {
+     "karte": "$679 BILLION",
+     "unter": "Top 100 arms revenues, 2024 (SIPRI)"
+    },
+    {
+     "suche": [
+      "missile launcher military parade",
+      "fighter jets flying formation"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "American companies took almost half of that. But the fastest growth came from Europe, where the arms revenues of the companies in the ranking, Russia excluded, rose by thirteen percent. And Russia's two companies in the ranking, the state conglomerate Rostec and the United Shipbuilding Corporation, increased their arms revenues by twenty three percent.",
+   "bilder": [
+    {
+     "suche": [
+      "shipyard crane warship",
+      "naval ship construction"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The boom also made Rheinmetall's chief executive, Armin Papperger, a target. In July twenty twenty four, CNN reported, citing American and Western officials, that U.S. intelligence had uncovered a Russian plan to assassinate him, and that German authorities had stepped in. The Kremlin rejected the report. Rheinmetall declined to comment.",
+   "bilder": [
+    {
+     "suche": [
+      "security guards bodyguards",
+      "police car night germany"
+     ]
+    },
+    {
+     "suche": [
+      "surveillance camera building",
+      "dark car street night"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Bill"
+  },
+  {
+   "text": "Every euro of revenue for an arms company is a euro from a government budget. And those budgets have exploded. According to SIPRI, world military spending reached two thousand eight hundred and eighty seven billion dollars in twenty twenty five. Almost three trillion. The highest figure the institute has ever recorded.",
+   "bilder": [
+    {
+     "karte": "$2.89 TRILLION",
+     "unter": "world military spending, 2025"
+    },
+    {
+     "suche": [
+      "money printing press",
+      "stacks of banknotes"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Europe's military spending jumped by fourteen percent, to eight hundred and sixty four billion dollars. Germany spent one hundred and fourteen billion dollars, the fourth highest military budget in the world, behind only the United States, China and Russia. For the first time since nineteen ninety, it was above two percent of its economic output.",
+   "bilder": [
+    {
+     "karte": "$114 BILLION",
+     "unter": "Germany, 4th largest military spender"
+    },
+    {
+     "suche": [
+      "german soldiers training",
+      "bundeswehr vehicles"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "To make this possible, Germany even changed its constitution. In March twenty twenty five, the outgoing Bundestag voted five hundred and thirteen to two hundred and seven to loosen the debt brake, the strict constitutional limit on government borrowing. Defense spending above one percent of economic output is now effectively exempt.",
+   "bilder": [
+    {
+     "suche": [
+      "parliament vote session",
+      "politicians voting hall"
+     ]
+    },
+    {
+     "suche": [
+      "parliament building berlin",
+      "german flag building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Read that again. Above a certain level, there is effectively no constitutional borrowing limit for defense. For the next budget year, twenty twenty seven, parliament approved defense spending of around one hundred and thirty nine billion euros, including the special fund. That is about one hundred and sixty billion dollars, in one year.",
+   "bilder": [
+    {
+     "karte": "≈ €139 BILLION",
+     "unter": "German defense budget for 2027"
+    },
+    {
+     "suche": [
+      "government budget documents",
+      "calculator documents desk"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In June twenty twenty five, NATO members went further. At their summit in The Hague, they promised to spend five percent of their economic output on defense and security by twenty thirty five. Three and a half percent for core defense, and up to one and a half percent for things like infrastructure and resilience.",
+   "bilder": [
+    {
+     "suche": [
+      "nato summit flags",
+      "international summit leaders"
+     ]
+    },
+    {
+     "karte": "5% BY 2035",
+     "unter": "NATO's new spending target"
+    }
+   ]
+  },
+  {
+   "text": "In the United States, the money flows just as freely. SIPRI notes that Congress has already approved more than one trillion dollars for the military in twenty twenty six. And much of what was called aid to Ukraine never left America. Analysts at the Washington think tank CSIS estimated that around ninety percent of U.S. military aid was spent in the United States, to build new weapons or replace old ones.",
+   "bilder": [
+    {
+     "karte": "≈ 90%",
+     "unter": "of U.S. military aid spent in the U.S. (CSIS)"
+    },
+    {
+     "suche": [
+      "pentagon building aerial",
+      "us flag government building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That is not a scandal in itself. Governments buy weapons from their own factories. But it shows who sits at the end of the pipeline. Not only soldiers at the front. Also the shareholders of the companies that refill the warehouses.",
+   "bilder": [
+    {
+     "suche": [
+      "warehouse military supplies",
+      "ammunition crates stacked"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "Bad News: Peace"
+  },
+  {
+   "text": "Now comes the part of the story that makes many people uncomfortable. In November twenty twenty five, the United States and Ukraine reported progress on a framework for a peace deal. On that day, shares of Rheinmetall, the radar maker Hensoldt and the gearbox maker Renk fell by almost five percent.",
+   "bilder": [
+    {
+     "suche": [
+      "stock market falling screen",
+      "trader worried screens"
+     ]
+    },
+    {
+     "suche": [
+      "diplomats negotiation table",
+      "handshake politicians"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In December, it happened again, when American officials talked about security guarantees for Kyiv. Market commentators openly worried that an end to the fighting could also end what they called a super cycle for defense stocks. Good news for Ukraine, bad news for the portfolio.",
+   "bilder": [
+    {
+     "suche": [
+      "financial news tv studio",
+      "newspaper headlines stock market"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The industry pushed back. European rearmament, analysts argued, does not depend on Ukraine alone. NATO's new targets would keep the orders coming for years, whatever happens at the front. But by then, the market had started to doubt the dream of endless growth.",
+   "bilder": [
+    {
+     "suche": [
+      "business analyst presentation charts",
+      "conference room presentation"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rheinmetall's share price had peaked in October twenty twenty five. By July twenty twenty six, according to the news agency AFP, it was around forty percent lower, even as the company reported record quarterly results. Then, in November, came the real blow.",
+   "bilder": [
+    {
+     "suche": [
+      "red stock chart decline",
+      "stock market board"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the fifth of November, twenty twenty six, Rheinmetall cut its forecast for the year for a second time. A huge order for Boxer armoured vehicles from the German army was expected to slip into twenty twenty seven, and approvals for artillery ammunition were coming later than planned. The share closed around sixteen percent lower in a single day.",
+   "bilder": [
+    {
+     "karte": "−16%",
+     "unter": "Rheinmetall shares, 5 November 2026"
+    },
+    {
+     "suche": [
+      "armored vehicle military",
+      "military trucks convoy"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By early December twenty twenty six, a Rheinmetall share cost around seven hundred and sixty five euros. More than sixty percent below its peak. And yet still almost eight times what it cost the day before the invasion. Anyone who bought early became very rich. Anyone who bought at the top lost more than half their money.",
+   "bilder": [
+    {
+     "karte": "≈ €765",
+     "unter": "December 2026 · peak was over €2,000"
+    },
+    {
+     "suche": [
+      "investor looking at phone stock app",
+      "person reading stock chart laptop"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Who Profits?"
+  },
+  {
+   "text": "So who are the winners? The obvious answer is the shareholders. Large investment funds, pension funds, and private investors who bought before the world woke up. Their gains came from a decision that every taxpayer pays for.",
+   "bilder": [
+    {
+     "suche": [
+      "wealthy businessman office city view",
+      "investment bank office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then there are the financial firms. For years, sustainable funds avoided weapons makers. That changed after the invasion. According to Morningstar, UBS, Allianz and DWS dropped their ten percent thresholds for military production in such funds. And in June twenty twenty five, the European Commission confirmed that EU disclosure rules for sustainable investment do not require defense companies to be excluded.",
+   "bilder": [
+    {
+     "suche": [
+      "bank tower glass facade",
+      "financial district skyscrapers"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By the first quarter of twenty twenty five, thirty five percent of European sustainable funds held some defense stocks, up from twenty four percent four years earlier. Weapons, it seems, had become sustainable. Is that an honest rethink about security, or simply chasing returns?",
+   "bilder": [
+    {
+     "karte": "35%",
+     "unter": "of EU sustainable funds held defense stocks"
+    },
+    {
+     "suche": [
+      "investor charts screen office",
+      "portfolio documents pen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But there is another side, and it deserves a fair hearing. Supporters argue that weapons in the hands of a country under attack save lives, and that deterrence only works if factories can actually produce. Europe had let its stockpiles run so low that it could not keep up with Russia's output. Without profits, they say, no one builds a new factory.",
+   "bilder": [
+    {
+     "suche": [
+      "ukrainian soldiers artillery",
+      "soldier in trench"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Critics answer that this is exactly the logic Eisenhower warned about. An industry that is valued on growth needs ever bigger budgets. It needs threats to remain credible. And it gains influence over the very governments that decide how big those threats are.",
+   "bilder": [
+    {
+     "suche": [
+      "lobby corridor government",
+      "men in suits walking corridor"
+     ]
+    },
+    {
+     "zitat": "We must guard against the acquisition of unwarranted influence.",
+     "quelle": "Dwight D. Eisenhower, 1961"
+    }
+   ]
+  },
+  {
+   "text": "Both things can be true at the same time. A war can be real, the threat can be real, and someone can still be making a fortune from it. The question is not whether we need defense. The question is who controls the price, and who controls the narrative.",
+   "bilder": [
+    {
+     "suche": [
+      "chess pieces board close up",
+      "scales of justice"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "You may think none of this concerns you. But if you have a pension, a life insurance policy, or a simple world stock index fund, there is a good chance that defense companies are already in it. Part of your retirement may be quietly riding on the arms race.",
+   "bilder": [
+    {
+     "suche": [
+      "pension savings documents",
+      "person checking bank app phone"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And then there is the bill. The extra billions for defense are largely borrowed. Interest on that debt will be paid by taxpayers for decades. Every euro that goes into a tank or a shell cannot go into a school, a hospital or a lower tax rate. That is not an opinion. That is simply how a budget works.",
+   "bilder": [
+    {
+     "suche": [
+      "tax documents calculator",
+      "school classroom empty"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Of course, you could also lose from peace, if you bought in at the top. That is perhaps the strangest lesson of this story. Markets do not care whether a war ends well or badly. They only care whether the orders keep coming.",
+   "bilder": [
+    {
+     "suche": [
+      "stock trader screens night",
+      "financial charts monitor dark room"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "As of early December twenty twenty six, there is still no ceasefire in Ukraine. Talks mediated by the United States have not produced a deal, and the two sides remain far apart. Europe's factories keep running. And the order books, for now, keep filling up.",
+   "bilder": [
+    {
+     "suche": [
+      "factory night lights",
+      "production line workers"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 8",
+   "untertitel": "Who Decides?"
+  },
+  {
+   "text": "Sixty five years ago, an old general warned his country about an alliance between the military and the industry that supplies it. He did not say it was evil. He said citizens had to stay alert, so that security and liberty could prosper together.",
+   "bilder": [
+    {
+     "suche": [
+      "old american flag waving",
+      "vintage newsreel"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Today, that alliance is listed on the stock exchange. Its value rises with every threat and falls with every peace talk. So here is my question to you. Is it right that people make fortunes from rearmament, as long as it keeps us safe? Or should war profits be taxed or limited? Tell me in the comments what you think.",
+   "bilder": [
+    {
+     "karte": "YOUR VIEW?",
+     "unter": "should war profits be limited?"
+    },
+    {
+     "suche": [
+      "person typing comment smartphone",
+      "city crowd walking"
+     ]
+    }
+   ]
+  }
+ ],
+ "beschreibung": "On the day before Russia invaded Ukraine, one share of German arms maker Rheinmetall cost about 97 euros. Three and a half years later it traded above 2,000. Then, with the war still raging, it lost more than 60 percent of its value. Who really gets rich when war comes back to Europe, and could one of them be you?\n\nChapters:\n0:00 Who profits?\n0:59 The Warning\n2:25 The Turning Point\n4:06 The Gold Rush\n6:29 The Bill\n9:03 Bad News: Peace\n11:05 Who Profits?\n13:06 What It Means For You\n14:28 Who Decides?\n\nShare prices are approximate and based on published market data at the time of writing. This video is journalism, not financial advice."
+}
