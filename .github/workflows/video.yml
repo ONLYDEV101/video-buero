@@ -134,7 +134,7 @@ jobs:
           # zu US-Zeiten (13/17/21 UTC). Die anderen Läufe gehen nur auf YouTube (Folge zählt trotzdem als gepostet).
           # GitHub startet geplante Läufe oft 1-2 h später -> Zeitfenster statt exakter Stunde (ergibt ~3 Reels/Tag)
           H=$(date -u +%-H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" -lt 15 ]; then   # 02.12.: ab 15 UTC -> weiter 3 Reels/Tag
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" -lt 18 ]; then   # 05.12.: IG-Reichweite eingebrochen -> nur noch 2 Reels/Tag (ab 18 UTC)
             echo "Instagram-Pause in diesem Lauf (nur YouTube)."; exit 0
           fi
           python -u scripts/post_instagram.py out/*.mp4
