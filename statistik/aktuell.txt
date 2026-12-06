@@ -31,14 +31,14 @@ KONTO @redacted.files.true: 5 Follower, 52 Beiträge
 {"zeit": "2026-11-26T18:12", "typ": "VIDEO", "titel": "The U.S. hid a nuclear missile plan under a 'science base' i", "likes": 3, "kommentare": 0, "views": 171, "reach": 148, "saved": 0, "shares": 0, "total_interactions": 3, "ig_reels_avg_watch_time": 11752, "ig_reels_video_view_total_time": 1751153}
 {"zeit": "2026-11-26T14:40", "typ": "VIDEO", "titel": "The only unsolved skyjacking in U.S. history. No name, no bo", "likes": 1, "kommentare": 0, "views": 131, "reach": 108, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 7532, "ig_reels_video_view_total_time": 828627}
 YOUTUBE Conspiracies That Were TRUE: 10 Abos, 17119 Aufrufe, 62 Videos
-YT {"zeit": "2026-12-05T21:05", "titel": "The Soviets Hid 40,000 Troops #shorts", "views": "176", "likes": "1", "kommentare": "0"}
-YT {"zeit": "2026-12-05T18:06", "titel": "The Disc Nobody Can Read #shorts", "views": "23", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-05T21:05", "titel": "The Soviets Hid 40,000 Troops #shorts", "views": "210", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-05T18:06", "titel": "The Disc Nobody Can Read #shorts", "views": "24", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-05T15:15", "titel": "The Arms Maker That Rose 20x When War Came To Euro", "views": "3", "likes": "2", "kommentare": "0"}
-YT {"zeit": "2026-12-05T15:05", "titel": "They Caught Spy Film Mid-Air #shorts", "views": "134", "likes": "1", "kommentare": "0"}
-YT {"zeit": "2026-12-05T12:07", "titel": "The Flash Nobody Explained #shorts", "views": "85", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-04T21:11", "titel": "The Nickel With A Secret #shorts", "views": "92", "likes": "1", "kommentare": "0"}
-YT {"zeit": "2026-12-04T18:15", "titel": "The Ship That Never Arrived #shorts", "views": "170", "likes": "2", "kommentare": "0"}
-YT {"zeit": "2026-12-04T15:29", "titel": "The Light Bulb Cartel #shorts", "views": "2", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-05T15:05", "titel": "They Caught Spy Film Mid-Air #shorts", "views": "141", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-05T12:07", "titel": "The Flash Nobody Explained #shorts", "views": "91", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-04T21:11", "titel": "The Nickel With A Secret #shorts", "views": "94", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-04T18:15", "titel": "The Ship That Never Arrived #shorts", "views": "171", "likes": "2", "kommentare": "0"}
+YT {"zeit": "2026-12-04T15:29", "titel": "The Light Bulb Cartel #shorts", "views": "4", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-04T12:25", "titel": "The Manhole Cover In Space #shorts", "views": "119", "likes": "0", "kommentare": "2"}
 YT {"zeit": "2026-12-03T22:09", "titel": "The Army Made Of Rubber Tanks #shorts", "views": "132", "likes": "3", "kommentare": "0"}
 YT {"zeit": "2026-12-03T19:17", "titel": "The Pilot Who Vanished Mid-Radio #shorts", "views": "53", "likes": "0", "kommentare": "0"}
@@ -46,7 +46,7 @@ YT {"zeit": "2026-12-03T17:07", "titel": "The Bank That Lent Trump $2 Billion Wh
 YT {"zeit": "2026-12-03T16:47", "titel": "The Hydrogen Bomb Still Missing #shorts", "views": "89", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-03T13:33", "titel": "They Captured A U-Boat And Hid It #shorts", "views": "97", "likes": "2", "kommentare": "0"}
 YT {"zeit": "2026-12-02T22:13", "titel": "The Secret Cloud Over Washington #shorts", "views": "3", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-02T19:20", "titel": "The Ship Nobody Could Sink #shorts", "views": "271", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-02T19:20", "titel": "The Ship Nobody Could Sink #shorts", "views": "272", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-02T16:48", "titel": "The CIA Hired The Mafia #shorts", "views": "4", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-02T11:36", "titel": "The Navy Ship That Vanished #shorts", "views": "187", "likes": "2", "kommentare": "4"}
 YT {"zeit": "2026-12-02T07:40", "titel": "The Command Center On Springs #shorts", "views": "146", "likes": "1", "kommentare": "0"}
