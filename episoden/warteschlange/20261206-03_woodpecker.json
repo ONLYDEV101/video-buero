@@ -1,0 +1,58 @@
+{
+  "id": "20261206-03_woodpecker",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Tapping Heard Worldwide",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "A strange *tapping* jammed radios worldwide.",
+      "suche": [
+        "radio tuning",
+        "antenna tower"
+      ]
+    },
+    {
+      "text": "It began in 1976. Radio amateurs called it the *Russian Woodpecker.*",
+      "suche": [
+        "ham radio operator",
+        "shortwave radio"
+      ]
+    },
+    {
+      "text": "It was a *Soviet radar* near Chernobyl.",
+      "suche": [
+        "giant antenna",
+        "abandoned structure"
+      ]
+    },
+    {
+      "text": "It switched off in 1989. What else hides in *plain sight?*",
+      "suche": [
+        "radar screen",
+        "forest antenna"
+      ]
+    }
+  ],
+  "caption": "For years a mystery tapping blocked shortwave radio. It was a giant Soviet early-warning radar. What else was hiding in plain sight? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#russianwoodpecker",
+    "#chernobyl",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "Duga radar (Soviet over-the-horizon radar, operated July 1976 to December 1989), documented in multiple histories",
+    "ARRL: 'Surfin' - Remembering the Woodpecker'",
+    "Hackaday (2021): The Russian Woodpecker, official bird of the Cold War"
+  ],
+  "story_frage": "A Soviet radar once jammed radios worldwide with a tapping sound.",
+  "archiv_begriffe": [
+    "Duga radar",
+    "Chernobyl-2 Duga",
+    "Duga antenna Chernobyl"
+  ],
+  "buch_suche": "Cold War Soviet radar Chernobyl Duga book"
+}

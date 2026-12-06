@@ -1,0 +1,79 @@
+{
+  "id": "20261206-02_deering",
+  "sprache": "en",
+  "label": "Unsolved Mystery",
+  "titel": "The Ghost Ship Of Cape Hatteras",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A five-masted ship ran aground with *nobody aboard.*",
+      "suche": [
+        "schooner sailing ship",
+        "empty ship deck"
+      ]
+    },
+    {
+      "text": "The *Carroll A. Deering* was found on North Carolina's Diamond Shoals in 1921.",
+      "suche": [
+        "stormy coast waves",
+        "lighthouse coast"
+      ]
+    },
+    {
+      "text": "Her sails were set. Her *lifeboats were gone.*",
+      "suche": [
+        "sailing ship sails",
+        "lifeboat"
+      ]
+    },
+    {
+      "text": "Investigators found *no trace* of the crew or logs.",
+      "suche": [
+        "old documents",
+        "investigator desk"
+      ]
+    },
+    {
+      "text": "The wreck was later destroyed as a *hazard.*",
+      "suche": [
+        "explosion sea",
+        "wrecked ship beach"
+      ]
+    },
+    {
+      "text": "Theories range from storm to mutiny. Nothing is *proven.*",
+      "suche": [
+        "dark ocean storm",
+        "old map"
+      ]
+    },
+    {
+      "text": "*What do you think happened* on board?",
+      "suche": [
+        "ocean sunset",
+        "empty horizon"
+      ]
+    }
+  ],
+  "caption": "A ship ran aground in 1921 with sails set and lifeboats missing. The crew was never found. Storm, mutiny, or something else? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#ghostship",
+    "#unsolvedmystery",
+    "#history",
+    "#outerbanks",
+    "#mystery"
+  ],
+  "quellen": [
+    "National Park Service, Cape Hatteras: 'The Ghost Ship of the Outer Banks'",
+    "NC Department of Natural and Cultural Resources: Carroll A. Deering ghost ship",
+    "U.S. Coast Guard history: Ghostship Carroll A. Deering",
+    "NCpedia: Ghost Ship Carroll A. Deering"
+  ],
+  "story_frage": "A ship ran aground in 1921 and its entire crew vanished.",
+  "archiv_begriffe": [
+    "Carroll A. Deering",
+    "Carroll A. Deering schooner",
+    "Diamond Shoals"
+  ],
+  "buch_suche": "Carroll A. Deering ghost ship book"
+}

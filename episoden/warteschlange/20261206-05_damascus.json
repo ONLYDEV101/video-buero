@@ -1,0 +1,115 @@
+{
+  "id": "20261206-05_damascus",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "One Dropped Socket Blew A Silo",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "A dropped *tool* blew a nuclear warhead out of the ground.",
+      "suche": [
+        "missile silo",
+        "nuclear missile"
+      ]
+    },
+    {
+      "text": "September 18, 1980, in *Damascus, Arkansas.* A Titan II missile sat in its silo.",
+      "suche": [
+        "arkansas countryside",
+        "missile silo door"
+      ]
+    },
+    {
+      "text": "A repairman was servicing it when his *wrench socket* slipped and fell down the shaft, dozens of feet.",
+      "suche": [
+        "wrench tool",
+        "dark shaft"
+      ]
+    },
+    {
+      "text": "It hit the missile and *punctured* a fuel tank. Highly toxic fuel started leaking into the silo.",
+      "suche": [
+        "fuel leak",
+        "warning light"
+      ]
+    },
+    {
+      "text": "The crew was evacuated. About *1,400 neighbors* were told to leave.",
+      "suche": [
+        "evacuation road",
+        "police car night"
+      ]
+    },
+    {
+      "text": "For hours, experts argued about what to do while the *fumes kept building.*",
+      "suche": [
+        "control room",
+        "engineers meeting"
+      ]
+    },
+    {
+      "text": "Around 3 a.m., the silo *exploded.* A fireball shot out of the ground.",
+      "suche": [
+        "explosion fire",
+        "night fire smoke"
+      ]
+    },
+    {
+      "text": "The blast threw the *nine-megaton warhead* about 600 feet away.",
+      "suche": [
+        "nuclear warhead",
+        "field smoke"
+      ]
+    },
+    {
+      "text": "One airman died, and twenty-one others were *injured* in the blast and the chaos.",
+      "suche": [
+        "ambulance",
+        "hospital hallway"
+      ]
+    },
+    {
+      "text": "The warhead's safety systems held. There was *no nuclear detonation* and no radioactive release.",
+      "suche": [
+        "safety lock",
+        "geiger counter"
+      ]
+    },
+    {
+      "text": "It was found lying nearby at *daybreak,* and the Air Force recovered it.",
+      "suche": [
+        "sunrise field",
+        "military trucks"
+      ]
+    },
+    {
+      "text": "A world-ending weapon, undone by *one slip.* What other close calls do we not know about?",
+      "suche": [
+        "nuclear missile",
+        "dark corridor"
+      ]
+    }
+  ],
+  "caption": "One dropped socket, one punctured fuel tank, and a nuclear warhead thrown 600 feet. What other close calls do we not know about? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#nuclear",
+    "#brokenarrow",
+    "#history",
+    "#declassified"
+  ],
+  "quellen": [
+    "Encyclopedia of Arkansas: Titan II Missile Explosion (1980)",
+    "USC Broken Arrow Project: 1980 Damascus, Arkansas",
+    "Arkansas Democrat-Gazette (2015): Explosive era - Titan II blast in 1980 sent warhead flying",
+    "Eric Schlosser, Command and Control (2013)"
+  ],
+  "story_frage": "A dropped wrench socket once blew a nuclear warhead out of its silo.",
+  "archiv_begriffe": [
+    "Titan II missile",
+    "Titan II silo",
+    "Damascus Titan missile explosion"
+  ],
+  "buch_suche": "Command and Control Schlosser book"
+}

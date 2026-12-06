@@ -1,0 +1,79 @@
+{
+  "id": "20261206-07_gladio",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "The Armies Hidden In Europe",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Secret armies hid across *Western Europe.*",
+      "suche": [
+        "european map",
+        "soldiers forest"
+      ]
+    },
+    {
+      "text": "They were *stay-behind networks,* built in case of Soviet invasion.",
+      "suche": [
+        "cold war soldiers",
+        "dark forest"
+      ]
+    },
+    {
+      "text": "In Italy: *Gladio.* Weapons sat in secret caches.",
+      "suche": [
+        "buried weapons",
+        "italy countryside"
+      ]
+    },
+    {
+      "text": "In 1990, *Giulio Andreotti* confirmed it to parliament.",
+      "suche": [
+        "parliament building",
+        "italian flag"
+      ]
+    },
+    {
+      "text": "Similar networks turned up in *many other countries.*",
+      "suche": [
+        "europe map",
+        "nato flags"
+      ]
+    },
+    {
+      "text": "The European Parliament *condemned* the networks in November 1990.",
+      "suche": [
+        "european parliament",
+        "voting hands"
+      ]
+    },
+    {
+      "text": "Their role in violence is *debated.* Should governments keep such armies secret?",
+      "suche": [
+        "old documents",
+        "night city"
+      ]
+    }
+  ],
+  "caption": "Italy confirmed a secret stay-behind army in 1990, and similar networks were found across Europe. Should governments keep such things secret? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#gladio",
+    "#coldwar",
+    "#declassified",
+    "#history",
+    "#nato"
+  ],
+  "quellen": [
+    "European Parliament resolution on Gladio, 22 November 1990",
+    "Il Post (2020): La storia di Gladio",
+    "Statewatch: Operation Gladio database",
+    "Daniele Ganser, NATO's Secret Armies (2005)"
+  ],
+  "story_frage": "Secret NATO-linked armies were hidden across Europe during the Cold War.",
+  "archiv_begriffe": [
+    "Operation Gladio",
+    "Giulio Andreotti",
+    "European Parliament Strasbourg 1990"
+  ],
+  "buch_suche": "NATO's Secret Armies Gladio book"
+}
