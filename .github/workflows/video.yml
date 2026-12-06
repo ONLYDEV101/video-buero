@@ -128,6 +128,7 @@ jobs:
 
       - name: Auf Instagram posten
         id: post
+        continue-on-error: true   # 06.12.: IG-Fehler darf YouTube/TikTok nicht mehr blockieren
         if: steps.ep.outputs.liste != '' && env.IG_TOKEN != '' && (steps.ep.outputs.modus == 'warteschlange' || vars.AUTO_POST == 'true' || github.event.inputs.posten == 'true')
         run: |
           # 29.11.: IG-Reichweite eingebrochen (6 Reels/Tag bei 5 Followern = Spam-Signal) -> nur 3 Reels/Tag
@@ -140,14 +141,14 @@ jobs:
           python -u scripts/post_instagram.py out/*.mp4
 
       - name: Auf YouTube (Shorts) posten
-        if: (steps.post.outcome == 'success' || github.event.inputs.youtube == 'true') && env.YT_REFRESH_TOKEN != ''
+        if: (steps.post.conclusion == 'success' || github.event.inputs.youtube == 'true') && env.YT_REFRESH_TOKEN != ''
         continue-on-error: true
         run: python -u scripts/post_youtube.py out/*.mp4
 
       - name: TikTok öffentlich (automatisch, 4 am Tag)
         # User 29.11.2026: "Ab jetzt automatisch" – jede Folge, die auf YouTube/Insta läuft, geht ohne Nachfrage
         # öffentlich (mit KI-Label) auf TikTok @redacted.files.true. Nur die Läufe 09/13/17/21 UTC (US-Tageszeit).
-        if: steps.post.outcome == 'success' && github.event_name == 'schedule' && steps.ep.outputs.modus == 'warteschlange'
+        if: steps.post.conclusion == 'success' && github.event_name == 'schedule' && steps.ep.outputs.modus == 'warteschlange'
         continue-on-error: true
         timeout-minutes: 10
         env:
@@ -163,14 +164,15 @@ jobs:
           python scripts/post_tiktok.py out/*.mp4
 
       - name: Folge als gepostet ablegen
-        if: steps.post.outcome == 'success' && steps.ep.outputs.modus == 'warteschlange'
+        if: steps.post.conclusion == 'success' && steps.ep.outputs.modus == 'warteschlange'
         run: |
           mkdir -p episoden/gepostet
           git mv ${{ steps.ep.outputs.liste }} episoden/gepostet/
+          git add -A episoden   # 06.12.: Archivfotos-Ergaenzung mit committen, sonst scheitert pull --rebase
           git config user.name "video-buero-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Gepostet: $(basename ${{ steps.ep.outputs.liste }})"
-          git pull --rebase -q && git push || (sleep 5 && git pull --rebase -q && git push)
+          git pull --rebase --autostash -q && git push || (sleep 5 && git pull --rebase --autostash -q && git push)
 
       - name: Kommentare (Antworten senden, neue holen)
         if: env.IG_TOKEN != '' && github.event_name != 'push'
