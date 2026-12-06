@@ -10,42 +10,84 @@
       "suche": [
         "old cipher paper",
         "treasure map"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Beale Papers (1885) - Cover.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "They appeared in an *1885 pamphlet* from Lynchburg, Virginia.",
       "suche": [
         "old pamphlet",
         "vintage printing press"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Seal of Bedford County, Virginia (1954).png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It says Beale buried *gold and silver* in Bedford County.",
       "suche": [
         "virginia mountains",
         "gold coins"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Seal of Bedford County, Virginia.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Cipher number two was solved. Its key was the *Declaration of Independence.*",
       "suche": [
         "declaration of independence",
         "old handwriting"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Map showing Bedford County, Virginia.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The other two *ciphers* have resisted every attempt.",
       "suche": [
         "codebreaker computer",
         "numbers screen"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:EF2 damage Norwood, Virginia 2022.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *never found.* Some doubt it was real.",
       "suche": [
         "digging shovel",
         "forest trail"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Map showing Bedford city, Virginia.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Real vault, or clever hoax? *What's your guess?*",
