@@ -11,14 +11,28 @@
       "suche": [
         "missile silo",
         "nuclear missile"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Titan II missile silo.JPEG",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "September 18, 1980, in *Damascus, Arkansas.* A Titan II missile sat in its silo.",
       "suche": [
         "arkansas countryside",
         "missile silo door"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Titan Nuclear Missile in ICBM Launch Silo.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A repairman was servicing it when his *wrench socket* slipped and fell down the shaft, dozens of feet.",
