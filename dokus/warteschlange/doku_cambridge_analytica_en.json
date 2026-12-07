@@ -1,0 +1,654 @@
+{
+ "id": "doku_cambridge_analytica_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "The Personality Quiz That Took 87 Million Facebook Profiles | Documentary",
+ "beschreibung": "In 2014, a Cambridge lecturer built a personality quiz on Facebook. About 270,000 people took it, but the data of up to 87 million people was swept up and ended up with Cambridge Analytica, a political consulting firm that worked on two US presidential campaigns. Then the whistleblower spoke, Facebook lost about $95 billion in market value in ten days, and Mark Zuckerberg had to explain to the US Senate how Facebook makes money. But did the firm's psychological targeting ever actually work?\n\nChapters:\n0:00 The quiz nobody read\n1:04 The Quiz\n2:50 The Firm\n4:46 The First Warning\n6:11 The Whistleblower\n8:15 The Hearing\n9:52 Did It Even Work?\n11:46 The Bill\n13:52 What It Means For You\n\nNote: Nobody in this story was convicted of a crime. Facebook/Meta, Alexander Nix and Aleksandr Kogan settled with regulators without admitting wrongdoing or liability where stated, and Cambridge Analytica denied wrongdoing and denied using the Facebook data in the Trump campaign. Kogan says he was made a scapegoat; Nix says the Channel 4 footage was heavily edited.",
+ "hashtags": [
+  "#documentary",
+  "#CambridgeAnalytica",
+  "#Facebook",
+  "#privacy",
+  "#scandal"
+ ],
+ "quellen": [
+  "US Federal Trade Commission: $5 billion penalty against Facebook and actions against Cambridge Analytica, Alexander Nix and Aleksandr Kogan, 24 July 2019 (final orders December 2019)",
+  "US Securities and Exchange Commission, press release 2019-140: Facebook to pay $100 million for misleading investors, 24 July 2019",
+  "UK Information Commissioner's Office: Facebook monetary penalty notice (October 2018) and letter to the DCMS Committee closing the Cambridge Analytica investigation, 2 October 2020",
+  "UK House of Commons DCMS Committee, 'Disinformation and fake news: Final Report', 18 February 2019",
+  "UK Insolvency Service: Alexander Nix director disqualification undertaking, 24 September 2020",
+  "Facebook newsroom: 'Suspending Cambridge Analytica and SCL Group from Facebook', 16 March 2018; revised estimate of up to 87 million people, 4 April 2018",
+  "The Observer/The Guardian (Carole Cadwalladr, Emma Graham-Harrison), 17 March 2018, and The Guardian (Harry Davies), 11 December 2015",
+  "Channel 4 News, 'Data, Democracy and Dirty Tricks', 19 March 2018",
+  "US Senate Judiciary and Commerce Committees, hearing with Mark Zuckerberg, 10 April 2018 (transcript)",
+  "In re Facebook Consumer Privacy User Profile Litigation, $725 million settlement (N.D. Cal., upheld by Ninth Circuit 2025); Delaware Court of Chancery shareholder case settled July 2025 (NBC News, Bloomberg Law)"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "It looked like a harmless personality quiz. A few questions about who you are, a small payment for your time, and a click on a button that said yes. Around two hundred and seventy thousand people took it. Almost none of them read what that click really allowed.",
+   "bilder": [
+    {
+     "suche": [
+      "person taking online quiz laptop",
+      "smartphone tapping button"
+     ]
+    },
+    {
+     "karte": "270,000",
+     "unter": "people took the quiz"
+    }
+   ]
+  },
+  {
+   "text": "Because the quiz did not only collect their answers. It also reached into the profiles of their friends. People who had never heard of the quiz, never clicked anything, never agreed to anything. In the end, Facebook itself estimated that the data of up to eighty seven million people may have been swept up.",
+   "bilder": [
+    {
+     "suche": [
+      "social media network connections",
+      "people scrolling phones crowd"
+     ]
+    },
+    {
+     "karte": "87 MILLION",
+     "unter": "Facebook's own estimate, April 2018"
+    }
+   ]
+  },
+  {
+   "text": "That data ended up with a political consulting firm that worked on two American presidential campaigns. When the story broke, Facebook lost tens of billions of dollars in value within days, and its founder was summoned before the United States Congress. But here is the question nobody could answer for years. Did any of it actually work?",
+   "bilder": [
+    {
+     "suche": [
+      "us capitol building",
+      "congress hearing room"
+     ]
+    },
+    {
+     "karte": "DID IT WORK?",
+     "unter": "the question behind the scandal"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Quiz"
+  },
+  {
+   "text": "Our story starts in two thousand fourteen at the University of Cambridge in England. A psychology lecturer named Aleksandr Kogan built a Facebook app called This Is Your Digital Life. On the surface it was a personality test, the kind millions of people take for fun.",
+   "bilder": [
+    {
+     "suche": [
+      "university old building england",
+      "psychology lecture hall"
+     ]
+    },
+    {
+     "karte": "2014",
+     "unter": "'This Is Your Digital Life'"
+    }
+   ]
+  },
+  {
+   "text": "Users were paid a small amount to take the test through online survey platforms. To get paid, they logged in with Facebook. And at that time, Facebook's rules for app developers had a feature that sounds unbelievable today. An app could ask a user for access not only to their own data, but to data about their friends.",
+   "bilder": [
+    {
+     "suche": [
+      "facebook login screen laptop",
+      "online survey on computer screen"
+     ]
+    },
+    {
+     "suche": [
+      "software developer code screen night",
+      "programmer typing code"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "According to the Observer newspaper, each person who installed the app gave access to the profiles of at least one hundred and sixty friends on average. Likes, birthdays, home towns. Do the maths. Two hundred and seventy thousand users turn into tens of millions of profiles.",
+   "bilder": [
+    {
+     "suche": [
+      "network of connected dots animation",
+      "data visualization network"
+     ]
+    },
+    {
+     "karte": "× 160",
+     "unter": "friends per user, on average"
+    }
+   ]
+  },
+  {
+   "text": "Facebook has always insisted that this was not a data breach. Nobody hacked anything. The system did exactly what it was built to do at the time. The problem, Facebook said, was what happened next. Because Kogan was not collecting all this only for science.",
+   "bilder": [
+    {
+     "suche": [
+      "server room lights",
+      "data center corridor"
+     ]
+    },
+    {
+     "zitat": "The claim that this is a data breach is completely false.",
+     "quelle": "Facebook, update of 17 March 2018"
+    }
+   ]
+  },
+  {
+   "text": "He was working with a company called SCL, a British firm with a long history in military and political influence campaigns. According to evidence given to British lawmakers, Kogan's company, Global Science Research, was paid by SCL to turn the data into personality predictions. The client was SCL's American offshoot. That offshoot was called Cambridge Analytica.",
+   "bilder": [
+    {
+     "suche": [
+      "london office building glass",
+      "business meeting boardroom"
+     ]
+    },
+    {
+     "karte": "SCL GROUP",
+     "unter": "parent of Cambridge Analytica"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "The Firm"
+  },
+  {
+   "text": "Cambridge Analytica was founded around two thousand thirteen. Its money came largely from Robert Mercer, an American hedge fund billionaire and a major conservative donor. The New York Times reported that he invested around fifteen million dollars. Steve Bannon, who later became chief strategist in Donald Trump's White House, sat on its board and listed himself as a vice president.",
+   "bilder": [
+    {
+     "suche": [
+      "wall street new york financial district",
+      "hedge fund trading screens"
+     ]
+    },
+    {
+     "karte": "≈ $15 MILLION",
+     "unter": "reported Mercer investment"
+    }
+   ]
+  },
+  {
+   "text": "The face of the company was its chief executive, Alexander Nix, a British executive in sharp suits who loved the stage. His sales pitch was a word most people had never heard. Psychographics. The idea that you can predict someone's personality from their online behaviour, and then target them with messages built for their fears and hopes.",
+   "bilder": [
+    {
+     "suche": [
+      "businessman on stage presentation",
+      "conference keynote speaker"
+     ]
+    },
+    {
+     "karte": "PSYCHOGRAPHICS",
+     "unter": "targeting your personality"
+    }
+   ]
+  },
+  {
+   "text": "Imagine two voters. One is anxious and wants safety. The other is curious and wants change. The same politician could send them two completely different adverts, and neither would ever see the other one. That, at least, was the promise Cambridge Analytica was selling to campaigns around the world.",
+   "bilder": [
+    {
+     "suche": [
+      "two people looking at phones",
+      "political ad on smartphone"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And campaigns were buying. During the two thousand sixteen presidential race, the firm first worked for Senator Ted Cruz. According to Federal Election Commission data, his campaign paid it about five point eight million dollars. When Cruz dropped out, Cambridge Analytica moved to the Trump campaign, which paid it around five point nine million dollars.",
+   "bilder": [
+    {
+     "suche": [
+      "election campaign rally crowd",
+      "campaign posters usa"
+     ]
+    },
+    {
+     "karte": "$5.9 MILLION",
+     "unter": "paid by the Trump campaign, FEC data"
+    }
+   ]
+  },
+  {
+   "text": "Here we need to be precise. Cambridge Analytica always denied using the Facebook data from Kogan's quiz in the Trump campaign. What we know for sure is what the firm had, who paid it, and what it claimed it could do. Whether it delivered is a different question, and we will come back to it.",
+   "bilder": [
+    {
+     "suche": [
+      "documents on desk magnifying glass",
+      "old files desk lamp"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The First Warning"
+  },
+  {
+   "text": "The strangest part of this story is that it was not a secret for long. In December two thousand fifteen, The Guardian's Harry Davies reported that Cambridge Analytica was working for Ted Cruz using data harvested from millions of Facebook users, most of them without their consent.",
+   "bilder": [
+    {
+     "suche": [
+      "newspaper printing press",
+      "journalist typing laptop night"
+     ]
+    },
+    {
+     "karte": "DECEMBER 2015",
+     "unter": "the first report"
+    }
+   ]
+  },
+  {
+   "text": "Facebook reacted. It removed Kogan's app. And it asked Kogan and everyone he had shared the data with to certify that it had been destroyed. According to Facebook, all of them said they had done so. And then, for more than two years, Facebook largely left it there.",
+   "bilder": [
+    {
+     "suche": [
+      "deleting files computer screen",
+      "shredding documents"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Facebook had already announced in two thousand fourteen that it would limit what apps could take from friends' profiles. But the data that had left the building was gone. A signed promise was the only guarantee that it had been deleted. Facebook did not tell its users. And it did not tell its investors either.",
+   "bilder": [
+    {
+     "suche": [
+      "signing document pen close up",
+      "contract signature"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That last part would later cost real money. The American Securities and Exchange Commission found that for more than two years, Facebook's official filings still described the misuse of user data by developers as a hypothetical risk. Something that could happen. Even though Facebook already knew it had happened.",
+   "bilder": [
+    {
+     "suche": [
+      "stock exchange building",
+      "financial report pages"
+     ]
+    },
+    {
+     "karte": "HYPOTHETICAL?",
+     "unter": "how Facebook described the risk"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Whistleblower"
+  },
+  {
+   "text": "Then came March two thousand eighteen. On Friday the sixteenth, Facebook suddenly announced that it was suspending SCL and Cambridge Analytica from its platform. It said it had received reports that, contrary to the certifications, not all the data had been deleted. Journalists understood immediately. Something big was about to drop.",
+   "bilder": [
+    {
+     "suche": [
+      "breaking news tv studio",
+      "newsroom screens night"
+     ]
+    },
+    {
+     "karte": "16 MARCH 2018",
+     "unter": "Facebook suspends the firm"
+    }
+   ]
+  },
+  {
+   "text": "The next day, the Observer and the New York Times published their stories at the same time. The source was Christopher Wylie, a young Canadian data expert who had helped set up the operation and later left. His words were brutal.",
+   "bilder": [
+    {
+     "suche": [
+      "newspaper stack morning",
+      "reading newspaper coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He told the Observer that the company had exploited Facebook to harvest millions of people's profiles, and built models to target what he called their inner demons. The reporting put the number at fifty million profiles. Facebook's own estimate would soon be much higher.",
+   "bilder": [
+    {
+     "zitat": "We exploited Facebook to harvest millions of people's profiles.",
+     "quelle": "Christopher Wylie to The Observer, March 2018"
+    },
+    {
+     "suche": [
+      "dark computer screen code",
+      "hacker silhouette screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Two days later, Britain's Channel 4 News aired an undercover investigation. A reporter had posed as a fixer for a wealthy client who wanted to win an election in Sri Lanka. Hidden cameras filmed meetings with Cambridge Analytica executives in London hotels over several months.",
+   "bilder": [
+    {
+     "suche": [
+      "hidden camera hotel room",
+      "luxury hotel lobby london"
+     ]
+    },
+    {
+     "karte": "19 MARCH 2018",
+     "unter": "Channel 4 hidden camera"
+    }
+   ]
+  },
+  {
+   "text": "On tape, Alexander Nix talked about ways to entrap politicians, including bribes and honey traps, and said the firm could send some girls around to a candidate's house. Cambridge Analytica said it entirely refuted using entrapment, bribes or honey traps. Nix later told British lawmakers the footage had been heavily edited. The day after it aired, the company suspended him.",
+   "bilder": [
+    {
+     "zitat": "Send some girls around to the candidate's house.",
+     "quelle": "Alexander Nix, Channel 4 News undercover footage, March 2018"
+    },
+    {
+     "suche": [
+      "hotel corridor night",
+      "man in suit walking away"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The markets panicked. Facebook's share price fell about six percent on the first trading day. By the twenty seventh of March, it had lost around ninety five billion dollars in market value, according to Axios. Then, on the fourth of April, Facebook revised its estimate. Not fifty million people. Up to eighty seven million.",
+   "bilder": [
+    {
+     "suche": [
+      "red stock market crash screen",
+      "falling stock chart"
+     ]
+    },
+    {
+     "karte": "−$95 BILLION",
+     "unter": "market value lost in ten days"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Hearing"
+  },
+  {
+   "text": "On the tenth of April two thousand eighteen, Mark Zuckerberg sat down in front of a joint hearing of two Senate committees in Washington. No hoodie this time. A dark suit and tie. In his opening statement he took the blame personally.",
+   "bilder": [
+    {
+     "suche": [
+      "us capitol dome",
+      "senate hearing room"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He said Facebook had not taken a broad enough view of its responsibility, and that this was a big mistake. And then he added the line that made headlines around the world.",
+   "bilder": [
+    {
+     "zitat": "It was my mistake, and I'm sorry.",
+     "quelle": "Mark Zuckerberg, US Senate, 10 April 2018"
+    },
+    {
+     "suche": [
+      "microphone hearing table",
+      "tv cameras press conference"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the hearing became famous for something else. Again and again, senators seemed unsure how Facebook even made money. When Senator Orrin Hatch asked how the company could survive if users did not pay, Zuckerberg paused for a moment, and answered with four words. Senator, we run ads.",
+   "bilder": [
+    {
+     "zitat": "Senator, we run ads.",
+     "quelle": "Mark Zuckerberg to Sen. Orrin Hatch, April 2018"
+    },
+    {
+     "suche": [
+      "online advertising on phone",
+      "scrolling social media feed"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Those four words explain the whole scandal better than any report. Facebook was free because its users were not the customers. Advertisers were. And what advertisers paid for was attention, guided by data. Cambridge Analytica had simply taken a shortcut to the same goal. On the day of the hearing, Facebook's stock went up.",
+   "bilder": [
+    {
+     "suche": [
+      "people staring at phones subway",
+      "advertising billboards city night"
+     ]
+    },
+    {
+     "karte": "+4.5%",
+     "unter": "Facebook stock on hearing day"
+    }
+   ]
+  },
+  {
+   "text": "For Cambridge Analytica, there was no recovery. On the second of May two thousand eighteen, the firm and its British parent announced that they were shutting down and entering insolvency. In its statement, the company blamed the press. A siege of media coverage, it said, had driven away virtually all of its customers.",
+   "bilder": [
+    {
+     "suche": [
+      "empty office closing down",
+      "office boxes moving out"
+     ]
+    },
+    {
+     "karte": "2 MAY 2018",
+     "unter": "Cambridge Analytica shuts down"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Did It Even Work?"
+  },
+  {
+   "text": "Now comes the twist that many people never heard. Britain's data protection regulator, the Information Commissioner's Office, spent years investigating. It raided the firm's London offices with a warrant and went through enormous amounts of seized data. In October two thousand twenty, it sent its conclusions to parliament.",
+   "bilder": [
+    {
+     "suche": [
+      "forensic computer investigation",
+      "hard drives evidence"
+     ]
+    },
+    {
+     "karte": "OCTOBER 2020",
+     "unter": "the regulator's verdict"
+    }
+   ]
+  },
+  {
+   "text": "The findings were not what many expected. The regulator concluded that Cambridge Analytica had not been involved in the Brexit referendum beyond some initial enquiries. It found no further evidence of Russian involvement in the material it recovered. And it said the firm's famous psychographic methods had been knowingly oversold.",
+   "bilder": [
+    {
+     "suche": [
+      "london big ben parliament",
+      "british parliament westminster"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Aleksandr Kogan said something similar to British lawmakers in two thousand eighteen. He argued that his data made little sense for targeting adverts on Facebook, and that he was being made a scapegoat by both Facebook and Cambridge Analytica. So was the most feared firm in politics a mind control machine, or an expensive sales pitch?",
+   "bilder": [
+    {
+     "zitat": "I believe the project we did makes little to no sense if the goal is to run targeted ads on Facebook.",
+     "quelle": "Aleksandr Kogan, written testimony to UK Parliament, April 2018"
+    },
+    {
+     "suche": [
+      "man thinking at desk",
+      "chess pieces close up"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Here the debate splits. One side says the scandal was a media panic, and that elections are not won by a personality quiz. The other side says that misses the point. The same regulator still warned of systemic vulnerabilities in democratic systems. The danger was never one firm. It was a system where millions of profiles could leave a platform without anyone knowing.",
+   "bilder": [
+    {
+     "suche": [
+      "voters queue polling station",
+      "ballot box voting"
+     ]
+    },
+    {
+     "karte": "BOTH SIDES",
+     "unter": "snake oil, or a warning?"
+    }
+   ]
+  },
+  {
+   "text": "A British parliamentary committee went further. In its final report in February two thousand nineteen, it said that companies like Facebook should not be allowed to behave like digital gangsters, considering themselves to be ahead of and beyond the law. It also said Zuckerberg had shown contempt for parliament by refusing to appear in person.",
+   "bilder": [
+    {
+     "zitat": "Digital gangsters.",
+     "quelle": "UK House of Commons DCMS Committee, February 2019"
+    },
+    {
+     "suche": [
+      "parliament committee room",
+      "westminster palace night"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "The Bill"
+  },
+  {
+   "text": "So who paid? In Britain, the regulator fined Facebook five hundred thousand pounds, the maximum possible under the old law. Facebook appealed, then dropped the appeal in October two thousand nineteen and paid, without admitting liability. For a company of that size, it was less than pocket change.",
+   "bilder": [
+    {
+     "suche": [
+      "british pound coins notes",
+      "counting money desk"
+     ]
+    },
+    {
+     "karte": "£500,000",
+     "unter": "the UK maximum, paid in 2019"
+    }
+   ]
+  },
+  {
+   "text": "In America, the bill was much bigger. In July two thousand nineteen, the Federal Trade Commission imposed a five billion dollar penalty, according to the regulator the largest ever imposed on any company for violating consumers' privacy, for deceiving users about how private their data was, in breach of an earlier order from two thousand twelve. On the same day, Facebook agreed to pay one hundred million dollars to the Securities and Exchange Commission, neither admitting nor denying the allegations.",
+   "bilder": [
+    {
+     "suche": [
+      "federal government building washington",
+      "gavel courtroom"
+     ]
+    },
+    {
+     "karte": "$5 BILLION",
+     "unter": "record FTC privacy penalty"
+    }
+   ]
+  },
+  {
+   "text": "Alexander Nix and Aleksandr Kogan settled with the Federal Trade Commission. Under the orders, they had to delete the data they collected and are barred from misrepresenting how they handle personal information. In two thousand twenty, Nix also accepted a seven year ban from acting as a company director in Britain, after the authorities said his companies had offered potentially unethical services.",
+   "bilder": [
+    {
+     "suche": [
+      "legal documents signing",
+      "law office desk"
+     ]
+    },
+    {
+     "karte": "7 YEARS",
+     "unter": "Nix's UK director ban"
+    }
+   ]
+  },
+  {
+   "text": "Then came the users. In December two thousand twenty two, Meta, as Facebook is now called, agreed to pay seven hundred and twenty five million dollars to settle an American class action. After appeals failed, payments finally began going out in two thousand twenty five, seven years after the scandal broke.",
+   "bilder": [
+    {
+     "suche": [
+      "smartphone notification payment",
+      "bank transfer on phone"
+     ]
+    },
+    {
+     "karte": "$725 MILLION",
+     "unter": "US class action settlement"
+    }
+   ]
+  },
+  {
+   "text": "And in July two thousand twenty five, a shareholder trial in Delaware against Zuckerberg and other current and former Facebook leaders, over billions in costs, was settled on its second day. The terms were not disclosed, and there was no admission of wrongdoing. As far as the public record shows, nobody in this story was ever convicted of a crime.",
+   "bilder": [
+    {
+     "suche": [
+      "courthouse exterior",
+      "empty courtroom"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Epilogue",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "So what does this mean for you? First, the friend loophole is closed. But the business model that made it possible is not. Every free app still has to make money somewhere, and very often the product is your attention, guided by your data.",
+   "bilder": [
+    {
+     "suche": [
+      "person using phone at night bed",
+      "scrolling apps phone"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Second, consent is not just your own business. In this case, most of the people affected never clicked anything. Their friends clicked for them. Next time an app asks for access to your contacts, your photos or your location, ask yourself who else you are deciding for.",
+   "bilder": [
+    {
+     "suche": [
+      "app permission request phone",
+      "friends looking at phone together"
+     ]
+    },
+    {
+     "karte": "WHO ELSE?",
+     "unter": "are you clicking yes for"
+    }
+   ]
+  },
+  {
+   "text": "And third, the uncomfortable question. If the psychographic magic was mostly a sales pitch, why did campaigns pay millions for it? And if it did work, why were almost all the fines aimed at the platform, and not at the political machine that wanted the data in the first place?",
+   "bilder": [
+    {
+     "suche": [
+      "political campaign office phones",
+      "election night tv studio"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So, tell me in the comments. Was Cambridge Analytica a real threat to democracy, or the most overhyped scandal of the decade? And who do you trust less with your data, the platforms or the politicians?",
+   "bilder": [
+    {
+     "suche": [
+      "people discussing debate",
+      "comment section on phone"
+     ]
+    },
+    {
+     "karte": "YOUR VERDICT?",
+     "unter": "threat or hype?"
+    }
+   ]
+  }
+ ]
+}
