@@ -11,14 +11,28 @@
       "suche": [
         "weather balloon sky",
         "desert new mexico"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Mogul balloon train USAF 1995.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *Project Mogul.* Its balloons listened for Soviet nuclear tests.",
       "suche": [
         "radar antenna",
         "high altitude balloon"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Mogul height Weaver 1995 USAF.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Air Force admitted this in *1994.*",
