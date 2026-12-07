@@ -10,35 +10,74 @@
       "suche": [
         "nuclear plant",
         "dark winter forest"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:The building of the Legislative Assembly of Chelyabinsk Oblast.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It happened on *29 September 1957* at the Mayak plant near Kyshtym.",
       "suche": [
         "russian landscape",
         "factory chimney"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Chelyabinsk, old railway station (c. 1918).png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Soviets kept it *secret.*",
       "suche": [
         "barbed wire fence",
         "old map"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Trolleybus chelyabinsk pkio.jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:Russia. Челябинск. Одигитриевский женский мон. ц.Вознесения. Большая ул. ~1900eгг 10049-1a e1.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In 1976, exiled biologist *Zhores Medvedev* wrote about it in the West.",
       "suche": [
         "old newspaper",
         "typewriter"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Челябинск. Общий вид. Христорождественский собор. (отк) v1 ~1904г 22.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Moscow kept *denying* it until 1989.",
       "suche": [
         "old documents",
         "soviet flag"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Russia. ЧЕЛЯБИНСК. Общий вид с юга. Покровская ц. 1900е 47883229.0 1a e1.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The CIA knew of an accident, yet some files called early accounts *exaggerated.* Who do you trust?",
