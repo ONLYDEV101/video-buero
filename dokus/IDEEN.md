@@ -142,6 +142,7 @@ Bereits gemacht: siehe Ordner dokus/gepostet (und dokus/warteschlange = gebaut w
 113. Die Pentagon Papers [EN]
 114. Der Fall Barschel: Tod in Zimmer 317 (was bekannt ist und was nicht) [DE]
 115. Der Fall Litwinenko: Polonium in London [EN]
+116. ★ Palomares 1966: vier Wasserstoffbomben fallen auf Spanien [EN]
 
 ## H. Ungelöste Fälle & Mysterien (lange Form)
 116. ★ D. B. Cooper: alle Spuren in 15 Minuten [EN]
@@ -181,3 +182,10 @@ Bereits gemacht: siehe Ordner dokus/gepostet (und dokus/warteschlange = gebaut w
 
 ## Empfohlene Reihenfolge für den Start (die ersten 10)
 1. Wirecard · 2. Schufa · 3. Cum-Ex · 4. Deutsche Bank & Trump · 5. FTX · 6. Wer erschafft Geld? · 7. BaFin · 8. Wer verdient am Krieg? · 9. Cambridge Analytica · 10. Erbschaftssteuer
+
+## Reihenfolge ab 08.12.2026 (Wunsch des Inhabers: Verschwörungs-Dokus, die WAHR sind)
+Begründung: Finanz-Dokus liegen bei 2–40 Aufrufen; Kalter Krieg / Geheimdienst / Atom sind auf allen
+Plattformen die stärksten Shorts-Themen. Darum als Nächstes Kategorie G, abwechselnd mit dem Rest der Startliste:
+1. MKUltra (101) · 2. Palomares 1966 (116) · 3. Operation Northwoods (102) · 4. Project Azorian (108) · 5. COINTELPRO (107)
+Danach wieder abwechselnd G und die übrigen Startthemen (Wer erschafft Geld?, BaFin, Erbschaftssteuer).
+Titel im Stil der erfolgreichen Shorts: das unglaubliche Kernfaktum zuerst ("The Plan To ... Was Real").
