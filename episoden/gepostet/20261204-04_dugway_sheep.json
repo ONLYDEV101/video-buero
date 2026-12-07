@@ -10,35 +10,74 @@
       "suche": [
         "sheep flock field",
         "utah desert"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Dugway Proving Ground logo.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *March 1968,* near the Dugway Proving Ground in Utah.",
       "suche": [
         "desert military base",
         "road sign utah"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Water system project continues at Dugway Proving Grounds (7584316278).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Army said it had run *no dangerous tests.*",
       "suche": [
         "army officer",
         "old newspaper"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Water system project continues at Dugway Proving Grounds (7584314696).jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:Water system project continues at Dugway Proving Grounds (7584317738).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A leaked report then showed a jet had *sprayed nerve agent VX.*",
       "suche": [
         "military jet",
         "document stamp"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Water system project continues at Dugway Proving Grounds (7584312336).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Estimates of the dead range from about *3,800 to 6,000.*",
       "suche": [
         "empty pasture",
         "fence farm"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:System operators observe shadows flying toward one another in a vignette on a monitor during a formal two-week demonstration at the Dugway Proving Ground in Utah June 27, 2012 120627-A-YB974-090.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Army later paid the main rancher *$376,685.* Did they tell the full story?",
