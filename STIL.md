@@ -10,6 +10,8 @@ Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwö
 5. **Ungelöste Mysterien** – Dyatlov Pass, D. B. Cooper, Wow!-Signal, Mary Celeste, Voynich-Manuskript …
 Von jeder Kategorie mindestens 1 Folge pro Tag (8 Folgen = Mix).
 
+**Gewichtung nach Zahlen (07.12., vom User freigegeben):** Von 8 neuen Folgen mindestens **5 aus Kalter Krieg / Atom / Militär- und Spionage-Geheimnissen** (Kat. 2–4: verlorene Atombomben, Raketen-Unfälle, Spionagetunnel/-kabel, geheime Basen, Doppelagenten). Das sind die Spitzenreiter (IG 146–171, YT 974–1.246 Views). Schiffs-/Verschwundenen-Rätsel höchstens 1–2 (auf YT/TT ok, auf IG schwach). **Wirtschaft/Kartelle/Banken (Phoebus-Kartell, Cum-Ex …) gar nicht mehr** – überall 1–5 Views. Reine Rätsel ohne Staats-/Militärbezug (Chiffren, Schatzsuchen, alte Artefakte) nur noch selten.
+
 ## Eiserne Regeln
 - Nur **belegte Fakten** (freigegebene Akten, Gerichtsurteile, Parlaments-/Senatsberichte, seriöse Historiker). Jede Folge braucht im Feld `quellen` mindestens eine echte Quelle (Name des Berichts/Dokuments, Jahr). Im Zweifel: Thema weglassen.
 - Bei Mysterien klar sagen, was bekannt ist und was **nicht** bekannt ist – keine erfundenen Details.
