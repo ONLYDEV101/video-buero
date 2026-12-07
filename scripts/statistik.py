@@ -8,7 +8,11 @@ nutzer = os.environ.get("IG_USER_ID") or konto_finden(TOKEN)
 q = lambda pfad, **p: anfrage(f"{GRAPH}/{pfad}?" + urllib.parse.urlencode({**p, "access_token": TOKEN}))
 k = q(nutzer, fields="username,followers_count,follows_count,media_count")
 print(f"KONTO @{k.get('username')}: {k.get('followers_count')} Follower, {k.get('media_count')} Beiträge")
-medien = q(f"{nutzer}/media", fields="id,caption,media_type,timestamp,like_count,comments_count,permalink", limit=30).get("data", [])
+# alle Beitraege holen (seitenweise), sonst fallen alte Reels aus der Summe
+seite = q(f"{nutzer}/media", fields="id,caption,media_type,timestamp,like_count,comments_count,permalink", limit=50)
+medien = seite.get("data", [])
+while (seite.get("paging") or {}).get("next") and len(medien) < 1000:
+    seite = anfrage(seite["paging"]["next"]); medien += seite.get("data", [])
 zeilen = []
 for m in medien:
     werte = {}
@@ -36,8 +40,17 @@ def youtube():
     s = kanal["statistics"]
     print(f"YOUTUBE {kanal['snippet']['title']}: {s.get('subscriberCount')} Abos, {s.get('viewCount')} Aufrufe, {s.get('videoCount')} Videos")
     liste = kanal["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids = [i["contentDetails"]["videoId"] for i in yt("playlistItems", part="contentDetails", playlistId=liste, maxResults=50)["items"]]
-    for v in yt("videos", part="snippet,statistics", id=",".join(ids))["items"]:
+    ids, tok = [], None
+    while True:   # alle Uploads, nicht nur die letzten 50
+        r = yt("playlistItems", part="contentDetails", playlistId=liste, maxResults=50, **({"pageToken": tok} if tok else {}))
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok or len(ids) >= 2000:
+            break
+    videos = []
+    for i in range(0, len(ids), 50):
+        videos += yt("videos", part="snippet,statistics", id=",".join(ids[i:i + 50]))["items"]
+    for v in videos:
         st = v["statistics"]
         print("YT", json.dumps({"zeit": v["snippet"]["publishedAt"][:16], "titel": v["snippet"]["title"][:50],
                                 "views": st.get("viewCount"), "likes": st.get("likeCount"), "kommentare": st.get("commentCount")}, ensure_ascii=False))
@@ -47,14 +60,28 @@ def youtube():
 def tiktok():
     import urllib.request
     kopf = {"Authorization": "Bearer " + os.environ["ZERNIO_API_KEY"]}
-    for pfad in ("/analytics?platform=tiktok&limit=50", "/posts?platform=tiktok&status=published&limit=50"):
-        try:
-            d = json.load(urllib.request.urlopen(urllib.request.Request("https://zernio.com/api/v1" + pfad, headers=kopf), timeout=60))
-        except Exception as e:
-            print("TT", pfad, "ging nicht:", str(e)[:150]); continue
-        posten = d.get("posts") or d.get("data") or d.get("analytics") or (d if isinstance(d, list) else [])
-        print("TT", pfad, "Felder:", sorted(d.keys()) if isinstance(d, dict) else "liste", "Anzahl:", len(posten))
-        for p in posten[:40]:
+    for basis in ("/analytics?platform=tiktok&limit=50", "/posts?platform=tiktok&status=published&limit=50"):
+        posten, gesehen = [], set()
+        for nr in range(1, 21):   # seitenweise, sonst zaehlen nur die letzten 40 Videos
+            pfad = basis + f"&page={nr}"
+            try:
+                d = json.load(urllib.request.urlopen(urllib.request.Request("https://zernio.com/api/v1" + pfad, headers=kopf), timeout=60))
+            except Exception as e:
+                print("TT", pfad, "ging nicht:", str(e)[:150]); break
+            neu = d.get("posts") or d.get("data") or d.get("analytics") or (d if isinstance(d, list) else [])
+            neu = [p for p in neu if (p.get("_id") or p.get("id") or json.dumps(p, sort_keys=True)[:200]) not in gesehen]
+            if nr == 1:
+                print("TT", basis, "Seiten-Info:", json.dumps(d.get("pagination"))[:200] if isinstance(d, dict) else "-")
+            if not neu:
+                break
+            gesehen.update(p.get("_id") or p.get("id") or json.dumps(p, sort_keys=True)[:200] for p in neu)
+            posten += neu
+            pg = d.get("pagination") if isinstance(d, dict) else None
+            if isinstance(pg, dict) and (pg.get("hasMore") is False or pg.get("hasNextPage") is False
+                                          or (pg.get("totalPages") and nr >= pg["totalPages"])):
+                break
+        print("TT", basis, "Anzahl:", len(posten))
+        for p in posten:
             a = {k: v for k, v in p.items() if k in ("publishedAt", "scheduledFor", "status", "analytics", "metrics", "stats")}
             for pl in p.get("platforms", []):
                 a.update({k: pl[k] for k in ("analytics", "metrics", "status", "platformPostUrl") if k in pl})
