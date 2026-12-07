@@ -32,13 +32,13 @@ KONTO @redacted.files.true: 5 Follower, 53 Beiträge
 {"zeit": "2026-11-26T18:12", "typ": "VIDEO", "titel": "The U.S. hid a nuclear missile plan under a 'science base' i", "likes": 3, "kommentare": 0, "views": 171, "reach": 148, "saved": 0, "shares": 0, "total_interactions": 3, "ig_reels_avg_watch_time": 11752, "ig_reels_video_view_total_time": 1751153}
 YOUTUBE Conspiracies That Were TRUE: 10 Abos, 17453 Aufrufe, 66 Videos
 YT {"zeit": "2026-12-06T21:09", "titel": "The Treasure Code Nobody Cracked #shorts", "views": "36", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-06T16:48", "titel": "6 Secrets They Hid From You | This Week's Declassi", "views": "10", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-06T16:48", "titel": "6 Secrets They Hid From You | This Week's Declassi", "views": "15", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-06T15:13", "titel": "The Colonel Who Spied For Us #shorts", "views": "2", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-06T12:05", "titel": "The CIA's Secret Newsroom Ties #shorts", "views": "10", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-05T21:05", "titel": "The Soviets Hid 40,000 Troops #shorts", "views": "259", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-06T12:05", "titel": "The CIA's Secret Newsroom Ties #shorts", "views": "12", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-05T21:05", "titel": "The Soviets Hid 40,000 Troops #shorts", "views": "260", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-05T18:06", "titel": "The Disc Nobody Can Read #shorts", "views": "29", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-05T15:15", "titel": "The Arms Maker That Rose 20x When War Came To Euro", "views": "3", "likes": "2", "kommentare": "0"}
-YT {"zeit": "2026-12-05T15:05", "titel": "They Caught Spy Film Mid-Air #shorts", "views": "176", "likes": "1", "kommentare": "0"}
+YT {"zeit": "2026-12-05T15:05", "titel": "They Caught Spy Film Mid-Air #shorts", "views": "179", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-05T12:07", "titel": "The Flash Nobody Explained #shorts", "views": "97", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-04T21:11", "titel": "The Nickel With A Secret #shorts", "views": "105", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-04T18:15", "titel": "The Ship That Never Arrived #shorts", "views": "172", "likes": "2", "kommentare": "0"}
@@ -82,7 +82,7 @@ YT {"zeit": "2026-11-27T18:11", "titel": "They Tested It On Sailors #shorts", "v
 YT {"zeit": "2026-11-27T14:32", "titel": "They Lost A Hydrogen Bomb #shorts", "views": "1246", "likes": "19", "kommentare": "0"}
 YT {"zeit": "2026-11-27T10:30", "titel": "They Weaponized The Rain #shorts", "views": "6", "likes": "0", "kommentare": "0"}
 TT /analytics?platform=tiktok&limit=50 Felder: ['accounts', 'hasAnalyticsAccess', 'overview', 'pagination', 'posts'] Anzahl: 50
-TT {"text": "A coded pamphlet from 1885 claims a fortune i", "publishedAt": "2026-12-06T21:08:51.000Z", "scheduledFor": "2026-12-06T21:08:51.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 3, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 209, "follows": 0, "igReelsAvgWatchTime": 2570, "igReelsVideoViewTotalTime": 594000, "reelsSkipRate": 0, "completi
+TT {"text": "A coded pamphlet from 1885 claims a fortune i", "publishedAt": "2026-12-06T21:08:51.000Z", "scheduledFor": "2026-12-06T21:08:51.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 3, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 210, "follows": 0, "igReelsAvgWatchTime": 2590, "igReelsVideoViewTotalTime": 602000, "reelsSkipRate": 0, "completi
 TT {"text": "One Soviet colonel handed the West the manual", "publishedAt": "2026-12-06T15:13:07.000Z", "scheduledFor": "2026-12-06T15:13:07.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 10, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 217, "follows": 0, "igReelsAvgWatchTime": 4470, "igReelsVideoViewTotalTime": 1072000, "reelsSkipRate": 0, "comple
 TT {"text": "A whole American city was hidden from the map", "publishedAt": "2026-12-06T12:30:50.000Z", "scheduledFor": "2026-12-06T12:30:50.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 4, "follows": 0, "igReelsAvgWatchTime": 4140, "igReelsVideoViewTotalTime": 16000, "reelsSkipRate": 0, "completionR
 TT {"text": "A Senate investigation found the CIA had secr", "publishedAt": "2026-12-06T12:05:14.000Z", "scheduledFor": "2026-12-06T12:05:14.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 1, "follows": 0, "igReelsAvgWatchTime": 20560, "igReelsVideoViewTotalTime": 20000, "reelsSkipRate": 0, "completion
@@ -123,6 +123,7 @@ TT {"text": "Britain tested an ice-and-wood-pulp warship i", "publishedAt": "202
 TT {"text": "In 1949 the U.S. deliberately released radioa", "publishedAt": "2026-12-02T22:13:09.000Z", "scheduledFor": "2026-12-02T22:13:09.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 1, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 1, "follows": 0, "igReelsAvgWatchTime": 1550, "igReelsVideoViewTotalTime": 1000, "reelsSkipRate": 0, "completionRa
 TT {"text": "A ship abandoned in 1931 kept turning up in t", "publishedAt": "2026-12-02T19:20:07.000Z", "scheduledFor": "2026-12-02T19:20:07.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 199, "likes": 3, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 199, "follows": 0, "igReelsAvgWatchTime": 4590, "igReelsVideoViewTotalTime": 1001000, "reelsSkipRate": 0, "compl
 TT /posts?platform=tiktok&status=published&limit=50 Felder: ['pagination', 'posts'] Anzahl: 50
+TT {"text": "The Pentagon Papers showed officials misled t", "scheduledFor": "2026-12-07T07:30:00.000Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7716461525292141863"}
 TT {"text": "A coded pamphlet from 1885 claims a fortune i", "scheduledFor": "2026-12-06T21:08:48.693Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7716301079410937127"}
 TT {"text": "One Soviet colonel handed the West the manual", "scheduledFor": "2026-12-06T15:13:03.649Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7716209401467555105"}
 TT {"text": "A whole American city was hidden from the map", "scheduledFor": "2026-12-06T12:30:00.000Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7716167573108215073"}
@@ -162,4 +163,3 @@ TT {"text": "SCHILLOK IST JETZT LEVEL 20! 🤖 Alfi spielt Po", "scheduledFor": 
 TT {"text": "SCHIGGY ENTWICKELT SICH ZU SCHILLOK! 🤖 Alfi s", "scheduledFor": "2026-12-03T08:54:35.195Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@alfi.streamt/video/7714998597321887015"}
 TT {"text": "Britain tested an ice-and-wood-pulp warship i", "scheduledFor": "2026-12-03T07:30:00.000Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7714976995150400801"}
 TT {"text": "In 1949 the U.S. deliberately released radioa", "scheduledFor": "2026-12-02T22:13:06.005Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7714833306440731943"}
-TT {"text": "A ship abandoned in 1931 kept turning up in t", "scheduledFor": "2026-12-02T19:20:03.587Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7714788710004346145"}
