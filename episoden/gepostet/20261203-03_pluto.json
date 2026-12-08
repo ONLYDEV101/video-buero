@@ -11,7 +11,14 @@
       "suche": [
         "nuclear reactor",
         "missile in flight"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Tory II-A nuclear ramjet engine.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *Project Pluto,* a program run from 1957 by the Air Force and the AEC.",
