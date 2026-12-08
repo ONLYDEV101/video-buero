@@ -10,42 +10,84 @@
       "suche": [
         "european map",
         "soldiers forest"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Giulio Andreotti.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "They were *stay-behind networks,* built in case of Soviet invasion.",
       "suche": [
         "cold war soldiers",
         "dark forest"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Mario Scelba e Giulio Andreotti.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In Italy: *Gladio.* Weapons sat in secret caches.",
       "suche": [
         "buried weapons",
         "italy countryside"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:President Richard Nixon and Giulio Andreotti.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In 1990, *Giulio Andreotti* confirmed it to parliament.",
       "suche": [
         "parliament building",
         "italian flag"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Giulio Andreotti, Nino Benvenuti, Franco Musso 1960 Olympics.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Similar networks turned up in *many other countries.*",
       "suche": [
         "europe map",
         "nato flags"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Giulio Andreotti, Giovanni Gronchi, Amintore Fanfani 1960 Olympics.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The European Parliament *condemned* the networks in November 1990.",
       "suche": [
         "european parliament",
         "voting hands"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Piccioni Andreotti Trento.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Their role in violence is *debated.* Should governments keep such armies secret?",
