@@ -1,0 +1,65 @@
+{
+  "id": "20261208-03_skyhook",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "They Snatched Men From The Sky",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "The CIA once snatched men out of the *sky.*",
+      "suche": [
+        "airplane in flight",
+        "balloon sky"
+      ]
+    },
+    {
+      "text": "A balloon lifted a *line.* A plane hooked it.",
+      "suche": [
+        "helium balloon",
+        "airplane propeller"
+      ]
+    },
+    {
+      "text": "Two men landed on an *abandoned* Soviet ice station.",
+      "suche": [
+        "arctic ice",
+        "snow storm"
+      ]
+    },
+    {
+      "text": "A *B-17* pulled them up.",
+      "suche": [
+        "old bomber plane",
+        "arctic flight"
+      ]
+    },
+    {
+      "text": "Would you have *grabbed* that line?",
+      "suche": [
+        "parachute",
+        "cold sky"
+      ]
+    }
+  ],
+  "caption": "No landing strip, no helicopter, just a balloon and a hook. In 1962 this CIA system pulled two men off the Arctic ice. Would you have grabbed the line? Tell us below. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#cia",
+    "#coldwar",
+    "#declassified",
+    "#spy",
+    "#history"
+  ],
+  "quellen": [
+    "CIA Studies in Intelligence: William Leary, 'Robert Fulton's Skyhook and Operation Coldfeet'",
+    "CIA Museum: 'Seven Days in the Arctic' (Project Coldfeet)",
+    "CIA Reading Room: Project Coldfeet document"
+  ],
+  "story_frage": "The CIA once pulled spies off Arctic ice with a balloon and a hook.",
+  "archiv_begriffe": [
+    "Fulton surface-to-air recovery system",
+    "Project Coldfeet",
+    "Fulton Skyhook"
+  ],
+  "buch_suche": "Fulton Skyhook Cold War CIA book"
+}
