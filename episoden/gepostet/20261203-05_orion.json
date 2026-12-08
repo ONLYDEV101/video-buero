@@ -10,7 +10,14 @@
       "suche": [
         "rocket launch",
         "atomic explosion"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Project Orion Model.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was *Project Orion,* started at General Atomics in 1958.",
