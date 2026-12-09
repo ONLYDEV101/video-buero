@@ -1,58 +1,70 @@
 {
-  "id": "20261206-06_antikythera",
-  "sprache": "en",
-  "label": "Unsolved Mystery",
-  "titel": "A Computer In A Shipwreck",
-  "klang": "voll",
-  "format": "kurz",
-  "szenen": [
+ "id": "20261206-06_antikythera",
+ "sprache": "en",
+ "label": "Unsolved Mystery",
+ "titel": "A Computer In A Shipwreck",
+ "klang": "voll",
+ "format": "kurz",
+ "szenen": [
+  {
+   "text": "Divers found a *gear machine* in a 2,000-year-old shipwreck.",
+   "suche": [
+    "ancient shipwreck",
+    "diver underwater"
+   ]
+  },
+  {
+   "text": "The *Antikythera mechanism* was pulled up off Greece in 1901.",
+   "suche": [
+    "greek island",
+    "bronze artifact"
+   ],
+   "archiv": [
     {
-      "text": "Divers found a *gear machine* in a 2,000-year-old shipwreck.",
-      "suche": [
-        "ancient shipwreck",
-        "diver underwater"
-      ]
-    },
-    {
-      "text": "The *Antikythera mechanism* was pulled up off Greece in 1901.",
-      "suche": [
-        "greek island",
-        "bronze artifact"
-      ]
-    },
-    {
-      "text": "Scans reveal about 30 gears tracking the *Moon, Sun,* and eclipses.",
-      "suche": [
-        "bronze gears",
-        "x-ray scan"
-      ]
-    },
-    {
-      "text": "Nothing this complex appears again for *centuries.* Who built it?",
-      "suche": [
-        "clock gears",
-        "ancient greece"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261209-92_antikythera_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "A corroded lump from a shipwreck turned out to be a geared astronomical calculator. Who built it, and what else did they make? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#antikythera",
-    "#ancientgreece",
-    "#unsolvedmystery",
-    "#history",
-    "#archaeology"
-  ],
-  "quellen": [
-    "Freeth et al., Nature 444 (2006): Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
-    "Scientific American: Decoding an Ancient Computer",
-    "EBSCO Research Starters: Price Identifies an Ancient Astronomical Computer (1974 X-ray study)"
-  ],
-  "story_frage": "A 2,000-year-old shipwreck held a geared astronomical computer.",
-  "archiv_begriffe": [
-    "Antikythera mechanism",
-    "Antikythera shipwreck",
-    "National Archaeological Museum Athens Antikythera"
-  ],
-  "buch_suche": "Antikythera mechanism book"
+   ]
+  },
+  {
+   "text": "Scans reveal about 30 gears tracking the *Moon, Sun,* and eclipses.",
+   "suche": [
+    "bronze gears",
+    "x-ray scan"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261209-92_antikythera_2.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Nothing this complex appears again for *centuries.* Who built it?",
+   "suche": [
+    "clock gears",
+    "ancient greece"
+   ]
+  }
+ ],
+ "caption": "A corroded lump from a shipwreck turned out to be a geared astronomical calculator. Who built it, and what else did they make? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#antikythera",
+  "#ancientgreece",
+  "#unsolvedmystery",
+  "#history",
+  "#archaeology"
+ ],
+ "quellen": [
+  "Freeth et al., Nature 444 (2006): Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
+  "Scientific American: Decoding an Ancient Computer",
+  "EBSCO Research Starters: Price Identifies an Ancient Astronomical Computer (1974 X-ray study)"
+ ],
+ "story_frage": "A 2,000-year-old shipwreck held a geared astronomical computer.",
+ "archiv_begriffe": [
+  "Antikythera mechanism",
+  "Antikythera shipwreck",
+  "National Archaeological Museum Athens Antikythera"
+ ],
+ "buch_suche": "Antikythera mechanism book"
 }

@@ -1,114 +1,132 @@
 {
-  "id": "20261208-05_giant_lance",
-  "sprache": "en",
-  "label": "Cold War Files",
-  "titel": "Nuclear Bombers Flew In Secret",
-  "klang": "voll",
-  "format": "lang",
-  "szenen": [
+ "id": "20261208-05_giant_lance",
+ "sprache": "en",
+ "label": "Cold War Files",
+ "titel": "Nuclear Bombers Flew In Secret",
+ "klang": "voll",
+ "format": "lang",
+ "szenen": [
+  {
+   "text": "In 1969, armed *nuclear bombers* flew secret patrols near the Soviet Union.",
+   "suche": [
+    "bomber aircraft sky",
+    "military airbase"
+   ]
+  },
+  {
+   "text": "October 1969. America was stuck in *Vietnam,* and peace talks were going nowhere.",
+   "suche": [
+    "helicopter jungle",
+    "war map"
+   ],
+   "archiv": [
     {
-      "text": "In 1969, armed *nuclear bombers* flew secret patrols near the Soviet Union.",
-      "suche": [
-        "bomber aircraft sky",
-        "military airbase"
-      ]
-    },
-    {
-      "text": "October 1969. America was stuck in *Vietnam,* and peace talks were going nowhere.",
-      "suche": [
-        "helicopter jungle",
-        "war map"
-      ]
-    },
-    {
-      "text": "President Nixon wanted Moscow to think he might do *anything* to end the war.",
-      "suche": [
-        "white house",
-        "oval office desk"
-      ]
-    },
-    {
-      "text": "He privately called it his *madman theory.* Make them fear he was unpredictable.",
-      "suche": [
-        "old documents",
-        "typewriter"
-      ]
-    },
-    {
-      "text": "So the military launched a secret *global nuclear alert,* coded as a readiness test.",
-      "suche": [
-        "radar screen",
-        "command center"
-      ]
-    },
-    {
-      "text": "On October 27, B-52s loaded with *hydrogen bombs* took off and flew north over the Arctic.",
-      "suche": [
-        "b-52 takeoff",
-        "bomber runway"
-      ]
-    },
-    {
-      "text": "Few officers knew *why.* The public was told *nothing.*",
-      "suche": [
-        "soldier silhouette",
-        "airfield night"
-      ]
-    },
-    {
-      "text": "The Soviets barely reacted. A CIA report that day saw *no sign* of acute concern.",
-      "suche": [
-        "kremlin moscow",
-        "spy documents"
-      ]
-    },
-    {
-      "text": "Nixon cancelled it on October 30. It lasted *three days.* The war went on for years.",
-      "suche": [
-        "calendar",
-        "bomber landing"
-      ]
-    },
-    {
-      "text": "One theory says it was meant to *deter* a Soviet attack on China.",
-      "suche": [
-        "world map",
-        "great wall china"
-      ]
-    },
-    {
-      "text": "Historians pieced it together decades later from *declassified files* and a 2003 study.",
-      "suche": [
-        "archive shelves",
-        "old documents"
-      ]
-    },
-    {
-      "text": "Was it smart strategy or a *gamble?* What would you have done? Follow for more files.",
-      "suche": [
-        "bomber sunset",
-        "radar screen"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261208-05_giant_lance_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "For three days in 1969, bombers armed with hydrogen bombs flew in secret, and almost nobody knew why. Was it smart strategy or a dangerous gamble? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#coldwar",
-    "#nuclear",
-    "#declassified",
-    "#nixon",
-    "#history"
-  ],
-  "quellen": [
-    "Scott Sagan & Jeremi Suri, 'The Madman Nuclear Alert', International Security 27:4 (Spring 2003)",
-    "National Security Archive: 'Nixon's Nuclear Specter' (Burr & Kimball) and Electronic Briefing Book 81",
-    "Federation of American Scientists: 'Purpose of 1969 Nuclear Alert Remains a Mystery' (2011)"
-  ],
-  "story_frage": "In 1969 the U.S. secretly put armed nuclear bombers on alert.",
-  "archiv_begriffe": [
-    "Boeing B-52 Stratofortress",
-    "Strategic Air Command",
-    "Richard Nixon 1969"
-  ],
-  "buch_suche": "Nixon's Nuclear Specter madman book"
+   ]
+  },
+  {
+   "text": "President Nixon wanted Moscow to think he might do *anything* to end the war.",
+   "suche": [
+    "white house",
+    "oval office desk"
+   ]
+  },
+  {
+   "text": "He privately called it his *madman theory.* Make them fear he was unpredictable.",
+   "suche": [
+    "old documents",
+    "typewriter"
+   ]
+  },
+  {
+   "text": "So the military launched a secret *global nuclear alert,* coded as a readiness test.",
+   "suche": [
+    "radar screen",
+    "command center"
+   ]
+  },
+  {
+   "text": "On October 27, B-52s loaded with *hydrogen bombs* took off and flew north over the Arctic.",
+   "suche": [
+    "b-52 takeoff",
+    "bomber runway"
+   ]
+  },
+  {
+   "text": "Few officers knew *why.* The public was told *nothing.*",
+   "suche": [
+    "soldier silhouette",
+    "airfield night"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-05_giant_lance_6.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "The Soviets barely reacted. A CIA report that day saw *no sign* of acute concern.",
+   "suche": [
+    "kremlin moscow",
+    "spy documents"
+   ]
+  },
+  {
+   "text": "Nixon cancelled it on October 30. It lasted *three days.* The war went on for years.",
+   "suche": [
+    "calendar",
+    "bomber landing"
+   ]
+  },
+  {
+   "text": "One theory says it was meant to *deter* a Soviet attack on China.",
+   "suche": [
+    "world map",
+    "great wall china"
+   ]
+  },
+  {
+   "text": "Historians pieced it together decades later from *declassified files* and a 2003 study.",
+   "suche": [
+    "archive shelves",
+    "old documents"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-05_giant_lance_10.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Was it smart strategy or a *gamble?* What would you have done? Follow for more files.",
+   "suche": [
+    "bomber sunset",
+    "radar screen"
+   ]
+  }
+ ],
+ "caption": "For three days in 1969, bombers armed with hydrogen bombs flew in secret, and almost nobody knew why. Was it smart strategy or a dangerous gamble? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#nuclear",
+  "#declassified",
+  "#nixon",
+  "#history"
+ ],
+ "quellen": [
+  "Scott Sagan & Jeremi Suri, 'The Madman Nuclear Alert', International Security 27:4 (Spring 2003)",
+  "National Security Archive: 'Nixon's Nuclear Specter' (Burr & Kimball) and Electronic Briefing Book 81",
+  "Federation of American Scientists: 'Purpose of 1969 Nuclear Alert Remains a Mystery' (2011)"
+ ],
+ "story_frage": "In 1969 the U.S. secretly put armed nuclear bombers on alert.",
+ "archiv_begriffe": [
+  "Boeing B-52 Stratofortress",
+  "Strategic Air Command",
+  "Richard Nixon 1969"
+ ],
+ "buch_suche": "Nixon's Nuclear Specter madman book"
 }

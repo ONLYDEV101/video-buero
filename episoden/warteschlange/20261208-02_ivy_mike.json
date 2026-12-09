@@ -1,79 +1,97 @@
 {
-  "id": "20261208-02_ivy_mike",
-  "sprache": "en",
-  "label": "Cold War Files",
-  "titel": "The Island That Vanished",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261208-02_ivy_mike",
+ "sprache": "en",
+ "label": "Cold War Files",
+ "titel": "The Island That Vanished",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "The U.S. erased an entire *island* in seconds.",
+   "suche": [
+    "ocean island aerial",
+    "pacific ocean"
+   ]
+  },
+  {
+   "text": "November 1, 1952. Enewetak Atoll. Test shot *Mike.*",
+   "suche": [
+    "tropical atoll",
+    "nuclear explosion"
+   ],
+   "archiv": [
     {
-      "text": "The U.S. erased an entire *island* in seconds.",
-      "suche": [
-        "ocean island aerial",
-        "pacific ocean"
-      ]
-    },
-    {
-      "text": "November 1, 1952. Enewetak Atoll. Test shot *Mike.*",
-      "suche": [
-        "tropical atoll",
-        "nuclear explosion"
-      ]
-    },
-    {
-      "text": "The first full *hydrogen bomb* test. Ten megatons.",
-      "suche": [
-        "mushroom cloud",
-        "nuclear test"
-      ]
-    },
-    {
-      "text": "Elugelab island was *gone.* A crater remained.",
-      "suche": [
-        "ocean waves",
-        "aerial ocean"
-      ]
-    },
-    {
-      "text": "It was over a *mile wide* and about 160 feet deep.",
-      "suche": [
-        "crater aerial",
-        "deep blue ocean"
-      ]
-    },
-    {
-      "text": "The device was the size of a *small building.*",
-      "suche": [
-        "industrial building",
-        "old laboratory"
-      ]
-    },
-    {
-      "text": "Was this progress, or a *warning?* Follow for more files.",
-      "suche": [
-        "old documents",
-        "radar screen"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261208-02_ivy_mike_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "An island on the map, then a hole in the sea. Ivy Mike was the first hydrogen device ever tested. Was it progress or a warning? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#coldwar",
-    "#nuclear",
-    "#declassified",
-    "#history",
-    "#hydrogenbomb"
-  ],
-  "quellen": [
-    "Operation Ivy / Ivy Mike test, Enewetak Atoll, 1 November 1952 (U.S. Army, 'The Island is Missing')",
-    "Brookings: 'The Mike Test, November 1, 1952'",
-    "Smithsonian Magazine: 'First Hydrogen Bomb'"
-  ],
-  "story_frage": "The U.S. once vaporized an entire island with a test bomb.",
-  "archiv_begriffe": [
-    "Ivy Mike",
-    "Enewetak Atoll",
-    "Elugelab",
-    "Operation Ivy"
-  ],
-  "buch_suche": "Ivy Mike hydrogen bomb history book"
+   ]
+  },
+  {
+   "text": "The first full *hydrogen bomb* test. Ten megatons.",
+   "suche": [
+    "mushroom cloud",
+    "nuclear test"
+   ]
+  },
+  {
+   "text": "Elugelab island was *gone.* A crater remained.",
+   "suche": [
+    "ocean waves",
+    "aerial ocean"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-02_ivy_mike_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "It was over a *mile wide* and about 160 feet deep.",
+   "suche": [
+    "crater aerial",
+    "deep blue ocean"
+   ]
+  },
+  {
+   "text": "The device was the size of a *small building.*",
+   "suche": [
+    "industrial building",
+    "old laboratory"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-02_ivy_mike_5.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Was this progress, or a *warning?* Follow for more files.",
+   "suche": [
+    "old documents",
+    "radar screen"
+   ]
+  }
+ ],
+ "caption": "An island on the map, then a hole in the sea. Ivy Mike was the first hydrogen device ever tested. Was it progress or a warning? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#nuclear",
+  "#declassified",
+  "#history",
+  "#hydrogenbomb"
+ ],
+ "quellen": [
+  "Operation Ivy / Ivy Mike test, Enewetak Atoll, 1 November 1952 (U.S. Army, 'The Island is Missing')",
+  "Brookings: 'The Mike Test, November 1, 1952'",
+  "Smithsonian Magazine: 'First Hydrogen Bomb'"
+ ],
+ "story_frage": "The U.S. once vaporized an entire island with a test bomb.",
+ "archiv_begriffe": [
+  "Ivy Mike",
+  "Enewetak Atoll",
+  "Elugelab",
+  "Operation Ivy"
+ ],
+ "buch_suche": "Ivy Mike hydrogen bomb history book"
 }

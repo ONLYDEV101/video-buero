@@ -1,78 +1,96 @@
 {
-  "id": "20261208-08_a4_skyhawk",
-  "sprache": "en",
-  "label": "Declassified",
-  "titel": "The H-Bomb That Rolled Overboard",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261208-08_a4_skyhawk",
+ "sprache": "en",
+ "label": "Declassified",
+ "titel": "The H-Bomb That Rolled Overboard",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "A U.S. jet rolled off a carrier with a *hydrogen bomb.*",
+   "suche": [
+    "aircraft carrier deck",
+    "navy jet"
+   ]
+  },
+  {
+   "text": "December 5, 1965. The Pacific, near *Okinawa.*",
+   "suche": [
+    "pacific ocean",
+    "ocean waves"
+   ],
+   "archiv": [
     {
-      "text": "A U.S. jet rolled off a carrier with a *hydrogen bomb.*",
-      "suche": [
-        "aircraft carrier deck",
-        "navy jet"
-      ]
-    },
-    {
-      "text": "December 5, 1965. The Pacific, near *Okinawa.*",
-      "suche": [
-        "pacific ocean",
-        "ocean waves"
-      ]
-    },
-    {
-      "text": "The A-4 Skyhawk, its pilot and a *one-megaton* bomb sank.",
-      "suche": [
-        "navy jet",
-        "deep ocean"
-      ]
-    },
-    {
-      "text": "None of it was ever *recovered.*",
-      "suche": [
-        "sonar screen",
-        "ocean surface"
-      ]
-    },
-    {
-      "text": "A 1981 Pentagon report first *mentioned* the loss.",
-      "suche": [
-        "old documents",
-        "pentagon"
-      ]
-    },
-    {
-      "text": "In 1989, officials admitted it was *near Japan.*",
-      "suche": [
-        "press conference",
-        "news reporter"
-      ]
-    },
-    {
-      "text": "It still lies on the *seabed.* Should it be found? Follow for more files.",
-      "suche": [
-        "underwater dark",
-        "ocean floor"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261208-08_a4_skyhawk_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "One slip on a carrier deck and a hydrogen bomb was lost at sea. It was years before the world heard about it. Should the U.S. try to recover it? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#coldwar",
-    "#nuclear",
-    "#brokenarrow",
-    "#declassified",
-    "#navy"
-  ],
-  "quellen": [
-    "Pentagon report 'Narrative Summaries of Accidents Involving U.S. Nuclear Weapons' (1981 release)",
-    "Associated Press, 8 May 1989: 'U.S. admits losing H-bomb near Japan in '65'",
-    "Wikipedia: 1965 Philippine Sea A-4 incident (cross-check)"
-  ],
-  "story_frage": "A U.S. jet with a hydrogen bomb rolled off a carrier in 1965.",
-  "archiv_begriffe": [
-    "A-4 Skyhawk",
-    "USS Ticonderoga (CV-14)",
-    "B43 nuclear bomb"
-  ],
-  "buch_suche": "Broken Arrow Navy lost nuclear bomb book"
+   ]
+  },
+  {
+   "text": "The A-4 Skyhawk, its pilot and a *one-megaton* bomb sank.",
+   "suche": [
+    "navy jet",
+    "deep ocean"
+   ]
+  },
+  {
+   "text": "None of it was ever *recovered.*",
+   "suche": [
+    "sonar screen",
+    "ocean surface"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-08_a4_skyhawk_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "A 1981 Pentagon report first *mentioned* the loss.",
+   "suche": [
+    "old documents",
+    "pentagon"
+   ]
+  },
+  {
+   "text": "In 1989, officials admitted it was *near Japan.*",
+   "suche": [
+    "press conference",
+    "news reporter"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-08_a4_skyhawk_5.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "It still lies on the *seabed.* Should it be found? Follow for more files.",
+   "suche": [
+    "underwater dark",
+    "ocean floor"
+   ]
+  }
+ ],
+ "caption": "One slip on a carrier deck and a hydrogen bomb was lost at sea. It was years before the world heard about it. Should the U.S. try to recover it? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#nuclear",
+  "#brokenarrow",
+  "#declassified",
+  "#navy"
+ ],
+ "quellen": [
+  "Pentagon report 'Narrative Summaries of Accidents Involving U.S. Nuclear Weapons' (1981 release)",
+  "Associated Press, 8 May 1989: 'U.S. admits losing H-bomb near Japan in '65'",
+  "Wikipedia: 1965 Philippine Sea A-4 incident (cross-check)"
+ ],
+ "story_frage": "A U.S. jet with a hydrogen bomb rolled off a carrier in 1965.",
+ "archiv_begriffe": [
+  "A-4 Skyhawk",
+  "USS Ticonderoga (CV-14)",
+  "B43 nuclear bomb"
+ ],
+ "buch_suche": "Broken Arrow Navy lost nuclear bomb book"
 }

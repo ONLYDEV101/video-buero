@@ -1,65 +1,83 @@
 {
-  "id": "20261208-06_alcatraz",
-  "sprache": "en",
-  "label": "Unsolved Mystery",
-  "titel": "Three Men Left Dummy Heads",
-  "klang": "voll",
-  "format": "kurz",
-  "szenen": [
+ "id": "20261208-06_alcatraz",
+ "sprache": "en",
+ "label": "Unsolved Mystery",
+ "titel": "Three Men Left Dummy Heads",
+ "klang": "voll",
+ "format": "kurz",
+ "szenen": [
+  {
+   "text": "Three men escaped *Alcatraz* and were never found.",
+   "suche": [
+    "prison island",
+    "san francisco bay"
+   ]
+  },
+  {
+   "text": "June 1962. Their beds held *dummy heads.*",
+   "suche": [
+    "prison cell",
+    "old bed"
+   ],
+   "archiv": [
     {
-      "text": "Three men escaped *Alcatraz* and were never found.",
-      "suche": [
-        "prison island",
-        "san francisco bay"
-      ]
-    },
-    {
-      "text": "June 1962. Their beds held *dummy heads.*",
-      "suche": [
-        "prison cell",
-        "old bed"
-      ]
-    },
-    {
-      "text": "They left on a *raft* made of raincoats.",
-      "suche": [
-        "rubber raft",
-        "dark water"
-      ]
-    },
-    {
-      "text": "The FBI closed the case in 1979. *No proof* either way.",
-      "suche": [
-        "fbi building",
-        "old documents"
-      ]
-    },
-    {
-      "text": "Did they *make it?*",
-      "suche": [
-        "san francisco bay fog",
-        "ocean waves"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261208-06_alcatraz_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "They built dummy heads, a raincoat raft and vanished into the bay. The FBI never found proof either way. Did they make it? Tell us below. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#alcatraz",
-    "#unsolved",
-    "#mystery",
-    "#fbi",
-    "#history"
-  ],
-  "quellen": [
-    "FBI: 'Alcatraz Escape' (fbi.gov famous cases)",
-    "FBI: 'A Byte Out of History - Escape From Alcatraz' (2007)",
-    "History.com: 'Escape from Alcatraz, June 11, 1962'"
-  ],
-  "story_frage": "Three prisoners escaped Alcatraz in 1962 and were never found.",
-  "archiv_begriffe": [
-    "Alcatraz Island",
-    "Alcatraz escape 1962",
-    "Alcatraz cell block"
-  ],
-  "buch_suche": "Alcatraz escape 1962 book"
+   ]
+  },
+  {
+   "text": "They left on a *raft* made of raincoats.",
+   "suche": [
+    "rubber raft",
+    "dark water"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-06_alcatraz_2.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "The FBI closed the case in 1979. *No proof* either way.",
+   "suche": [
+    "fbi building",
+    "old documents"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-06_alcatraz_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Did they *make it?*",
+   "suche": [
+    "san francisco bay fog",
+    "ocean waves"
+   ]
+  }
+ ],
+ "caption": "They built dummy heads, a raincoat raft and vanished into the bay. The FBI never found proof either way. Did they make it? Tell us below. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#alcatraz",
+  "#unsolved",
+  "#mystery",
+  "#fbi",
+  "#history"
+ ],
+ "quellen": [
+  "FBI: 'Alcatraz Escape' (fbi.gov famous cases)",
+  "FBI: 'A Byte Out of History - Escape From Alcatraz' (2007)",
+  "History.com: 'Escape from Alcatraz, June 11, 1962'"
+ ],
+ "story_frage": "Three prisoners escaped Alcatraz in 1962 and were never found.",
+ "archiv_begriffe": [
+  "Alcatraz Island",
+  "Alcatraz escape 1962",
+  "Alcatraz cell block"
+ ],
+ "buch_suche": "Alcatraz escape 1962 book"
 }

@@ -1,78 +1,96 @@
 {
-  "id": "20261206-08_fort_hunt",
-  "sprache": "en",
-  "label": "State Secret",
-  "titel": "The Secret Camp Near Washington",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261206-08_fort_hunt",
+ "sprache": "en",
+ "label": "State Secret",
+ "titel": "The Secret Camp Near Washington",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "Soldiers were sworn to *silence* about this place for decades.",
+   "suche": [
+    "old military barracks",
+    "guard tower"
+   ]
+  },
+  {
+   "text": "Fort Hunt, Virginia, was known only as *P.O. Box 1142.*",
+   "suche": [
+    "post office box",
+    "virginia forest"
+   ],
+   "archiv": [
     {
-      "text": "Soldiers were sworn to *silence* about this place for decades.",
-      "suche": [
-        "old military barracks",
-        "guard tower"
-      ]
-    },
-    {
-      "text": "Fort Hunt, Virginia, was known only as *P.O. Box 1142.*",
-      "suche": [
-        "post office box",
-        "virginia forest"
-      ]
-    },
-    {
-      "text": "From 1942 it questioned thousands of *captured Germans.*",
-      "suche": [
-        "prisoners of war",
-        "interrogation room"
-      ]
-    },
-    {
-      "text": "Even *German rocket scientists* were debriefed there.",
-      "suche": [
-        "rocket launch",
-        "old blueprints"
-      ]
-    },
-    {
-      "text": "Many veterans *kept quiet* for over 60 years.",
-      "suche": [
-        "old veteran",
-        "medals"
-      ]
-    },
-    {
-      "text": "Many records were lost, so the story is *still incomplete.*",
-      "suche": [
-        "old files",
-        "archive shelves"
-      ]
-    },
-    {
-      "text": "*What else* sits unspoken in a veteran's memory?",
-      "suche": [
-        "old photograph",
-        "empty barracks"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "A secret WWII interrogation camp outside Washington stayed quiet for over 60 years. What else sits unspoken in a veteran's memory? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#ww2",
-    "#statesecret",
-    "#history",
-    "#declassified",
-    "#veterans"
-  ],
-  "quellen": [
-    "National Park Service: 'POWs and Intel at Fort Hunt in World War II'",
-    "NPR (2008): Breaking the silence of a secret POW camp",
-    "NPS Fort Hunt oral history project: P.O. Box 1142"
-  ],
-  "story_frage": "A secret WWII interrogation camp hid near Washington, D.C.",
-  "archiv_begriffe": [
-    "Fort Hunt Park",
-    "P.O. Box 1142",
-    "Fort Hunt Virginia"
-  ],
-  "buch_suche": "P.O. Box 1142 Fort Hunt secret book"
+   ]
+  },
+  {
+   "text": "From 1942 it questioned thousands of *captured Germans.*",
+   "suche": [
+    "prisoners of war",
+    "interrogation room"
+   ]
+  },
+  {
+   "text": "Even *German rocket scientists* were debriefed there.",
+   "suche": [
+    "rocket launch",
+    "old blueprints"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Many veterans *kept quiet* for over 60 years.",
+   "suche": [
+    "old veteran",
+    "medals"
+   ]
+  },
+  {
+   "text": "Many records were lost, so the story is *still incomplete.*",
+   "suche": [
+    "old files",
+    "archive shelves"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_5.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "*What else* sits unspoken in a veteran's memory?",
+   "suche": [
+    "old photograph",
+    "empty barracks"
+   ]
+  }
+ ],
+ "caption": "A secret WWII interrogation camp outside Washington stayed quiet for over 60 years. What else sits unspoken in a veteran's memory? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#ww2",
+  "#statesecret",
+  "#history",
+  "#declassified",
+  "#veterans"
+ ],
+ "quellen": [
+  "National Park Service: 'POWs and Intel at Fort Hunt in World War II'",
+  "NPR (2008): Breaking the silence of a secret POW camp",
+  "NPS Fort Hunt oral history project: P.O. Box 1142"
+ ],
+ "story_frage": "A secret WWII interrogation camp hid near Washington, D.C.",
+ "archiv_begriffe": [
+  "Fort Hunt Park",
+  "P.O. Box 1142",
+  "Fort Hunt Virginia"
+ ],
+ "buch_suche": "P.O. Box 1142 Fort Hunt secret book"
 }

@@ -10,14 +10,32 @@
       "suche": [
         "dark corridor",
         "old documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Felix Edmundovich Dzerzhinsky 1919.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "1921. Moscow's secret police built a *fake* resistance.",
       "suche": [
         "kremlin moscow",
         "spy meeting"
-      ]
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_1.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Felix Edmundovich Dzerzhinsky.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "They called it *the Trust.* Exiles and Western spies believed it.",
@@ -31,7 +49,18 @@
       "suche": [
         "border fence",
         "vintage train"
-      ]
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_3.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Moscow 2026-07-17 121.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Fake leaders fed the West *false* intelligence.",
@@ -45,7 +74,18 @@
       "suche": [
         "prison door",
         "handcuffs"
-      ]
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_5.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:KGB-Lubyanka-1983.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Would you have *fallen* for it? Follow for more files.",
@@ -70,10 +110,8 @@
   ],
   "story_frage": "A Soviet fake resistance group once fooled Western spies for years.",
   "archiv_begriffe": [
-    "Sidney Reilly",
-    "Operation Trust",
     "Felix Dzerzhinsky",
-    "Lubyanka"
+    "Lubyanka building"
   ],
   "buch_suche": "Operation Trust Soviet deception book"
 }

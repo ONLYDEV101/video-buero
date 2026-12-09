@@ -1,79 +1,97 @@
 {
-  "id": "20261206-04_cicero",
-  "sprache": "en",
-  "label": "Declassified",
-  "titel": "The Valet Who Sold Secrets",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261206-04_cicero",
+ "sprache": "en",
+ "label": "Declassified",
+ "titel": "The Valet Who Sold Secrets",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "A British ambassador's valet sold secrets to *the Nazis.*",
+   "suche": [
+    "embassy building",
+    "old documents"
+   ]
+  },
+  {
+   "text": "Elyesa Bazna, code-named *Cicero,* did it in Ankara in 1943.",
+   "suche": [
+    "vintage camera",
+    "turkey city"
+   ],
+   "archiv": [
     {
-      "text": "A British ambassador's valet sold secrets to *the Nazis.*",
-      "suche": [
-        "embassy building",
-        "old documents"
-      ]
-    },
-    {
-      "text": "Elyesa Bazna, code-named *Cicero,* did it in Ankara in 1943.",
-      "suche": [
-        "vintage camera",
-        "turkey city"
-      ]
-    },
-    {
-      "text": "He photographed *embassy documents,* including Allied plans.",
-      "suche": [
-        "spy camera",
-        "safe lock"
-      ]
-    },
-    {
-      "text": "Berlin paid him in British pounds, nearly all of them *counterfeit.*",
-      "suche": [
-        "pound banknotes",
-        "printing press"
-      ]
-    },
-    {
-      "text": "Berlin never fully trusted him and *largely ignored* it.",
-      "suche": [
-        "german officer",
-        "telegram"
-      ]
-    },
-    {
-      "text": "The fakes came from *Operation Bernhard.*",
-      "suche": [
-        "counterfeit money",
-        "old printing"
-      ]
-    },
-    {
-      "text": "Was he a master spy, or just *lucky?*",
-      "suche": [
-        "spy shadow",
-        "night street"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261203-08_cicero_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "A valet photographed an ambassador's secrets and was paid in fake money. Master spy or just lucky? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#spy",
-    "#ww2",
-    "#declassified",
-    "#history",
-    "#cicero"
-  ],
-  "quellen": [
-    "CIA Studies in Intelligence: 'Footnote to Cicero'",
-    "Encyclopaedia Britannica: Cicero (German spy)",
-    "L. C. Moyzisch, Operation Cicero (1950)",
-    "Warfare History Network: 'WWII Nazi Spies: Cicero'"
-  ],
-  "story_frage": "A valet to a British ambassador spied for Nazi Germany.",
-  "archiv_begriffe": [
-    "Elyesa Bazna",
-    "Hughe Knatchbull-Hugessen",
-    "British Embassy Ankara"
-  ],
-  "buch_suche": "Operation Cicero spy valet book"
+   ]
+  },
+  {
+   "text": "He photographed *embassy documents,* including Allied plans.",
+   "suche": [
+    "spy camera",
+    "safe lock"
+   ]
+  },
+  {
+   "text": "Berlin paid him in British pounds, nearly all of them *counterfeit.*",
+   "suche": [
+    "pound banknotes",
+    "printing press"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261203-08_cicero_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Berlin never fully trusted him and *largely ignored* it.",
+   "suche": [
+    "german officer",
+    "telegram"
+   ]
+  },
+  {
+   "text": "The fakes came from *Operation Bernhard.*",
+   "suche": [
+    "counterfeit money",
+    "old printing"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261203-08_cicero_5.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "Was he a master spy, or just *lucky?*",
+   "suche": [
+    "spy shadow",
+    "night street"
+   ]
+  }
+ ],
+ "caption": "A valet photographed an ambassador's secrets and was paid in fake money. Master spy or just lucky? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#spy",
+  "#ww2",
+  "#declassified",
+  "#history",
+  "#cicero"
+ ],
+ "quellen": [
+  "CIA Studies in Intelligence: 'Footnote to Cicero'",
+  "Encyclopaedia Britannica: Cicero (German spy)",
+  "L. C. Moyzisch, Operation Cicero (1950)",
+  "Warfare History Network: 'WWII Nazi Spies: Cicero'"
+ ],
+ "story_frage": "A valet to a British ambassador spied for Nazi Germany.",
+ "archiv_begriffe": [
+  "Elyesa Bazna",
+  "Hughe Knatchbull-Hugessen",
+  "British Embassy Ankara"
+ ],
+ "buch_suche": "Operation Cicero spy valet book"
 }

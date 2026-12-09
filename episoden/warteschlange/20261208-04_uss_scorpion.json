@@ -1,78 +1,96 @@
 {
-  "id": "20261208-04_uss_scorpion",
-  "sprache": "en",
-  "label": "Unsolved Mystery",
-  "titel": "The Sub That Never Came Home",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261208-04_uss_scorpion",
+ "sprache": "en",
+ "label": "Unsolved Mystery",
+ "titel": "The Sub That Never Came Home",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "A U.S. nuclear submarine vanished with *99 men* aboard.",
+   "suche": [
+    "submarine underwater",
+    "navy submarine"
+   ]
+  },
+  {
+   "text": "May 1968. USS Scorpion was heading home to *Virginia.*",
+   "suche": [
+    "submarine surface",
+    "naval port"
+   ],
+   "archiv": [
     {
-      "text": "A U.S. nuclear submarine vanished with *99 men* aboard.",
-      "suche": [
-        "submarine underwater",
-        "navy submarine"
-      ]
-    },
-    {
-      "text": "May 1968. USS Scorpion was heading home to *Virginia.*",
-      "suche": [
-        "submarine surface",
-        "naval port"
-      ]
-    },
-    {
-      "text": "Her last message came in. Then *silence.*",
-      "suche": [
-        "ocean waves night",
-        "radio operator"
-      ]
-    },
-    {
-      "text": "The wreck lay *nearly two miles* down.",
-      "suche": [
-        "deep ocean",
-        "sonar screen"
-      ]
-    },
-    {
-      "text": "A court of inquiry could *not* name a cause.",
-      "suche": [
-        "courtroom",
-        "old documents"
-      ]
-    },
-    {
-      "text": "Theories: a faulty torpedo, a *Soviet attack.* None proven.",
-      "suche": [
-        "torpedo",
-        "navy ship"
-      ]
-    },
-    {
-      "text": "What do you think *happened* to her? Follow for more files.",
-      "suche": [
-        "ocean sunset",
-        "submarine periscope"
-      ]
+     "zeichnung": "episoden/zeichnungen/20261208-04_uss_scorpion_1.jpg",
+     "hinweis": "Illustration"
     }
-  ],
-  "caption": "Ninety-nine men, one submarine, no clear answer. The Navy found the wreck months later but never settled the cause. What do you think happened? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#coldwar",
-    "#submarine",
-    "#unsolved",
-    "#navy",
-    "#history"
-  ],
-  "quellen": [
-    "U.S. Navy, DANFS: 'Scorpion VI (SSN-589)'",
-    "U.S. Naval Institute Proceedings, July 1998: 'Why They Called Scorpion Scrapiron'",
-    "GlobalSecurity.org: SSN-589 Scorpion; Navy Court of Inquiry (1968), declassified version 1993"
-  ],
-  "story_frage": "A U.S. nuclear submarine vanished in 1968 and its cause is still disputed.",
-  "archiv_begriffe": [
-    "USS Scorpion (SSN-589)",
-    "USS Scorpion submarine",
-    "Scorpion SSN-589 wreck"
-  ],
-  "buch_suche": "USS Scorpion submarine mystery book"
+   ]
+  },
+  {
+   "text": "Her last message came in. Then *silence.*",
+   "suche": [
+    "ocean waves night",
+    "radio operator"
+   ]
+  },
+  {
+   "text": "The wreck lay *nearly two miles* down.",
+   "suche": [
+    "deep ocean",
+    "sonar screen"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-04_uss_scorpion_3.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "A court of inquiry could *not* name a cause.",
+   "suche": [
+    "courtroom",
+    "old documents"
+   ]
+  },
+  {
+   "text": "Theories: a faulty torpedo, a *Soviet attack.* None proven.",
+   "suche": [
+    "torpedo",
+    "navy ship"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-04_uss_scorpion_5.jpg",
+     "hinweis": "Illustration"
+    }
+   ]
+  },
+  {
+   "text": "What do you think *happened* to her? Follow for more files.",
+   "suche": [
+    "ocean sunset",
+    "submarine periscope"
+   ]
+  }
+ ],
+ "caption": "Ninety-nine men, one submarine, no clear answer. The Navy found the wreck months later but never settled the cause. What do you think happened? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#submarine",
+  "#unsolved",
+  "#navy",
+  "#history"
+ ],
+ "quellen": [
+  "U.S. Navy, DANFS: 'Scorpion VI (SSN-589)'",
+  "U.S. Naval Institute Proceedings, July 1998: 'Why They Called Scorpion Scrapiron'",
+  "GlobalSecurity.org: SSN-589 Scorpion; Navy Court of Inquiry (1968), declassified version 1993"
+ ],
+ "story_frage": "A U.S. nuclear submarine vanished in 1968 and its cause is still disputed.",
+ "archiv_begriffe": [
+  "USS Scorpion (SSN-589)",
+  "USS Scorpion submarine",
+  "Scorpion SSN-589 wreck"
+ ],
+ "buch_suche": "USS Scorpion submarine mystery book"
 }
