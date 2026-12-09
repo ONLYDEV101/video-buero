@@ -25,6 +25,23 @@ def metadaten(video):
         if os.path.exists(p):
             ep = json.load(open(p, encoding="utf-8"))
             break
+    if not ep:
+        # 09.12.: Dateiname kann von der Folgen-ID abweichen (Warteschlange umsortiert) -> über das Feld "id" suchen.
+        # Ohne diesen Fallback bekam YouTube den ersten Caption-Satz als Titel (07.-08.12.: 0 Aufrufe).
+        import glob
+        for ordner in ("episoden/warteschlange", "episoden/gepostet", "episoden", "dokus/warteschlange", "dokus/gepostet"):
+            for p in glob.glob(os.path.join(ordner, "*.json")):
+                try:
+                    d = json.load(open(p, encoding="utf-8"))
+                except Exception:
+                    continue
+                if d.get("id") == eid:
+                    ep = d
+                    break
+            if ep:
+                break
+    if not ep.get("titel"):
+        print("WARNUNG: Folge nicht gefunden – Titel aus Caption:", eid)
     titel = ep.get("titel") or caption.split("\n")[0]
     lang = os.path.basename(basis).startswith(("kompilation", "doku"))   # langes Video: kein #shorts
     titel = re.sub(r"[<>]", "", titel)[:90] + ("" if lang else " #shorts")
