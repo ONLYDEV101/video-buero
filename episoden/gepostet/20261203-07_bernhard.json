@@ -1,0 +1,93 @@
+{
+  "id": "20261204-06_bernhard",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Nazi Fake Money Factory",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "Nazi prisoners printed *fake British pounds* by the million.",
+      "suche": [
+        "old banknotes",
+        "printing press"
+      ],
+      "archiv": [
+        {
+          "datei": "File:20 Pounds, Operation Bernhard (1937).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It was *Operation Bernhard,* run from Sachsenhausen camp.",
+      "suche": [
+        "prison fence",
+        "old factory"
+      ],
+      "archiv": [
+        {
+          "datei": "File:50 Pounds - Bank of England, Operation Bernhard (1936) Confucians 03.jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:50 Pounds - Bank of England, Operation Bernhard (1936) Confucians 02.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Forgers there made notes the Bank of England *couldn't spot.*",
+      "suche": [
+        "magnifying glass banknote",
+        "bank vault"
+      ],
+      "archiv": [
+        {
+          "datei": "File:50 Pounds - Bank of England, Operation Bernhard (1936) Confucians 04.jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:50 Pounds - Bank of England, Operation Bernhard (1936) Confucians 01.jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:20 Pounds, Operation Bernhard (1937) - no background.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Divers found crates of notes in *Lake Toplitz.* Where is the rest?",
+      "suche": [
+        "underwater lake",
+        "alpine lake"
+      ]
+    }
+  ],
+  "caption": "The Nazis ran a secret forgery factory to flood Britain with fake money. Divers found notes in an Austrian lake in 1959. Did the rest ever surface? Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#wwii",
+    "#spy",
+    "#history",
+    "#declassified",
+    "#statesecret"
+  ],
+  "quellen": [
+    "Bank of England Museum: 'Operation Bernhard'",
+    "CIA Studies in Intelligence: Nazi-related articles (Operation Bernhard)",
+    "US Holocaust Memorial Museum: counterfeit British bank note"
+  ],
+  "story_frage": "The Nazis forged British banknotes in a prison camp.",
+  "archiv_begriffe": [
+    "Operation Bernhard",
+    "Lake Toplitz",
+    "Sachsenhausen counterfeit pound"
+  ],
+  "buch_suche": "Operation Bernhard Nazi counterfeit book",
+  "zeichnungen": "aus",
+  "yt_titel": "Did The Nazis Really Print Millions In Fake Pounds?"
+}
