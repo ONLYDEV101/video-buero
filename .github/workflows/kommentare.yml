@@ -1,5 +1,8 @@
 name: Kommentare
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 8,19 * * *"   # 09.12.: Kommentare 2x taeglich abholen (Antworten nur aus antworten.json)
 permissions:
   contents: write
 concurrency:
