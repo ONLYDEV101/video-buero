@@ -40,7 +40,7 @@ def bereit():
 # ------------------------------------------------------------------ Stimme
 def sprechen_ganz(text, ziel):
     """Ganze Folge in EINER Aufnahme (User 09.12.: Stimme darf nicht mittendrin wechseln). Abgeschnittene Aufnahmen wiederholen."""
-    from gemini_tts import sprechen
+    from gemini_tts import sprechen, vergessen
     beste = None
     for versuch in range(3):
         try:
@@ -54,6 +54,7 @@ def sprechen_ganz(text, ziel):
         if d >= soll * 0.7:
             return True
         beste = beste or (d, open(ziel, "rb").read())
+        vergessen(text, REGIE, STIMME, TTS_MODELL)
     if beste:
         open(ziel, "wb").write(beste[1])
         return True

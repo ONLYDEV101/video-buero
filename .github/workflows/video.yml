@@ -114,6 +114,13 @@ jobs:
           curl -sfL -o voices/en.onnx.json $HF/en/en_US/ryan/high/en_US-ryan-high.onnx.json
           ls -la voices
 
+      - uses: actions/cache@v4   # Gemini-Stimmen/-Bilder nur einmal bezahlen (09.12.)
+        if: steps.ep.outputs.liste != ''
+        with:
+          path: stimmen_cache
+          key: gemini-${{ github.run_id }}
+          restore-keys: gemini-
+
       - name: Archivfotos ergänzen (Cloud-Agent erreicht Wikimedia nicht)
         if: steps.ep.outputs.liste != ''
         timeout-minutes: 4

@@ -27,6 +27,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Erzählerstimme (09.12.)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -63,6 +64,12 @@ jobs:
           [ -s voices/kokoro.onnx ] || curl -sfL -o voices/kokoro.onnx $KO/kokoro-v1.0.onnx
           [ -s voices/kokoro-voices.bin ] || curl -sfL -o voices/kokoro-voices.bin $KO/voices-v1.0.bin
           ls -la voices
+      - uses: actions/cache@v4   # Gemini-Stimmen/-Bilder nur einmal bezahlen (09.12.)
+        with:
+          path: stimmen_cache
+          key: gemini-${{ github.run_id }}
+          restore-keys: gemini-
+
       - name: Doku bauen
         if: steps.wahl.outputs.datei != ''
         run: python -u scripts/doku.py "${{ steps.wahl.outputs.datei }}"

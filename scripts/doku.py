@@ -230,6 +230,39 @@ def e_kapitel(titel, unter, sek, nr, tmp, ziel):
 
 
 # ------------------------------------------------------------------ Doku
+
+# 09.12. (User): Dokus mit Gemini-Erzählerstimme - neugierig, fragend, Gänsehaut bei den unfassbaren Stellen
+DOKU_REGIE = ("Narrate this like a gripping YouTube documentary narrator: curious and intrigued, genuinely asking the "
+              "questions as if wondering together with the viewer, a touch of suspense and disbelief at the creepy or "
+              "unbelievable parts, warm, clear and natural, the same calm voice throughout, never shouting, not over-dramatic")
+
+
+def gemini_sprechen(text, ziel):
+    """Abschnitt in Stücken (max. ~700 Zeichen) sprechen, abgeschnittene Stücke neu erzeugen, zusammensetzen."""
+    from gemini_tts import sprechen as g_sprechen, vergessen
+    stuecke, akt = [], ""
+    for satz in re.split(r"(?<=[.!?])\s+", text.strip()):
+        if akt and len(akt) + len(satz) > 700:
+            stuecke.append(akt); akt = satz
+        else:
+            akt = (akt + " " + satz).strip()
+    if akt:
+        stuecke.append(akt)
+    teile = []
+    for n, st in enumerate(stuecke):
+        wav = f"{ziel[:-4]}_g{n}.wav"
+        for versuch in range(3):
+            g_sprechen(st, DOKU_REGIE, wav, "Charon")
+            if dauer(wav) >= len(st) / 21.0:
+                break
+            print(f"  Stück {n + 1} zu kurz ({dauer(wav):.1f}s) - nochmal")
+            vergessen(st, DOKU_REGIE, "Charon")
+        teile.append(wav)
+    liste = ziel[:-4] + "_g.txt"
+    open(liste, "w").write("".join("file '" + os.path.abspath(p).replace(os.sep, "/") + "'" + chr(10) for p in teile))
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", liste, "-af", "apad=pad_dur=0.25", "-ar", "44100", "-ac", "2", ziel])
+
+
 def doku(pfad_json):
     d = json.load(open(pfad_json, encoding="utf-8"))
     did = d["id"]
@@ -241,9 +274,19 @@ def doku(pfad_json):
         # Erst ALLE Sprachspuren erzeugen. Blockt Microsoft (Edge) die GitHub-Server, wird die ganze Doku
         # einheitlich mit Kokoro gesprochen (läuft lokal auf dem Runner) statt abzubrechen.
         texte = {i: re.sub(r"\*", "", ab["text"]) for i, ab in enumerate(d["abschnitte"]) if "kapitel" not in ab}
+        fertig = False
+        if os.environ.get("GEMINI_API_KEY") or os.path.exists(os.path.expanduser("~/.gemini_key")):
+            try:
+                for i, txt in texte.items():
+                    gemini_sprechen(txt, os.path.join(tmp, f"a{i}.wav"))
+                fertig = True
+                print("  Stimme: Gemini-Erzähler (Charon)")
+            except Exception as e:
+                print("  Gemini-Stimme ging nicht -> Edge:", str(e)[:200])
         try:
-            for i, txt in texte.items():
-                sprechen(txt, stimme, rate, os.path.join(tmp, f"a{i}.wav"))
+            if not fertig:
+                for i, txt in texte.items():
+                    sprechen(txt, stimme, rate, os.path.join(tmp, f"a{i}.wav"))
         except RuntimeError as e:
             print(f"  {e} -> Rückfall: komplette Doku mit Kokoro ({d.get('kokoro_stimme', 'am_michael')})")
             from render import kokoro

@@ -2,6 +2,13 @@
 
 Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwörungen, die sich als wahr herausgestellt haben**, und **echte ungelöste Rätsel/Mysterien**. Label oben im Video (eins davon): `Conspiracy that was TRUE`, `State Secret`, `Declassified`, `Unsolved Mystery`, `Cold War Files`.
 
+## NEU 09.12.2026 (vom User freigegeben) – gilt VOR allem anderen unten
+- **Format:** Alle Folgen laufen im Archivar-Stil (`scripts/archivar.py`): Zeichentrick -> echtes Archivfoto, eine durchgehende Erzählerstimme, Moderator „The Archivist“. Der Aufruf „Comment & Follow“ wird AUTOMATISCH angehängt -> in der letzten Szene NICHT mehr „Follow for more files“ schreiben, nur die Kommentar-Frage.
+- **Ton:** lehrend und mit Spaß – wie ein Geschichtslehrer, der verrückte wahre Geschichten liebt. Nicht reißerisch-düster, keine Horror-Musik-Sprache.
+- **Themen:** **echte Horror-Geschichten und unfassbare wahre Ereignisse** sind ausdrücklich gewünscht (User: „Echte Horror und unfassbare Sachen“). Von 8 neuen Folgen: ca. **4 echte Gänsehaut-/Unfassbar-Geschichten** (gruselige historische Kriminalfälle mit Urteil, unerklärliche Ereignisse, Überlebens-Wunder, bizarre Unfälle, verlassene Orte mit belegter Geschichte, Experimente, die schiefgingen) und ca. **4 aus Kalter Krieg / Atom / Spionage** (bisherige Spitzenreiter).
+- Eiserne Regeln bleiben: nur belegte Fakten mit Quelle; keine lebenden Privatpersonen; keine aktuellen Tragödien (jünger als ~25 Jahre) oder Opfer-Details/Gewalt-Ausschmückung; Opfer immer respektvoll.
+- `stil` nicht setzen (alter Stilwechsel ist abgelöst).
+
 ## Themen-Mix (pro Tag abwechseln, nie 2× dieselbe Kategorie hintereinander)
 1. **Verschwörungen, die wahr waren** (MKUltra, Northwoods, COINTELPRO, Tuskegee …)
 2. **Staatsgeheimnisse** – geheime Bunker/Basen, geheime Programme, die jahrzehntelang geleugnet wurden (Area 51 offiziell bestätigt 2013, Project Greek Island, Operation Mockingbird, Project Azorian, Stargate-Programm …)
