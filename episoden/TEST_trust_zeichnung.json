@@ -1,0 +1,117 @@
+{
+  "id": "20261208-07_operation_trust",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "The Resistance That Wasn't Real",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The secret anti-Soviet underground was *run by the Soviets.*",
+      "suche": [
+        "dark corridor",
+        "old documents"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Felix Edmundovich Dzerzhinsky 1919.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "1921. Moscow's secret police built a *fake* resistance.",
+      "suche": [
+        "kremlin moscow",
+        "spy meeting"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_1.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Felix Edmundovich Dzerzhinsky.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "They called it *the Trust.* Exiles and Western spies believed it.",
+      "suche": [
+        "old letters",
+        "train station"
+      ]
+    },
+    {
+      "text": "British agent Sidney Reilly was *lured* into Russia in 1925.",
+      "suche": [
+        "border fence",
+        "vintage train"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_3.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Moscow 2026-07-17 121.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Fake leaders fed the West *false* intelligence.",
+      "suche": [
+        "typewriter",
+        "secret documents"
+      ]
+    },
+    {
+      "text": "Real opponents who contacted it were later *arrested.*",
+      "suche": [
+        "prison door",
+        "handcuffs"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/TEST_trust_zeichnung_5.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:KGB-Lubyanka-1983.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Would you have *fallen* for it? Follow for more files.",
+      "suche": [
+        "old photograph",
+        "dark window"
+      ]
+    }
+  ],
+  "caption": "A fake underground, built by the secret police, fooled exiles and foreign spies for years. Operation Trust is one of intelligence history's great deceptions. Would you have fallen for it? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#spy",
+    "#coldwar",
+    "#history",
+    "#declassified",
+    "#espionage"
+  ],
+  "quellen": [
+    "AFIO Intelligencer (Winter/Spring 2025): Roth, 'The Trust'",
+    "Jamestown Foundation: 'The Trust Lives! Moscow Uses Early Soviet Cheka Operations as Model'",
+    "Wikipedia: Operation Trust (overview, cross-checked)"
+  ],
+  "story_frage": "A Soviet fake resistance group once fooled Western spies for years.",
+  "archiv_begriffe": [
+    "Felix Dzerzhinsky",
+    "Lubyanka building"
+  ],
+  "buch_suche": "Operation Trust Soviet deception book"
+}

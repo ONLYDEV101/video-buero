@@ -49,7 +49,7 @@ def suche(begriff):
 def ergaenzen(pfad, probe=False):
     d = json.load(open(pfad, encoding="utf-8"))
     szenen = d["szenen"]
-    if any(s.get("archiv") for s in szenen):
+    if any(a.get("datei") or a.get("film") for s in szenen for a in (s.get("archiv") or [])):
         print(pfad, "hat schon Archivfotos"); return
     begriffe = d.get("archiv_begriffe") or []
     if not begriffe:

@@ -257,6 +257,20 @@ def foto_einstellung(nr, sek, foto, tmp, film=False):
     return ziel
 
 
+def zeichnung_einstellung(nr, sek, bild, tmp):
+    """Gezeichnete Szene (KI-Illustration) bildfüllend mit langsamem Schwenk; Hinweis "Illustration" im Bild."""
+    ziel = os.path.join(tmp, f"e{nr}.mp4")
+    gross = int(H * 1.12)
+    weg = max(0, gross - W)
+    start, ende = (0.25, 0.75) if nr % 2 else (0.75, 0.25)
+    x = f"{weg}*({start}+({ende}-{start})*t/{sek:.3f})"
+    filt = (f"[0:v]scale={gross}:{gross}:force_original_aspect_ratio=increase,crop={gross}:{gross},"
+            f"crop={W}:{H}:x='{x}':y='({gross}-{H})/2',fps={FPS},{LOOK},vignette=PI/6,format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-i", bild, "-filter_complex", filt, "-map", "[v]",
+         "-t", f"{sek:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), ziel])
+    return ziel
+
+
 # ------------------------------------------------------------------ Untertitel
 def zeit(s):
     return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
@@ -513,7 +527,12 @@ def episode(pfad):
                 archiv = sz.get("archiv") or []
                 foto = os.path.join(tmp, f"foto{nr}.img")
                 film = bool(j < len(archiv) and archiv[j].get("film") and os.path.exists(archiv[j]["film"]))
-                if film or (j < len(archiv) and archiv[j].get("datei") and archivfoto(archiv[j]["datei"], foto)):
+                zeich = j < len(archiv) and archiv[j].get("zeichnung")
+                if zeich and os.path.exists(zeich):
+                    datei, echt = zeichnung_einstellung(nr, laenge / n + UEBER, zeich, tmp), False
+                    beginn = sum(x[1] for x in teile)
+                    fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Illustration")))
+                elif film or (j < len(archiv) and archiv[j].get("datei") and archivfoto(archiv[j]["datei"], foto)):
                     datei, echt = foto_einstellung(nr, laenge / n + UEBER, archiv[j]["film"] if film else foto, tmp, film), False
                     beginn = sum(x[1] for x in teile)
                     fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Archive photo")))
