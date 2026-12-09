@@ -1,0 +1,129 @@
+{
+  "id": "20261206-08_fort_hunt",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Secret Camp Near Washington",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Soldiers were sworn to *silence* about this place for decades.",
+      "suche": [
+        "old military barracks",
+        "guard tower"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Elevation looking west - Fort Hunt Park Royal Visit Pin Oak , Fort Hunt Park, Near loop road in Area B, Fort Hunt, Fairfax County, VA HALS VA-11-1.tif",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Fort Hunt, Virginia, was known only as *P.O. Box 1142.*",
+      "suche": [
+        "post office box",
+        "virginia forest"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_1.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Elevation looking northeast (historic view replicated) - Fort Hunt Park Royal Visit Pin Oak , Fort Hunt Park, Near loop road in Area B, Fort Hunt, Fairfax County, VA HALS VA-11-2.tif",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "From 1942 it questioned thousands of *captured Germans.*",
+      "suche": [
+        "prisoners of war",
+        "interrogation room"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Photograph of Fort Hunt, Virginia - DPLA - b834df805250c5b062e3c32d062b431d.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Even *German rocket scientists* were debriefed there.",
+      "suche": [
+        "rocket launch",
+        "old blueprints"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_3.jpg",
+          "hinweis": "Illustration"
+        }
+      ]
+    },
+    {
+      "text": "Many veterans *kept quiet* for over 60 years.",
+      "suche": [
+        "old veteran",
+        "medals"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Photograph of Nitrate Film Storage at Fort Hunt, Virginia - DPLA - 4482595069c4fba52e88391805ab144c.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Many records were lost, so the story is *still incomplete.*",
+      "suche": [
+        "old files",
+        "archive shelves"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-11_fort_hunt_5.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Fort Hunt Road by Mount Vernon Masonic Temple.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "*What else* sits unspoken in a veteran's memory?",
+      "suche": [
+        "old photograph",
+        "empty barracks"
+      ]
+    }
+  ],
+  "caption": "A secret WWII interrogation camp outside Washington stayed quiet for over 60 years. What else sits unspoken in a veteran's memory? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#ww2",
+    "#statesecret",
+    "#history",
+    "#declassified",
+    "#veterans"
+  ],
+  "quellen": [
+    "National Park Service: 'POWs and Intel at Fort Hunt in World War II'",
+    "NPR (2008): Breaking the silence of a secret POW camp",
+    "NPS Fort Hunt oral history project: P.O. Box 1142"
+  ],
+  "story_frage": "A secret WWII interrogation camp hid near Washington, D.C.",
+  "archiv_begriffe": [
+    "Fort Hunt Park",
+    "P.O. Box 1142",
+    "Fort Hunt Virginia"
+  ],
+  "buch_suche": "P.O. Box 1142 Fort Hunt secret book",
+  "stil": "noir",
+  "yt_titel": "What Happened At The Secret Camp Near Washington?"
+}
