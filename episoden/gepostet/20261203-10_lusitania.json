@@ -1,0 +1,174 @@
+{
+  "id": "20261206-01_lusitania",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "The Liner With Ammunition Aboard",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "The 'passenger liner' sank in 18 minutes. It was carrying *ammunition.*",
+      "suche": [
+        "ocean liner",
+        "old ship sea"
+      ],
+      "archiv": [
+        {
+          "datei": "File:RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "This was the *Lusitania,* torpedoed by a German U-boat off the Irish coast on May 7, 1915.",
+      "suche": [
+        "submarine periscope",
+        "stormy ocean"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-10_lusitania_1.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:RMS Lusitania sinking by the Associated Press (1915).png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "*1,198 people* died, including 128 Americans, and anger in America grew fast.",
+      "suche": [
+        "old ship sinking",
+        "lifeboats ocean"
+      ]
+    },
+    {
+      "text": "Before sailing, Germany had *published warnings* in American newspapers about travel on British ships.",
+      "suche": [
+        "newspaper old",
+        "steamship dock"
+      ],
+      "archiv": [
+        {
+          "datei": "File:RMS Lusitania Wireless Room.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Germany said the ship carried war cargo. Many dismissed that as *propaganda.*",
+      "suche": [
+        "newspaper old",
+        "german flag"
+      ]
+    },
+    {
+      "text": "But the ship's own cargo manifest listed *4,200 cases* of rifle cartridges, millions of rounds.",
+      "suche": [
+        "cargo crates",
+        "ship cargo hold"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-10_lusitania_5.jpg",
+          "hinweis": "Illustration"
+        }
+      ]
+    },
+    {
+      "text": "It also listed *empty shell cases* and fuses, headed for Britain's war effort.",
+      "suche": [
+        "artillery shells",
+        "munitions factory"
+      ],
+      "archiv": [
+        {
+          "datei": "File:19150508 Lusitania Sunk By a Submarine - The New York Times.png",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Then came a *second explosion.* Survivors said it was bigger than one torpedo.",
+      "suche": [
+        "explosion water",
+        "ship deck smoke"
+      ]
+    },
+    {
+      "text": "Was it ammunition? Coal dust? Steam? Experts still *disagree.*",
+      "suche": [
+        "coal dust",
+        "engine room"
+      ],
+      "archiv": [
+        {
+          "datei": "File:RMS Lusitania (The Illustrated War News, 1915).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "In 2008, divers filmed *ammunition* inside the wreck, in a part not believed to hold cargo.",
+      "suche": [
+        "underwater shipwreck",
+        "diver underwater"
+      ]
+    },
+    {
+      "text": "That did not settle what caused the blast. But it showed the ship was *not just* a liner.",
+      "suche": [
+        "sunken ship",
+        "sonar screen"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261203-10_lusitania_10.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Lusitania arriving in New York 3.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The ship was sold as a liner, but also served Britain's war. *Should passengers have been told* what was in the hold?",
+      "suche": [
+        "ocean horizon",
+        "old documents"
+      ]
+    }
+  ],
+  "caption": "The ship was sold as a pure passenger liner. Divers later filmed ammunition in the wreck. Should passengers have been told what was in the hold? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#lusitania",
+    "#history",
+    "#declassified",
+    "#ww1",
+    "#conspiracy"
+  ],
+  "quellen": [
+    "RMG: The Sinking of the Lusitania (1,198 lives lost)",
+    "1914-1918-online International Encyclopedia of the First World War: Lusitania, Sinking of",
+    "Ship's manifest of 7 May 1915: 4,200 cases of rifle cartridges, 1,250 empty shell cases, fuses (as reported by WorldAtlas)",
+    "NPR / Archaeology Magazine reports on the 2008 Bemis expedition finding ammunition in the wreck",
+    "Imperial War Museums: 'Why Germany sank RMS Lusitania' (German newspaper warnings, cargo claims)"
+  ],
+  "story_frage": "The Lusitania was carrying ammunition when it sank.",
+  "archiv_begriffe": [
+    "RMS Lusitania",
+    "Lusitania sinking 1915",
+    "German submarine U-20"
+  ],
+  "buch_suche": "Lusitania sinking book",
+  "stil": "gemaelde",
+  "yt_titel": "Was The Lusitania Secretly Carrying Ammunition?"
+}
