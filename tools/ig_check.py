@@ -12,7 +12,7 @@ def q(pfad, **p):
         return {"FEHLER": str(e)[:300]}
 
 uid = konto_finden(TOKEN)
-print("KONTO", q(uid, fields="username,followers_count,media_count,account_type" if True else ""))
+print("KONTO", q(uid, fields="username,name,biography,website,followers_count,follows_count,media_count,profile_picture_url"))
 print("LIMIT", q(f"{uid}/content_publishing_limit", fields="config,quota_usage"))
 medien = q(f"{uid}/media", fields="id,timestamp,media_product_type,is_shared_to_feed,permalink,like_count,comments_count", limit=14)
 for m in medien.get("data", []):
