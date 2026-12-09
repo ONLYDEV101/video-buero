@@ -43,6 +43,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Archivar-Stil (09.12.)
       STORIES: auto                      # Storys nur zu jedem zweiten Reel
     steps:
       - uses: actions/checkout@v4

@@ -627,4 +627,14 @@ if __name__ == "__main__":
     if not dateien:
         sys.exit("Keine Episode angegeben")
     for d in dateien:
+        # 09.12.2026 (User: "Nutz das in allen Plattformen ab jetzt"): Archivar-Stil (Gemini-Zeichentrick + Moderator).
+        # Ohne Gemini-Schlüssel oder bei Fehler -> alter Stil, damit nie eine Folge ausfällt.
+        try:
+            import archivar
+            if archivar.bereit() and json.load(open(d, encoding="utf-8")).get("stil") != "alt":
+                archivar.episode(d)
+                continue
+            print("Archivar-Stil nicht bereit (GEMINI_API_KEY fehlt) -> alter Stil")
+        except Exception as e:
+            print("Archivar-Stil ging nicht -> alter Stil:", str(e)[:300])
         episode(d)

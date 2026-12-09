@@ -1,0 +1,246 @@
+# -*- coding: utf-8 -*-
+"""Archivar-Stil (User-Freigabe 09.12.2026: "Nutz das in allen Plattformen ab jetzt").
+Jede Szene: Zeichentrick-Bild (Gemini Nano Banana 3) -> echtes Archivfoto per Kreis-Aufdeckung (falls vorhanden).
+EINE durchgehende Gemini-Stimme (lehrend + spaßig, nicht dramatisch), Moderator "der Archivar" unten links mit Mundbewegung,
+am Ende Aufruf zum Kommentieren/Folgen. Braucht GEMINI_API_KEY (GitHub-Secret) oder ~/.gemini_key.
+Ergebnis wie render.py: out/<id>.mp4 + out/<id>.txt
+    python scripts/archivar.py episoden/X.json"""
+import json, math, os, re, shutil, struct, subprocess, sys, tempfile, textwrap, wave
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import render  # noqa: E402
+from render import run, dauer, sauber, W, H, FPS, OUT, BASIS  # noqa: E402
+
+MOD = os.path.join(BASIS, "moderator")
+STIMME = "Charon"
+TTS_MODELL = "gemini-2.5-pro-preview-tts"
+REGIE = ("Say this in one consistent voice like a fun, curious history teacher on YouTube who loves telling wild true stories: "
+         "warm, playful and clear, a little amused at the crazy details, with natural pauses between sentences, "
+         "not dramatic, not spooky. End with an upbeat, friendly invitation")
+CTA_SPRECHEN = "Tell me what you think in the comments, and follow for more true files!"
+CTA_TEXT = "*COMMENT* what you think & *FOLLOW* for more TRUE files!"
+BILD_STIL = ("Still frame from a high-end hand-drawn 2D animated feature film: clean expressive ink line art, painterly "
+             "backgrounds, soft cel shading, rich cinematic colors, friendly educational documentary mood (not horror). "
+             "Historically faithful clothing, uniforms, vehicles and places for the exact country and decade. "
+             "Anatomically correct hands and faces. Vertical 9:16 full-bleed framing. No text, no letters, no captions, "
+             "no watermark, no borders. ")
+
+
+def schluessel():
+    k = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not k and os.path.exists(os.path.expanduser("~/.gemini_key")):
+        k = open(os.path.expanduser("~/.gemini_key"), encoding="utf-8-sig").read().strip()
+    return k
+
+
+def bereit():
+    return bool(schluessel()) and os.path.exists(os.path.join(MOD, "m_neutral.png"))
+
+
+# ------------------------------------------------------------------ Stimme
+def sprechen_ganz(text, ziel):
+    """Ganze Folge in EINER Aufnahme (User 09.12.: Stimme darf nicht mittendrin wechseln). Abgeschnittene Aufnahmen wiederholen."""
+    from gemini_tts import sprechen
+    beste = None
+    for versuch in range(3):
+        try:
+            sprechen(text, REGIE, ziel, STIMME, TTS_MODELL)
+        except Exception as e:
+            print(f"  Gemini-Stimme Versuch {versuch + 1}: {str(e)[:200]}")
+            continue
+        d = dauer(ziel)
+        soll = len(text) / 17.0          # ~17 Zeichen/s bei ruhigem Erzählen
+        print(f"  Stimme: {d:.1f}s (erwartet ~{soll:.1f}s)")
+        if d >= soll * 0.7:
+            return True
+        beste = beste or (d, open(ziel, "rb").read())
+    if beste:
+        open(ziel, "wb").write(beste[1])
+        return True
+    return False
+
+
+def stillen(wav):
+    log = subprocess.run(["ffmpeg", "-i", wav, "-af", "silencedetect=noise=-38dB:d=0.16", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    a = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    e = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    return [(s, t) for s, t in zip(a, e)]
+
+
+def schnittpunkte(wav, texte):
+    """Teilt die durchgehende Aufnahme in Szenen: je Szenengrenze die Pause, die am nächsten an der erwarteten Stelle liegt."""
+    ges = dauer(wav)
+    zeichen = [len(t) + 8 for t in texte]
+    summe, akk, soll = sum(zeichen), 0, []
+    for z in zeichen[:-1]:
+        akk += z; soll.append(ges * akk / summe)
+    pausen = [((s + t) / 2) for s, t in stillen(wav) if s > 0.3 and t < ges - 0.2]
+    grenzen, letzte = [], 0.0
+    for k, s in enumerate(soll):
+        kand = [p for p in pausen if p > letzte + 0.6]
+        p = min(kand, key=lambda x: abs(x - s)) if kand else s
+        if abs(p - s) > max(2.5, ges * 0.12):
+            p = max(s, letzte + 0.6)
+        grenzen.append(p); letzte = p
+    return [0.0] + grenzen + [ges]
+
+
+# ------------------------------------------------------------------ Bilder
+def zeichnung_aus_foto(foto, ziel, szene):
+    from nb3 import umzeichnen
+    try:
+        umzeichnen(foto, ziel, szene)
+        return True
+    except Exception as e:
+        print("  Umzeichnen ging nicht:", str(e)[:200])
+        return False
+
+
+def zeichnung_aus_text(titel, szene, ziel):
+    from nb3 import erzeugen
+    for _ in range(2):
+        try:
+            erzeugen(BILD_STIL + f"Story: {titel}. This scene shows: {szene}", ziel, seitenverhaeltnis="9:16")
+            return True
+        except Exception as e:
+            print("  Zeichnung ging nicht:", str(e)[:200])
+    return False
+
+
+def schwenk(bild, t, aus, z0, dz, cwd):
+    run(["ffmpeg", "-y", "-framerate", str(FPS), "-loop", "1", "-t", f"{t:.3f}", "-i", bild, "-filter_complex",
+         f"[0]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.2[bg];"
+         f"[0]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
+         f"scale={2 * W}:{2 * H},zoompan=z='{z0}+{dz}*on/{FPS}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
+         f"scale=out_range=tv,format=yuv420p", "-t", f"{t:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", aus],
+        cwd=cwd)
+
+
+# ------------------------------------------------------------------ Moderator
+def mund_bilder(wav, a, b, zu, auf, start_frame):
+    """Je Frame Mund auf/zu nach Lautstärke (klappend), ab und zu blinzeln."""
+    with wave.open(wav) as w:
+        rate = w.getframerate(); w.setpos(int(a * rate)); daten = w.readframes(int((b - a) * rate))
+    s = struct.unpack(f"<{len(daten) // 2}h", daten)
+    je = max(1, rate // FPS)
+    n = max(1, round((b - a) * FPS))
+    pegel = [math.sqrt(sum(x * x for x in s[i * je:(i + 1) * je]) / je) if s[i * je:(i + 1) * je] else 0 for i in range(n)]
+    schwelle = (max(pegel) or 1) * 0.18
+    liste, halten = [], 0
+    for i, p in enumerate(pegel):
+        if p > schwelle and halten <= 0:
+            halten = 3
+        offen = halten > 0 and (i // 3) % 2 == 0
+        halten -= 1
+        if not offen and zu == "m_neutral" and (start_frame + i) % 95 in (60, 61, 62):
+            liste.append("m_blinzeln")
+        else:
+            liste.append(auf if offen else zu)
+    return liste
+
+
+def untertitel_text(text):
+    t = re.sub(r"\*([^*]+)\*", lambda m: m.group(1).upper(), text)
+    return "\n".join(textwrap.wrap(t, 22))
+
+
+# ------------------------------------------------------------------ Episode
+def episode(pfad):
+    ep = json.load(open(pfad, encoding="utf-8"))
+    eid = ep.get("id") or os.path.splitext(os.path.basename(pfad))[0]
+    print(f"Archivar-Stil {eid}: {ep.get('titel', '')}")
+    os.makedirs(OUT, exist_ok=True)
+    szenen = [dict(s) for s in ep["szenen"]] + [{"text": CTA_TEXT, "cta": True}]
+    texte = [sauber(s["text"]) if not s.get("cta") else CTA_SPRECHEN for s in szenen]
+    with tempfile.TemporaryDirectory() as tmp:
+        shutil.copytree(os.path.join(BASIS, "fonts"), os.path.join(tmp, "fonts"))
+        roh = os.path.join(tmp, "roh.wav")
+        if not sprechen_ganz(" ".join(texte), roh):
+            raise RuntimeError("Gemini-Stimme ging nicht")
+        # kurze Stille am Anfang weg, 0.8 s Ausklang ans Ende (User 09.12.: Ende war abgehackt)
+        stimme = os.path.join(tmp, "stimme.wav")
+        run(["ffmpeg", "-y", "-i", roh, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,apad=pad_dur=0.9",
+             "-ar", "24000", "-ac", "1", stimme])
+        grenzen = schnittpunkte(stimme, texte)
+        gesamt = grenzen[-1]
+        print("  Szenen-Grenzen:", [round(g, 2) for g in grenzen])
+
+        teile, mod_frames, filt, zeichnungen = [], [], [], 0
+        for k, sz in enumerate(szenen):
+            a, b = grenzen[k], grenzen[k + 1]
+            t = b - a
+            ziel = f"teil{k}.mp4"
+            foto = None
+            for arch in (sz.get("archiv") or []):
+                if arch.get("datei") and render.archivfoto(arch["datei"], os.path.join(tmp, f"foto{k}.png")):
+                    foto = os.path.join(tmp, f"foto{k}.png"); break
+            zeich = os.path.join(tmp, f"z{k}.png")
+            if sz.get("cta"):
+                quelle = os.path.join(tmp, "z0.png")
+                ok = os.path.exists(quelle)
+                if ok:
+                    shutil.copy(quelle, zeich)
+            elif foto:
+                ok = zeichnung_aus_foto(foto, zeich, texte[k])
+            else:
+                ok = zeichnung_aus_text(ep.get("titel", ""), texte[k], zeich)
+            zeichnungen += ok and not sz.get("cta")
+            if ok and foto and t > 2.2:
+                h = t * 0.5
+                schwenk(zeich, h + 0.8, f"z{k}.mp4", 1.0, 0.03, tmp)
+                schwenk(foto, t - h + 0.8, f"f{k}.mp4", 1.04, 0.03, tmp)
+                hinweis = next((x.get("hinweis") for x in sz["archiv"] if x.get("datei")), "") or ""
+                etikett = "REAL PHOTO" if hinweis.lower() in ("", "archive photo") else "REAL PHOTO - " + hinweis.upper()
+                open(os.path.join(tmp, f"et{k}.txt"), "w", encoding="utf-8", newline="\n").write(etikett[:34])
+                run(["ffmpeg", "-y", "-i", f"z{k}.mp4", "-i", f"f{k}.mp4", "-filter_complex",
+                     f"[0][1]xfade=transition=circleopen:duration=0.8:offset={h:.3f},"
+                     f"drawtext=fontfile=fonts/Anton-Regular.ttf:textfile=et{k}.txt:fontsize=44:fontcolor=white:box=1:boxcolor=red@0.85:"
+                     f"boxborderw=14:x=w-tw-50:y=h*0.58:enable='gte(t,{h + 0.4:.3f})',format=yuv420p",
+                     "-t", f"{t:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", ziel], cwd=tmp)
+            elif ok:
+                schwenk(zeich, t, ziel, 1.12 if k % 2 else 1.0, 0.05 if k % 2 else 0.04, tmp)
+            elif foto:
+                schwenk(foto, t, ziel, 1.0, 0.04, tmp)
+            else:
+                raise RuntimeError(f"Szene {k + 1}: kein Bild")
+            teile.append(ziel)
+            schock = "!" in sz["text"] and not sz.get("cta")
+            zu, auf = ("m_schock_zu", "m_schock") if schock else ("m_neutral", "m_reden")
+            n_vorher = len(mod_frames)
+            mod_frames += mund_bilder(stimme, a, b, zu, auf, n_vorher)
+            open(os.path.join(tmp, f"ut{k}.txt"), "w", encoding="utf-8", newline="\n").write(untertitel_text(sz["text"]))
+            filt.append(f"drawtext=fontfile=fonts/Anton-Regular.ttf:textfile=ut{k}.txt:fontsize=78:fontcolor=white:borderw=7:"
+                        f"bordercolor=black:line_spacing=4:x=(w-tw)/2:y=h*0.13:enable='between(t,{a:.2f},{b - 0.02:.2f})'")
+        if zeichnungen == 0:
+            raise RuntimeError("keine einzige Zeichnung – Gemini-Bilder gehen nicht")
+
+        with open(os.path.join(tmp, "mod.txt"), "w", encoding="utf-8") as f:
+            for bld in mod_frames:
+                f.write(f"file '{os.path.join(MOD, bld + '.png').replace(os.sep, '/')}'\nduration {1 / FPS:.5f}\n")
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "mod.txt", "-vf", f"scale=600:-2,fps={FPS}",
+             "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "mod.mp4"], cwd=tmp)
+        with open(os.path.join(tmp, "liste.txt"), "w") as f:
+            f.write("".join(f"file '{p}'\n" for p in teile))
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "liste.txt", "-c", "copy", "bild.mp4"], cwd=tmp)
+
+        ziel = os.path.join(OUT, f"{eid}.mp4")
+        run(["ffmpeg", "-y", "-i", "bild.mp4", "-i", "mod.mp4", "-i", "stimme.wav", "-filter_complex",
+             "[1]chromakey=0x00FF00:0.16:0.06,despill=green[m];"
+             "[0][m]overlay=x=-30:y=H-h+40+8*sin(t*2.2):eof_action=repeat," + ",".join(filt) + ",scale=out_range=tv,format=yuv420p[v];"
+             "[2]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+             "-map", "[v]", "-map", "[a]", "-t", f"{gesamt:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+             "-maxrate", "8M", "-bufsize", "16M", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ac", "2",
+             "-movflags", "+faststart", ziel], cwd=tmp)
+    caption = ep.get("caption", "").strip()
+    if "AI" not in caption:
+        caption += "\n\nAI voice & animation."
+    caption = (caption + "\n\n" + " ".join(ep.get("hashtags", []))).strip()
+    open(os.path.join(OUT, f"{eid}.txt"), "w", encoding="utf-8").write(caption)
+    print(f"  fertig: {ziel} ({dauer(ziel):.1f}s, {zeichnungen} Zeichnungen)")
+    return ziel
+
+
+if __name__ == "__main__":
+    for d in [a for a in sys.argv[1:] if a.endswith(".json")]:
+        episode(d)
