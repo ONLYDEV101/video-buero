@@ -39,7 +39,13 @@ def bereit():
 
 # ------------------------------------------------------------------ Stimme
 def sprechen_ganz(text, ziel):
-    """Ganze Folge in EINER Aufnahme (User 09.12.: Stimme darf nicht mittendrin wechseln). Abgeschnittene Aufnahmen wiederholen."""
+    """Ganze Folge in EINER Aufnahme (User 09.12.: Stimme darf nicht mittendrin wechseln). Abgeschnittene Aufnahmen wiederholen.
+    09.12. (User): die bekannte Kanal-Stimme behalten (Edge "Andrew", lief auf TikTok gut) – kostet auch nichts.
+    Gemini nur als Ersatz, wenn Edge auf GitHub blockt."""
+    if os.environ.get("ARCHIVAR_STIMME", "edge") == "edge" and render.edge(
+            text.replace("...", ","), ziel, "en-US-AndrewMultilingualNeural", "+8%"):
+        print(f"  Stimme: Edge Andrew {dauer(ziel):.1f}s")
+        return True
     from gemini_tts import sprechen, vergessen
     beste = None
     for versuch in range(3):
