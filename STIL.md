@@ -12,6 +12,8 @@ Von jeder Kategorie mindestens 1 Folge pro Tag (8 Folgen = Mix).
 
 **Gewichtung nach Zahlen (07.12., vom User freigegeben):** Von 8 neuen Folgen mindestens **5 aus Kalter Krieg / Atom / Militär- und Spionage-Geheimnissen** (Kat. 2–4: verlorene Atombomben, Raketen-Unfälle, Spionagetunnel/-kabel, geheime Basen, Doppelagenten). Das sind die Spitzenreiter (IG 146–171, YT 974–1.246 Views). Schiffs-/Verschwundenen-Rätsel höchstens 1–2 (auf YT/TT ok, auf IG schwach). **Wirtschaft/Kartelle/Banken (Phoebus-Kartell, Cum-Ex …) gar nicht mehr** – überall 1–5 Views. Reine Rätsel ohne Staats-/Militärbezug (Chiffren, Schatzsuchen, alte Artefakte) nur noch selten.
 
+**Verschärft 09.12. (vom User freigegeben):** Von 8 neuen Folgen **6–7 aus Kalter Krieg / Atom / Militär- und Spionage-Geheimnissen** (Top Anfang Dez.: Venona, San-Francisco-Sprühtest, Mond-Atombombe A119, Area 51, Berlin-Tunnel, Broken Arrows – längste Watchtime 10–33 s). Höchstens **1 Folge** ohne Staats-/Militärbezug (Voynich, Flight 19, Leuchtturm, Geisterschiffe liefen zuletzt bei 2–13 IG-Views). Stil, Länge und Format bleiben unverändert.
+
 ## Eiserne Regeln
 - Nur **belegte Fakten** (freigegebene Akten, Gerichtsurteile, Parlaments-/Senatsberichte, seriöse Historiker). Jede Folge braucht im Feld `quellen` mindestens eine echte Quelle (Name des Berichts/Dokuments, Jahr). Im Zweifel: Thema weglassen.
 - Bei Mysterien klar sagen, was bekannt ist und was **nicht** bekannt ist – keine erfundenen Details.
