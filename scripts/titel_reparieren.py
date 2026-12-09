@@ -14,7 +14,7 @@ for p in sorted(glob.glob("episoden/gepostet/*.json")):
     if not satz or not ep.get("titel"):
         continue
     treffer = py.finde_video(at, satz)
-    if not treffer:
+    if not treffer or not treffer[0]:
         continue
     vid, alt = treffer
     neu = ep["titel"][:90] + " #shorts"
