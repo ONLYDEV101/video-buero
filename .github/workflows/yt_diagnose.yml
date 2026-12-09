@@ -1,0 +1,12 @@
+name: YouTube-Diagnose
+on: workflow_dispatch
+jobs:
+  diagnose:
+    runs-on: ubuntu-24.04
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u scripts/yt_diagnose.py
