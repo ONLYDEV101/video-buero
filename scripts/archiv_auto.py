@@ -36,6 +36,10 @@ def suche(begriff):
                 + " " + re.sub("<[^>]+>", " ", m.get("Categories", {}).get("value", ""))).lower()
         if TABU.search(text):
             continue
+        # 09.12. (High-End-Regel): Gemälde-Porträts aus Kunstsammlungen ("Name (by Maler) – Ort") zeigen fast nie
+        # die Person der Geschichte ("British Embassy Ankara" -> Porträt George V. statt Cicero)
+        if re.search(r"\(by [^)]+\)", p["title"]):
+            continue
         # streng: ganzer Begriff als Wortgruppe ODER alle Suchwörter im Titel (02.12.: "Ghost Army" fand sonst
         # moderne "Anduril Ghost X"-Drohnen der U.S. Army)
         phrase = " ".join(woerter)
