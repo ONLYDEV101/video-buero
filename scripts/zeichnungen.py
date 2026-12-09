@@ -42,6 +42,8 @@ def bild(prompt, ziel):
 def folge(pfad):
     ep = json.load(open(pfad, encoding="utf-8"))
     sz = ep["szenen"]
+    if ep.get("zeichnungen") == "aus":
+        print(pfad, "Zeichnungen abgeschaltet"); return False
     if any(a.get("zeichnung") for s in sz for a in (s.get("archiv") or [])):
         print(pfad, "hat schon Zeichnungen"); return False
     eid = os.path.splitext(os.path.basename(pfad))[0]
