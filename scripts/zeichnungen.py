@@ -1,7 +1,11 @@
 """Erzeugt 2-3 gezeichnete Szenen je Folge (Composio -> Gemini) und hängt sie als "zeichnung" an die Szenen.
 Läuft LOKAL (Composio-CLI ist hier angemeldet), committet die Bilder ins Repo; render.py nutzt sie im GitHub-Build.
 Aufruf: python scripts/zeichnungen.py episoden/warteschlange/X.json [...]   (ohne Pfad = ganze Warteschlange)"""
+NEU = False
 import json, os, subprocess, sys, glob, urllib.request, shutil
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from stile import STILE, REIHE, ZUSATZ  # noqa: E402
+ZAEHLER = "episoden/stil_zaehler.txt"
 
 STIL = ("Hand-drawn 2D animated film still, bold clean ink outlines, painted flat colors, cinematic lighting, "
         "dark historical mood, full-bleed image without borders or black bars. Uniforms, flags and clothing must match the exact "
@@ -44,17 +48,32 @@ def folge(pfad):
     sz = ep["szenen"]
     if ep.get("zeichnungen") == "aus":
         print(pfad, "Zeichnungen abgeschaltet"); return False
+    if NEU:   # alte Zeichnungen entfernen (Stilwechsel)
+        for s_ in sz:
+            if s_.get("archiv"):
+                s_["archiv"] = [a for a in s_["archiv"] if not a.get("zeichnung")]
     if any(a.get("zeichnung") for s in sz for a in (s.get("archiv") or [])):
         print(pfad, "hat schon Zeichnungen"); return False
     eid = os.path.splitext(os.path.basename(pfad))[0]
-    # Szenen 2, Mitte und vorletzte (Szene 1 = Hook, letzte = Frage) – dort fehlen meist echte Fotos
-    wahl = sorted({1, len(sz) // 2, len(sz) - 2} & set(range(1, len(sz) - 1)))
+    if not ep.get("stil"):   # Stil reihum, damit aufeinanderfolgende Videos verschieden aussehen und klingen
+        try:
+            n = int(open(ZAEHLER).read().strip())
+        except (OSError, ValueError):
+            n = 0
+        ep["stil"] = REIHE[n % len(REIHE)]
+        open(ZAEHLER, "w").write(str(n + 1))
+    st = STILE[ep["stil"]]
+    print("  Stil:", ep["stil"])
+    # Szene 1 = Hook (echtes Foto), letzte = Frage. Je nach Stil 3-4 Zeichnungen, gleichmäßig verteilt.
+    innen = list(range(1, len(sz) - 1))
+    k = min(st["anzahl"], len(innen))
+    wahl = sorted({innen[round(j * (len(innen) - 1) / max(1, k - 1))] for j in range(k)}) if innen else []
     neu = 0
     for i in wahl:
         s = sz[i]
         text = s["text"].replace("*", "")
         kontext = f'Story "{ep.get("titel", "")}". Previous: {sz[i-1]["text"].replace("*", "")} Now: {text}'
-        prompt = s.get("zeichnung_prompt") or (STIL + kontext + " Show this moment as a dramatic illustrated scene.")
+        prompt = s.get("zeichnung_prompt") or (st["prompt"] + ZUSATZ + kontext + " Show this moment as a dramatic illustrated scene.")
         ziel = f"episoden/zeichnungen/{eid}_{i}.jpg"
         if bild(prompt, ziel):
             s.setdefault("archiv", []).insert(0, {"zeichnung": ziel, "hinweis": "Illustration"})
@@ -65,6 +84,7 @@ def folge(pfad):
 
 if __name__ == "__main__":
     os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    pfade = sys.argv[1:] or sorted(glob.glob("episoden/warteschlange/*.json"))
+    NEU = "--neu" in sys.argv
+    pfade = [a for a in sys.argv[1:] if a != "--neu"] or sorted(glob.glob("episoden/warteschlange/*.json"))
     for p in pfade:
         print(p); folge(p)

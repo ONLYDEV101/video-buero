@@ -52,6 +52,12 @@
    "suche": [
     "cargo crates",
     "ship cargo hold"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261203-10_lusitania_5.jpg",
+     "hinweis": "Illustration"
+    }
    ]
   },
   {
@@ -60,12 +66,7 @@
     "artillery shells",
     "munitions factory"
    ],
-   "archiv": [
-    {
-     "zeichnung": "episoden/zeichnungen/20261203-10_lusitania_6.jpg",
-     "hinweis": "Illustration"
-    }
-   ]
+   "archiv": []
   },
   {
    "text": "Then came a *second explosion.* Survivors said it was bigger than one torpedo.",
@@ -130,5 +131,7 @@
   "Lusitania sinking 1915",
   "German submarine U-20"
  ],
- "buch_suche": "Lusitania sinking book"
+ "buch_suche": "Lusitania sinking book",
+ "stil": "gemaelde",
+ "yt_titel": "Was The Lusitania Secretly Carrying Ammunition?"
 }

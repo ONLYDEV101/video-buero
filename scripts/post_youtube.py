@@ -42,7 +42,7 @@ def metadaten(video):
                 break
     if not ep.get("titel"):
         print("WARNUNG: Folge nicht gefunden – Titel aus Caption:", eid)
-    titel = ep.get("titel") or caption.split("\n")[0]
+    titel = ep.get("yt_titel") or ep.get("titel") or caption.split("\n")[0]   # 09.12.: provokante Frage für YouTube
     lang = os.path.basename(basis).startswith(("kompilation", "doku"))   # langes Video: kein #shorts
     titel = re.sub(r"[<>]", "", titel)[:90] + ("" if lang else " #shorts")
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)][:10]
@@ -56,7 +56,8 @@ def metadaten(video):
                         + "\n(As an Amazon Associate I earn from qualifying purchases.)\n\n" + beschreibung)
     beschreibung = beschreibung[:4800]
     return {"snippet": {"title": titel, "description": beschreibung, "tags": tags, "categoryId": "27"},
-            "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
+            "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True}}   # 09.12. User: KI-Stimme/-Bilder ehrlich kennzeichnen
 
 
 def hochladen(video):

@@ -147,7 +147,12 @@ jobs:
       - name: Auf YouTube (Shorts) posten
         if: (steps.post.conclusion == 'success' || github.event.inputs.youtube == 'true') && env.YT_REFRESH_TOKEN != ''
         continue-on-error: true
-        run: python -u scripts/post_youtube.py out/*.mp4
+        run: |
+          # 09.12. (User): YouTube nur 1-3 Shorts/Tag – Massen-Uploads im gleichen Stil wurden seit 06.12. kaum ausgespielt.
+          # Geplante Läufe nur ab 15 UTC (real ~16/19/22 UTC = US-Nachmittag/Abend).
+          H=$(date -u +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" -lt 15 ]; then echo "YouTube-Pause in diesem Lauf."; exit 0; fi
+          python -u scripts/post_youtube.py out/*.mp4
 
       - name: TikTok öffentlich (automatisch, 4 am Tag)
         # User 29.11.2026: "Ab jetzt automatisch" – jede Folge, die auf YouTube/Insta läuft, geht ohne Nachfrage

@@ -82,9 +82,9 @@ def edge(text, ziel, stimme_name="en-US-AndrewMultilingualNeural", rate="+8%"):
     return False
 
 
-def stimme(text, sprache, ziel, tempo, stimme_name="am_michael"):
-    # User 29.11.: Stimme soll menschlicher klingen -> zuerst Edge "Andrew", Kokoro nur als Rückfall
-    if sprache == "en" and edge(text, ziel):
+def stimme(text, sprache, ziel, tempo, stimme_name="am_michael", edge_stimme=None):
+    # User 29.11.: Stimme soll menschlicher klingen -> zuerst Edge, Kokoro nur als Rückfall. 09.12.: Edge-Stimme je Stil
+    if sprache == "en" and edge(text, ziel, *(edge_stimme or ())):
         return "edge"
     if sprache == "en" and kokoro(text, sprache, ziel, stimme_name, 1.0 / tempo):
         return "kokoro"
@@ -473,18 +473,22 @@ def episode(pfad):
     os.makedirs(OUT, exist_ok=True)
     zufall = random.Random(eid)
     px = Pexels(zufall)
+    from stile import stil as stil_von
+    st = stil_von(ep)
+    es = (st["stimme"], st["rate"])
+    print("  Stil:", ep.get("stil") or "tinte", "| Stimme:", st["stimme"])
     with tempfile.TemporaryDirectory() as tmp:
         shutil.copytree(os.path.join(BASIS, "fonts"), os.path.join(tmp, "fonts"))
         # 1) Stimme je Szene
         wavs, laengen, zeitplan, t = [], [], [], 0.0
-        arten = [stimme(sauber(sz["text"]), sprache, os.path.join(tmp, f"s{i}.wav"), ep.get("tempo", 0.87), ep.get("stimme", "am_michael"))
+        arten = [stimme(sauber(sz["text"]), sprache, os.path.join(tmp, f"s{i}.wav"), ep.get("tempo", 0.87), ep.get("stimme", "am_michael"), es)
                  for i, sz in enumerate(ep["szenen"])]
         if sprache == "en" and "edge" in arten and len(set(arten)) > 1:
             # Edge blockt GitHub-Server zeitweise: fehlende Szenen nach einer Minute nochmal mit Edge versuchen
             print("  Edge fehlte bei", arten.count("kokoro"), "Szene(n) -> zweiter Durchgang in 60 s")
             time.sleep(60)
             for i, sz in enumerate(ep["szenen"]):
-                if arten[i] != "edge" and edge(sauber(sz["text"]), os.path.join(tmp, f"s{i}.wav")):
+                if arten[i] != "edge" and edge(sauber(sz["text"]), os.path.join(tmp, f"s{i}.wav"), *es):
                     arten[i] = "edge"
         if len(set(arten)) > 1:
             # Nie zwei Stimmen in einem Video: hat Edge bei einer Szene versagt, alles mit Kokoro sprechen
@@ -528,23 +532,29 @@ def episode(pfad):
                 foto = os.path.join(tmp, f"foto{nr}.img")
                 film = bool(j < len(archiv) and archiv[j].get("film") and os.path.exists(archiv[j]["film"]))
                 zeich = j < len(archiv) and archiv[j].get("zeichnung")
+                typ = ""
                 if zeich and os.path.exists(zeich):
+                    typ = "zeichnung"
                     datei, echt = zeichnung_einstellung(nr, laenge / n + UEBER, zeich, tmp), False
                     beginn = sum(x[1] for x in teile)
                     fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Illustration")))
                 elif film or (j < len(archiv) and archiv[j].get("datei") and archivfoto(archiv[j]["datei"], foto)):
+                    typ = "foto"
                     datei, echt = foto_einstellung(nr, laenge / n + UEBER, archiv[j]["film"] if film else foto, tmp, film), False
                     beginn = sum(x[1] for x in teile)
                     fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Archive photo")))
                 else:
                     datei, echt = einstellung(nr, laenge / n + UEBER, folge, px, tmp, zufall, blitz=(j == 0 and i > 0))
-                teile.append((datei, laenge / n, j == 0 and i > 0)); nr += 1; pex += echt
+                teile.append((datei, laenge / n, j == 0 and i > 0, typ))
+                nr += 1; pex += echt
         # weiche Übergänge: Überblenden innerhalb einer Szene, Weißblitz beim Szenenwechsel
-        ein = sum([["-i", os.path.basename(d)] for d, _, _ in teile], [])
+        ein = sum([["-i", os.path.basename(t_[0])] for t_ in teile], [])
         f, vorher, offset = "", "[0:v]", 0.0
         for k in range(1, len(teile)):
             offset += teile[k - 1][1]
             art = "fadewhite" if teile[k][2] else ("fade" if k % 3 else "smoothleft")
+            if teile[k - 1][3] == "zeichnung" and teile[k][3] == "foto":
+                art = "circleopen"   # 09.12.: Zeichnung -> echtes Archivfoto wird "aufgedeckt"
             f += f"{vorher}[{k}:v]xfade=transition={art}:duration={UEBER}:offset={offset:.3f}[x{k}];"
             vorher = f"[x{k}]"
         if len(teile) == 1:
@@ -565,7 +575,7 @@ def episode(pfad):
                      wechsel[1:] if ep.get("klang") == "voll" else [], zufall=random.Random(eid + "klang"))
         # 5) Alles zusammen
         ziel = os.path.join(OUT, f"{eid}.mp4")
-        filt = (f"[0:v][3:v]overlay=x='-W+W*t/{gesamt:.3f}':y=0,subtitles=caps.ass:fontsdir=fonts[v];"
+        filt = (f"[0:v]{st['look']}[g];[g][3:v]overlay=x='-W+W*t/{gesamt:.3f}':y=0,subtitles=caps.ass:fontsdir=fonts[v];"
                 "[1:a]asplit=2[s1][s2];[2:a][s1]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350[m];"
                 "[s2][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         run(["ffmpeg", "-y", "-i", "bild.mp4", "-i", "stimme.wav", "-i", "musik.wav",

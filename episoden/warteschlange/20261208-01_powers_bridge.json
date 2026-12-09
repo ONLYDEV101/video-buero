@@ -45,6 +45,12 @@
    "suche": [
     "white house",
     "press conference"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_4.jpg",
+     "hinweis": "Illustration"
+    }
    ]
   },
   {
@@ -60,18 +66,19 @@
     "new york city skyline",
     "fbi building"
    ],
-   "archiv": [
-    {
-     "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_6.jpg",
-     "hinweis": "Illustration"
-    }
-   ]
+   "archiv": []
   },
   {
    "text": "Abel's capture began with a *hollow nickel.* That is another story.",
    "suche": [
     "old coin",
     "spy microfilm"
+   ],
+   "archiv": [
+    {
+     "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_7.jpg",
+     "hinweis": "Illustration"
+    }
    ]
   },
   {
@@ -129,5 +136,7 @@
   "Lockheed U-2",
   "Rudolf Abel"
  ],
- "buch_suche": "Francis Gary Powers U-2 spy plane book"
+ "buch_suche": "Francis Gary Powers U-2 spy plane book",
+ "stil": "zeichentrick",
+ "yt_titel": "Why Did The U.S. Trade A Spy On A Bridge?"
 }
