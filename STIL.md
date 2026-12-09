@@ -7,6 +7,7 @@ Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwö
 - **Ton:** lehrend und mit Spaß – wie ein Geschichtslehrer, der verrückte wahre Geschichten liebt. Nicht reißerisch-düster, keine Horror-Musik-Sprache.
 - **Themen:** **echte Horror-Geschichten und unfassbare wahre Ereignisse** sind ausdrücklich gewünscht (User: „Echte Horror und unfassbare Sachen“). Von 8 neuen Folgen: ca. **4 echte Gänsehaut-/Unfassbar-Geschichten** (gruselige historische Kriminalfälle mit Urteil, unerklärliche Ereignisse, Überlebens-Wunder, bizarre Unfälle, verlassene Orte mit belegter Geschichte, Experimente, die schiefgingen) und ca. **4 aus Kalter Krieg / Atom / Spionage** (bisherige Spitzenreiter).
 - Eiserne Regeln bleiben: nur belegte Fakten mit Quelle; keine lebenden Privatpersonen; keine aktuellen Tragödien (jünger als ~25 Jahre) oder Opfer-Details/Gewalt-Ausschmückung; Opfer immer respektvoll.
+- **Zum Nachdenken bringen** (User 09.12.): spannende Themen mit einer offenen Frage, über die man diskutieren will – „Was hättest du getan?“, „Wie konnte das niemand merken?“, „Könnte das heute wieder passieren?“. Jede Folge braucht einen Aha-Moment (überraschende Tatsache, die man weitererzählen will) und eine Schlussfrage mit echter Meinungsfrage, kein Ja/Nein-Quiz.
 - `stil` nicht setzen (alter Stilwechsel ist abgelöst).
 
 ## Themen-Mix (pro Tag abwechseln, nie 2× dieselbe Kategorie hintereinander)
