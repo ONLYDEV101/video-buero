@@ -1,0 +1,179 @@
+{
+  "id": "20261208-01_powers_bridge",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Pilot They Swapped On A Bridge",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "A U.S. spy pilot was *shot down* over Russia.",
+      "suche": [
+        "radar screen",
+        "spy plane high altitude"
+      ]
+    },
+    {
+      "text": "May 1, 1960. A Soviet missile hit his *U-2* near Sverdlovsk, deep inside Russia.",
+      "suche": [
+        "missile launch",
+        "jet contrail sky"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_1.jpg",
+          "hinweis": "Illustration"
+        }
+      ]
+    },
+    {
+      "text": "Washington first claimed it was a lost *weather plane* that had strayed off course.",
+      "suche": [
+        "weather balloon",
+        "cloudy sky"
+      ],
+      "archiv": [
+        {
+          "datei": "File:KellyJohnsonandGaryPowers.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Then Moscow revealed the pilot was alive. And so was the *wreckage.*",
+      "suche": [
+        "kremlin moscow",
+        "old newspaper"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Photograph of Francis Gary Powers Museum Display - DPLA - 9ad5cd584de07399b0c5a7b84c3bad24.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "President Eisenhower had to admit the spy flights. A planned Paris summit with the Soviets collapsed.",
+      "suche": [
+        "white house",
+        "press conference"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_4.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Francis Gary Powers at Senate Armed Services hearing.tiff",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The pilot, Francis Gary Powers, was convicted of *espionage* and sentenced to ten years.",
+      "suche": [
+        "courtroom",
+        "prison corridor"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Francis Gary Powers with wife 1962.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Meanwhile the FBI had caught a Soviet spy in New York: Rudolf Abel, arrested in 1957.",
+      "suche": [
+        "new york city skyline",
+        "fbi building"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Telegram from American Embassy in Moscow to Secretary of State on Francis Gary Powers Trial - DPLA - 285af504db66c8db1c646e0e95bea741.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Abel's capture began with a *hollow nickel.* That is another story.",
+      "suche": [
+        "old coin",
+        "spy microfilm"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_7.jpg",
+          "hinweis": "Illustration"
+        },
+        {
+          "datei": "File:Het proces Powers in Moskou begonnen, Francis Power voor zijn rechters, Bestanddeelnr 911-5078.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Then came a quiet deal. One spy for one *pilot.* Lawyers negotiated for months.",
+      "suche": [
+        "handshake",
+        "secret meeting"
+      ]
+    },
+    {
+      "text": "February 10, 1962. They crossed *Glienicke Bridge* in Berlin from opposite sides.",
+      "suche": [
+        "bridge fog",
+        "berlin bridge"
+      ]
+    },
+    {
+      "text": "A U.S. student held in East Germany was freed in the same swap that day.",
+      "suche": [
+        "border checkpoint",
+        "barbed wire"
+      ],
+      "archiv": [
+        {
+          "zeichnung": "episoden/zeichnungen/20261208-01_powers_bridge_10.jpg",
+          "hinweis": "Illustration"
+        }
+      ]
+    },
+    {
+      "text": "That bridge saw more swaps in the 1980s. Spies from both sides walked it. Would you have made the *trade?* Follow for more files.",
+      "suche": [
+        "bridge night",
+        "old documents"
+      ]
+    }
+  ],
+  "caption": "A pilot for a spy, swapped on a bridge in the fog. The U-2 shootdown ended a summit and started one of the Cold War's most famous trades. Would you have made that deal? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#spy",
+    "#u2",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "CIA: 'Strangers on a Bridge' (Studies in Intelligence / CIA featured story)",
+    "CIA: 'May Day Over Moscow: The Francis Gary Powers Story'",
+    "U.S. State Department, Foreign Relations of the United States 1961-63, Vol. V, Doc. 153 (Editorial Note on the exchange, 1962)"
+  ],
+  "story_frage": "A U-2 pilot was swapped for a Soviet spy on a Berlin bridge.",
+  "archiv_begriffe": [
+    "Francis Gary Powers",
+    "Glienicke Bridge",
+    "Lockheed U-2",
+    "Rudolf Abel"
+  ],
+  "buch_suche": "Francis Gary Powers U-2 spy plane book",
+  "stil": "zeichentrick",
+  "yt_titel": "Why Did The U.S. Trade A Spy On A Bridge?"
+}
