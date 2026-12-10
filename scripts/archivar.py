@@ -173,6 +173,16 @@ def episode(pfad):
         gesamt = grenzen[-1]
         print("  Szenen-Grenzen:", [round(g, 2) for g in grenzen])
 
+        # 10.12. (User): Der Wechsel Comic -> echtes Foto muss in der ersten Sekunde kommen (entscheidet, ob jemand bleibt).
+        # Hat Szene 1 kein eigenes Archivfoto, leiht sie sich das erste aus einer späteren Szene.
+        if not any(x.get("datei") for x in szenen[0].get("archiv") or []):
+            for s in szenen[1:]:
+                treffer = [x for x in s.get("archiv") or [] if x.get("datei")]
+                if treffer:
+                    szenen[0].update(archiv=treffer, geliehen=True)
+                    print("  Einstieg: Archivfoto aus späterer Szene geliehen")
+                    break
+
         teile, mod_frames, filt, zeichnungen = [], [], [], 0
         for k, sz in enumerate(szenen):
             a, b = grenzen[k], grenzen[k + 1]
@@ -188,22 +198,23 @@ def episode(pfad):
                 ok = os.path.exists(quelle)
                 if ok:
                     shutil.copy(quelle, zeich)
-            elif foto:
+            elif foto and not sz.get("geliehen"):
                 ok = zeichnung_aus_foto(foto, zeich, texte[k])
             else:
                 ok = zeichnung_aus_text(ep.get("titel", ""), texte[k], zeich)
             zeichnungen += ok and not sz.get("cta")
-            if ok and foto and t > 2.2:
-                h = t * 0.5
-                schwenk(zeich, h + 0.8, f"z{k}.mp4", 1.0, 0.03, tmp)
-                schwenk(foto, t - h + 0.8, f"f{k}.mp4", 1.04, 0.03, tmp)
+            if ok and foto and t > (1.4 if k == 0 else 2.2):
+                h = 0.6 if k == 0 else min(t * 0.5, 1.0) if k <= 2 else t * 0.5
+                x = 0.35 if k <= 2 else 0.8          # Dauer der Kreis-Aufdeckung
+                schwenk(zeich, h + x, f"z{k}.mp4", 1.0, 0.03, tmp)
+                schwenk(foto, t - h + x, f"f{k}.mp4", 1.04, 0.03, tmp)
                 hinweis = next((x.get("hinweis") for x in sz["archiv"] if x.get("datei")), "") or ""
                 etikett = "REAL PHOTO" if hinweis.lower() in ("", "archive photo") else "REAL PHOTO - " + hinweis.upper()
                 open(os.path.join(tmp, f"et{k}.txt"), "w", encoding="utf-8", newline="\n").write(etikett[:34])
                 run(["ffmpeg", "-y", "-i", f"z{k}.mp4", "-i", f"f{k}.mp4", "-filter_complex",
-                     f"[0][1]xfade=transition=circleopen:duration=0.8:offset={h:.3f},"
+                     f"[0][1]xfade=transition=circleopen:duration={x}:offset={h:.3f},"
                      f"drawtext=fontfile=fonts/Anton-Regular.ttf:textfile=et{k}.txt:fontsize=44:fontcolor=white:box=1:boxcolor=red@0.85:"
-                     f"boxborderw=14:x=w-tw-50:y=h*0.58:enable='gte(t,{h + 0.4:.3f})',format=yuv420p",
+                     f"boxborderw=14:x=w-tw-50:y=h*0.58:enable='gte(t,{h + x / 2:.3f})',format=yuv420p",
                      "-t", f"{t:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", ziel], cwd=tmp)
             elif ok:
                 schwenk(zeich, t, ziel, 1.12 if k % 2 else 1.0, 0.05 if k % 2 else 0.04, tmp)
