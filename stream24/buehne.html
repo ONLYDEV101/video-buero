@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Archivist 24/7</title>
+<style>
+@font-face { font-family: Anton; src: url(Anton-Regular.ttf); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0d0b09; font-family: Anton, Impact, sans-serif; color: #f3ead7; }
+#bg { position: absolute; inset: 0; background: url(hintergrund.jpg) center/cover; filter: brightness(.42) saturate(.9) blur(2px); }
+#vign { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.65) 100%); }
+
+/* Logo oben links */
+#logo { position: absolute; left: 56px; top: 44px; }
+#logo .t { font-size: 64px; letter-spacing: 2px; line-height: 1; text-shadow: 0 4px 0 #000, 0 0 24px rgba(0,0,0,.8); }
+#logo .s { margin-top: 10px; display: inline-flex; align-items: center; gap: 10px; background: #b3201b; color: #fff; font-size: 26px;
+           padding: 6px 16px 5px; border-radius: 6px; letter-spacing: 1px; }
+#logo .dot { width: 14px; height: 14px; border-radius: 50%; background: #fff; animation: blink 1.6s infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+
+/* Video */
+#rahmen { position: absolute; background: #000; box-shadow: 0 0 0 10px #e9e1cc, 0 0 0 12px #8a7c5c, 0 25px 60px rgba(0,0,0,.8); transition: all .6s ease; }
+#rahmen.hoch { left: 679px; top: 36px; width: 562px; height: 1000px; }
+#rahmen.quer { left: 160px; top: 56px; width: 1600px; height: 900px; }
+video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+
+/* Linke Spalte: Akte */
+#akte { position: absolute; left: 56px; top: 250px; width: 560px; transition: opacity .5s; }
+.etikett { display: inline-block; background: #e9e1cc; color: #2a2118; font-size: 24px; padding: 4px 14px 3px; letter-spacing: 2px; transform: rotate(-2deg); }
+#nr { font-size: 40px; margin: 18px 0 8px; color: #e0b44a; letter-spacing: 1px; }
+#titel { font-family: Georgia, serif; font-size: 34px; line-height: 1.32; color: #f3ead7; text-shadow: 0 2px 6px #000; max-height: 360px; overflow: hidden; }
+#naechst { margin-top: 34px; padding-top: 20px; border-top: 2px dashed rgba(233,225,204,.35); }
+#naechst .k { font-size: 24px; color: #c9bfa6; letter-spacing: 2px; }
+#naechst .v { font-family: Georgia, serif; font-size: 24px; line-height: 1.3; margin-top: 8px; color: #d8cfb9; }
+#stempel { position: absolute; left: 330px; top: 175px; border: 5px solid #c4271f; color: #c4271f; font-size: 38px; padding: 2px 14px;
+           transform: rotate(-11deg); opacity: .9; letter-spacing: 3px; }
+
+/* Rechte Spalte: Archivar */
+#archivar { position: absolute; right: 60px; bottom: 46px; height: 580px; transition: all .6s ease; }
+#blase { position: absolute; right: 70px; top: 210px; width: 520px; background: #f6f0e1; color: #241b12; border-radius: 22px; padding: 22px 26px;
+         font-family: Georgia, serif; font-size: 28px; line-height: 1.32; box-shadow: 0 10px 30px rgba(0,0,0,.6); transition: opacity .5s, transform .5s; }
+#blase:after { content: ""; position: absolute; right: 190px; bottom: -34px; border: 18px solid transparent; border-top: 20px solid #f6f0e1; }
+
+/* Querformat (Doku): Spalten weg, Bauchbinde */
+body.quer #akte, body.quer #blase, body.quer #stempel { opacity: 0; }
+body.quer #archivar { height: 300px; right: -10px; bottom: 40px; }
+body.quer #logo { transform: scale(.55); transform-origin: top left; left: 180px; top: 70px; }
+#binde { position: absolute; left: 160px; bottom: 140px; max-width: 1300px; background: rgba(20,16,12,.88); border-left: 8px solid #b3201b;
+         padding: 14px 24px; font-size: 34px; opacity: 0; transition: opacity .6s; }
+body.quer #binde.an { opacity: 1; }
+
+/* Laufband */
+#band { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; background: #1b1511; border-top: 3px solid #b3201b; overflow: hidden; }
+#band span { position: absolute; white-space: nowrap; top: 7px; font-size: 26px; letter-spacing: 1px; color: #e9e1cc; animation: lauf 75s linear infinite; }
+@keyframes lauf { from { transform: translateX(1920px); } to { transform: translateX(-100%); } }
+
+/* Pause zwischen den Akten */
+#pause { position: absolute; inset: 0; background: rgba(8,6,5,.86); display: flex; flex-direction: column; align-items: center; justify-content: center;
+         opacity: 0; pointer-events: none; transition: opacity .5s; }
+#pause.an { opacity: 1; }
+body.ansage #archivar, body.ansage #blase { z-index: 20; }
+body.chat #blase { opacity: 1 !important; transform: none !important; z-index: 21; }
+body.chat.quer #blase { right: 60px; top: auto; bottom: 330px; width: 560px; }
+#blase .frage { display: block; font-family: Anton, Impact, sans-serif; font-size: 22px; letter-spacing: .5px; color: #8a2a1f; margin-bottom: 8px; }
+body.ansage #archivar { height: 700px; right: 80px; bottom: 46px; }
+body.ansage #blase { opacity: 1 !important; transform: none !important; right: 90px; top: 120px; width: 600px; font-size: 32px; }
+body.ansage #pause { align-items: flex-start; padding-left: 140px; }
+body.ansage #pause .c { text-align: left; max-width: 980px; }
+#pause .a { font-size: 30px; letter-spacing: 6px; color: #c9bfa6; }
+#pause .b { font-size: 96px; margin: 10px 0 20px; }
+#pause .c { font-family: Georgia, serif; font-size: 38px; max-width: 1200px; text-align: center; color: #e0b44a; }
+#balken { width: 520px; height: 10px; background: #3a2f25; margin-top: 40px; border-radius: 5px; overflow: hidden; }
+#balken div { height: 100%; width: 0; background: #b3201b; }
+#pause.an #balken div { animation: lade 6s linear forwards; }
+@keyframes lade { to { width: 100%; } }
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="vign"></div>
+
+<div id="logo"><div class="t">THE ARCHIVIST</div><div class="s"><span class="dot"></span>24/7 · TRUE SECRET FILES</div></div>
+
+<div id="akte">
+  <span class="etikett">NOW PLAYING</span>
+  <div id="nr">FILE #0001</div>
+  <div id="titel"></div>
+  <div id="naechst"><div class="k">UP NEXT</div><div class="v" id="naechst_t"></div></div>
+</div>
+<div id="stempel">TRUE</div>
+
+<div id="rahmen" class="hoch"><video id="v" autoplay playsinline></video></div>
+<div id="binde"></div>
+
+<div id="blase"></div>
+<img id="archivar" src="m_neutral.png" alt="">
+
+<div id="band"><span id="band_t"></span></div>
+
+<div id="pause"><div class="a">ACCESSING THE ARCHIVE</div><div class="b">NEXT FILE LOADING…</div><div class="c" id="pause_t"></div><div id="balken"><div></div></div></div>
+<audio id="gong" src="gong.mp3"></audio>
+<audio id="ansage"></audio>
+<audio id="chatton"></audio>
+
+<script>
+const SPRUECHE = [
+  "Hi, I'm The Archivist. Every story here really happened.",
+  "Follow the channel so you never miss a new file!",
+  "Which file shocked you the most? Tell me in chat!",
+  "New files are added to the archive every single day.",
+  "All sources: declassified records, court files and public archives.",
+  "First time here? Grab a coffee. The archive never closes.",
+  "Could this happen again today? Let me know what you think!",
+  "Some files were classified for decades. Now you can read them."
+];
+const BAND = "NEW FILES DAILY  •  REAL STORIES FROM DECLASSIFIED RECORDS  •  FOLLOW FOR TOMORROW'S FILE  •  WHAT WOULD YOU HAVE DONE? TELL US IN CHAT  •  AI-NARRATED STORIES BASED ON PUBLIC RECORDS  •  ";
+document.getElementById("band_t").textContent = BAND.repeat(3);
+
+const v = document.getElementById("v");
+let liste = [], zuletzt = [], nr = 1, naechste = null;
+
+async function laden() {
+  try { liste = await (await fetch("/playlist.json?" + Date.now())).json(); } catch (e) {}
+}
+function waehlen() {
+  const frei = liste.filter(x => !zuletzt.includes(x.datei));
+  const pool = frei.length ? frei : liste;
+  let summe = pool.reduce((s, x) => s + x.gewicht, 0), r = Math.random() * summe;
+  for (const x of pool) { r -= x.gewicht; if (r <= 0) return x; }
+  return pool[0];
+}
+function schoen(t) { return (t || "").replace(/#\S+/g, "").replace(/\s+/g, " ").trim(); }
+
+let spruchNr = 0;
+function spruch() {
+  const b = document.getElementById("blase");
+  if (document.body.classList.contains("ansage") || document.body.classList.contains("chat")) return;
+  if (document.body.classList.contains("quer")) { b.style.opacity = 0; return; }
+  b.style.opacity = 0; b.style.transform = "translateY(10px)";
+  setTimeout(() => { if (document.body.classList.contains("ansage") || document.body.classList.contains("chat")) return; b.textContent = SPRUECHE[spruchNr++ % SPRUECHE.length]; b.style.opacity = 1; b.style.transform = "none"; }, 500);
+}
+setInterval(spruch, 22000); spruch();
+
+// Archivar: Mund folgt dem Ton (eigene Ansagen + Dokus ohne eigenen Moderator), sonst blinzelt er ab und zu
+const arch = document.getElementById("archivar");
+const ansageEl = document.getElementById("ansage");
+const chatEl = document.getElementById("chatton");
+let anaChat = null, gainVideo = null;
+let ac = null, anaAnsage = null, anaVideo = null, blinzelt = false, offen = false, letzterWechsel = 0;
+function audioStart() {
+  if (ac) return;
+  ac = new AudioContext(); ac.resume();
+  const mach = (el, g) => { const q = ac.createMediaElementSource(el), a = ac.createAnalyser(); a.fftSize = 512; if (g) { q.connect(g); g.connect(a); } else q.connect(a); a.connect(ac.destination); return a; };
+  gainVideo = ac.createGain();
+  anaAnsage = mach(ansageEl); anaVideo = mach(v, gainVideo); anaChat = mach(chatEl);
+}
+const puffer = new Float32Array(512);
+function pegel(a) { if (!a) return 0; a.getFloatTimeDomainData(puffer); let s = 0; for (const x of puffer) s += x * x; return Math.sqrt(s / puffer.length); }
+function mund() {
+  const spricht = !chatEl.paused ? pegel(anaChat) : !ansageEl.paused ? pegel(anaAnsage) : (document.body.classList.contains("quer") && !v.paused ? pegel(anaVideo) : 0);
+  const jetzt = performance.now();
+  if (!blinzelt && jetzt - letzterWechsel > 85) {
+    const soll = spricht > 0.035 ? !offen : false;   // beim Sprechen auf/zu klappen
+    if (soll !== offen) { offen = soll; arch.src = offen ? "m_reden.png" : "m_neutral.png"; letzterWechsel = jetzt; }
+  }
+  requestAnimationFrame(mund);
+}
+requestAnimationFrame(mund);
+setInterval(() => { if (offen) return; blinzelt = true; arch.src = "m_blinzeln.png"; setTimeout(() => { arch.src = "m_neutral.png"; blinzelt = false; }, 160); }, 5200);
+
+function binde(t) {
+  const b = document.getElementById("binde");
+  b.textContent = t; b.classList.add("an"); setTimeout(() => b.classList.remove("an"), 12000);
+}
+
+const START = Date.now();
+async function abspielen() {
+  // Chrome alle 6 Stunden frisch laden (gegen Speicherlecks) - passiert unsichtbar zwischen zwei Akten
+  if (Date.now() - START > 6 * 3600 * 1000) { location.reload(); return; }
+  if (!liste.length) await laden();
+  if (!liste.length) { setTimeout(abspielen, 10000); return; }
+  const x = naechste || waehlen();
+  naechste = waehlen();
+  zuletzt.push(x.datei); if (zuletzt.length > Math.min(20, Math.floor(liste.length / 2))) zuletzt.shift();
+
+  // Pause-Karte mit Titel der kommenden Akte
+  document.getElementById("pause_t").textContent = schoen(x.titel);
+  const p = document.getElementById("pause");
+  p.classList.add("an");
+  try { const g = document.getElementById("gong"); g.currentTime = 0; g.volume = .7; g.play(); } catch (e) {}
+  audioStart();
+  if (x.ansage) {
+    document.body.classList.add("ansage");
+    document.getElementById("blase").textContent = x.ansage_text || "";
+    await new Promise(r => setTimeout(r, 900));
+    const fertig = new Promise(r => { ansageEl.onended = r; ansageEl.onerror = r; setTimeout(r, 30000); });
+    ansageEl.src = "/" + x.ansage; try { await ansageEl.play(); } catch (e) {}
+    await fertig;
+    await new Promise(r => setTimeout(r, 400));
+    document.body.classList.remove("ansage");
+  } else {
+    await new Promise(r => setTimeout(r, 6000));
+  }
+
+  document.getElementById("nr").textContent = "FILE #" + String(nr++).padStart(4, "0");
+  document.getElementById("titel").textContent = schoen(x.titel);
+  document.getElementById("naechst_t").textContent = schoen(naechste.titel);
+  v.src = "/" + x.datei;
+  v.onloadedmetadata = () => {
+    const quer = v.videoWidth > v.videoHeight;
+    document.body.classList.toggle("quer", quer);
+    document.getElementById("rahmen").className = quer ? "quer" : "hoch";
+    if (quer) { binde(schoen(x.titel)); document.getElementById("blase").style.opacity = 0; }
+  };
+  v.onplaying = () => { p.classList.remove("an"); };
+  try { await v.play(); } catch (e) {}
+  fetch("/jetzt?datei=" + encodeURIComponent(x.datei)).catch(() => {});
+}
+// Bauchbinde bei Dokus alle 3 Minuten wiederholen
+setInterval(() => { if (document.body.classList.contains("quer")) binde(document.getElementById("titel").textContent); }, 180000);
+
+v.onended = () => abspielen();
+v.onerror = () => setTimeout(abspielen, 1000);
+// Sicherheitsnetz: hängt ein Video, geht es weiter
+let letzteZeit = 0, stand = 0;
+setInterval(() => {
+  if (!v.paused && v.currentTime === letzteZeit) { if (++stand > 4) { stand = 0; abspielen(); } } else stand = 0;
+  letzteZeit = v.currentTime;
+}, 5000);
+// ---- Chat: Antworten des Archivars abspielen ----
+let chatGesehen = null, chatWarte = [], chatLaeuft = false;
+function esc(t) { return (t || "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])); }
+async function chatHolen() {
+  try {
+    const l = await (await fetch("/chat/chat.json?" + Date.now())).json();
+    if (chatGesehen === null) { chatGesehen = Math.max(0, ...l.map(e => e.id)); return; }   // alte nicht wiederholen
+    for (const e of l) if (e.id > chatGesehen) { chatGesehen = e.id; if (Date.now() - e.id < 120000) chatWarte.push(e); }
+  } catch (e) { if (chatGesehen === null) chatGesehen = 0; }
+  chatAbspielen();
+}
+async function chatAbspielen() {
+  if (chatLaeuft || !chatWarte.length || document.body.classList.contains("ansage") || !ac) return;
+  chatLaeuft = true;
+  const e = chatWarte.shift();
+  const b = document.getElementById("blase");
+  b.innerHTML = '<span class="frage">' + esc(e.name) + ': ' + esc(e.frage) + '</span>' + esc(e.antwort);
+  document.body.classList.add("chat");
+  const t = ac.currentTime;
+  gainVideo.gain.cancelScheduledValues(t); gainVideo.gain.setTargetAtTime(0.18, t, 0.25);
+  await new Promise(r => setTimeout(r, 600));
+  const fertig = new Promise(r => { chatEl.onended = r; chatEl.onerror = r; setTimeout(r, 40000); });
+  chatEl.src = "/" + e.ton; try { await chatEl.play(); } catch (x) {}
+  await fertig;
+  const t2 = ac.currentTime; gainVideo.gain.setTargetAtTime(1.0, t2, 0.4);
+  await new Promise(r => setTimeout(r, 2500));
+  document.body.classList.remove("chat");
+  chatLaeuft = false;
+  chatAbspielen();
+}
+setInterval(chatHolen, 3000);
+
+setInterval(laden, 600000);
+laden().then(abspielen);
+</script>
+</body>
+</html>

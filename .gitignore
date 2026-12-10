@@ -6,3 +6,7 @@ out/
 voices/
 zeichnungen_log.txt
 stimmen_cache/
+stream24/ansagen/
+stream24/sync.log
+stream24/hintergrund.png
+stream24/banner_yt_roh.png
