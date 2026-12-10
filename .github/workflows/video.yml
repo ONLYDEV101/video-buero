@@ -123,7 +123,7 @@ jobs:
 
       - name: Archivfotos ergänzen (Cloud-Agent erreicht Wikimedia nicht)
         if: steps.ep.outputs.liste != ''
-        timeout-minutes: 4
+        timeout-minutes: 8
         continue-on-error: true
         run: python -u scripts/archiv_auto.py ${{ steps.ep.outputs.liste }}
 
