@@ -1,5 +1,6 @@
 Konto: @redacted.files.true (Portfolio IG_BUSINESS_ID)
-KONTO @redacted.files.true: 5 Follower, 57 Beiträge
+KONTO @redacted.files.true: 5 Follower, 58 Beiträge
+{"zeit": "2026-12-10T20:30", "typ": "VIDEO", "titel": "An island on the map, then a hole in the sea. Ivy Mike was t", "likes": 0, "kommentare": 0, "views": 0, "reach": 0, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 0, "ig_reels_video_view_total_time": 0}
 {"zeit": "2026-12-09T21:25", "typ": "VIDEO", "titel": "A secret WWII interrogation camp outside Washington stayed q", "likes": 0, "kommentare": 0, "views": 3, "reach": 2, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 7015, "ig_reels_video_view_total_time": 14030}
 {"zeit": "2026-12-08T21:08", "typ": "VIDEO", "titel": "For years a mystery tapping blocked shortwave radio. It was ", "likes": 0, "kommentare": 0, "views": 99, "reach": 83, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 5606, "ig_reels_video_view_total_time": 459752}
 {"zeit": "2026-12-08T18:11", "typ": "VIDEO", "titel": "A real U.S. project planned a spaceship driven by nuclear bo", "likes": 0, "kommentare": 0, "views": 134, "reach": 107, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 8395, "ig_reels_video_view_total_time": 898330}
@@ -56,7 +57,8 @@ KONTO @redacted.files.true: 5 Follower, 57 Beiträge
 {"zeit": "2026-11-23T02:47", "typ": "VIDEO", "titel": "Operation Paperclip brought over 1,600 German scientists – m", "likes": 0, "kommentare": 0, "views": 8, "reach": 4, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 2949, "ig_reels_video_view_total_time": 14746}
 {"zeit": "2026-11-23T01:44", "typ": "VIDEO", "titel": "Operation Northwoods (1962): the Joint Chiefs of Staff propo", "likes": 0, "kommentare": 0, "views": 4, "reach": 3, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4245, "ig_reels_video_view_total_time": 16983}
 {"zeit": "2026-11-22T22:20", "typ": "VIDEO", "titel": "MKUltra was real – declassified and confirmed by the U.S. Se", "likes": 0, "kommentare": 0, "views": 133, "reach": 117, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 13121, "ig_reels_video_view_total_time": 1574612}
-YOUTUBE The Archivist | True Secret Files: 10 Abos, 17664 Aufrufe, 78 Videos
+YOUTUBE The Archivist | True Secret Files: 10 Abos, 17664 Aufrufe, 79 Videos
+YT {"zeit": "2026-12-10T20:30", "titel": "How Did A Bomb Erase An Entire Island? #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-09T21:26", "titel": "What Happened At The Secret Camp Near Washington? ", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-09T18:42", "titel": "Was The Lusitania Secretly Carrying Ammunition? #s", "views": "3", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-09T15:59", "titel": "Who Was Reading The Ambassador's Safe? #shorts", "views": "4", "likes": "0", "kommentare": "0"}
@@ -231,8 +233,9 @@ TT {"text": "The CIA and U.S. Army once ran a psychic spy ", "publishedAt": "202
 TT {"text": "A 600-year-old book written in an unknown scr", "publishedAt": "2026-11-25T12:01:34.000Z", "scheduledFor": "2026-11-25T12:01:34.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 245, "likes": 2, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 247, "follows": 2, "igReelsAvgWatchTime": 1140, "igReelsVideoViewTotalTime": 303000, "reelsSkipRate": 0, "comple
 TT {"text": "A general swore a plot against FDR existed. A", "publishedAt": "2026-11-25T07:59:58.000Z", "scheduledFor": "2026-11-25T07:59:58.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 0, "follows": 0, "igReelsAvgWatchTime": 0, "igReelsVideoViewTotalTime": 0, "reelsSkipRate": 0, "completionRate": 0
 TT {"text": "For decades, Congress had a nuclear bunker hi", "publishedAt": "2026-11-25T07:53:22.000Z", "scheduledFor": "2026-11-25T07:53:22.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 497, "likes": 2, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 523, "follows": 6, "igReelsAvgWatchTime": 2170, "igReelsVideoViewTotalTime": 1183000, "reelsSkipRate": 0, "compl
-TT /posts?platform=tiktok&status=published&limit=50 Seiten-Info: {"page": 1, "limit": 50, "total": 95, "pages": 2, "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTItMDNUMTM6MzI6NTYuMTI0WiIsIjZiMTE2Zjg4MzJlMWViN2QxOGYxY2YzMCJd"}
-TT /posts?platform=tiktok&status=published&limit=50 Anzahl: 95
+TT /posts?platform=tiktok&status=published&limit=50 Seiten-Info: {"page": 1, "limit": 50, "total": 96, "pages": 2, "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTItMDNUMTQ6NDM6NDkuMDAwWiIsIjZiMTE1NWZkNTEzNTcxZjMyYTRhOTJkMiJd"}
+TT /posts?platform=tiktok&status=published&limit=50 Anzahl: 96
+TT {"text": "An island on the map, then a hole in the sea.", "scheduledFor": "2026-12-10T20:30:36.113Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7717775590559878439"}
 TT {"text": "A pilot for a spy, swapped on a bridge in the", "scheduledFor": "2026-12-10T12:56:51.079Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7717658596745465121"}
 TT {"text": "A secret WWII interrogation camp outside Wash", "scheduledFor": "2026-12-09T21:25:56.366Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7717418717927312679"}
 TT {"text": "NEUES POKÉMON: TAUBSI! 🤖 Alfi spielt Pokémon ", "scheduledFor": "2026-12-09T21:11:00.377Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@alfi.streamt/video/7717414863672184103"}
