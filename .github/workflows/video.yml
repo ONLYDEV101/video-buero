@@ -6,7 +6,8 @@ on:
   schedule:
     # 02.12. (User-Freigabe): nur 4 Folgen/Tag zu US-Zeiten. GitHub startet 1-2 h später -> real ~13/16/19/22 UTC.
     # Nacht-Uploads (03-07 UTC) bekamen auf YouTube nur 1-42 Aufrufe.
-    - cron: "17 11,14,17,20 * * *"
+    # 10.12. (User-Freigabe): nur noch 2 Folgen/Tag, damit sich Uploads nicht gegenseitig ausbremsen (real ~15/22 UTC).
+    - cron: "17 14,20 * * *"
   workflow_dispatch:
     inputs:
       episode:
