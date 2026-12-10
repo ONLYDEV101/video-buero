@@ -1,0 +1,66 @@
+{
+ "id": "20261210-03_norwegian_rocket",
+ "sprache": "en",
+ "label": "Cold War Files",
+ "titel": "The Briefcase Came Out",
+ "yt_titel": "Did A Science Rocket Nearly Start A War?",
+ "klang": "voll",
+ "format": "kurz",
+ "szenen": [
+  {
+   "text": "Russia once went on alert over a *science rocket.*",
+   "suche": [
+    "radar screen",
+    "rocket launch"
+   ]
+  },
+  {
+   "text": "A Norwegian aurora rocket launched in *1995.*",
+   "suche": [
+    "aurora sky",
+    "rocket launch"
+   ]
+  },
+  {
+   "text": "Radar saw a possible *missile.* The nuclear briefcase reached Yeltsin.",
+   "suche": [
+    "radar screen",
+    "briefcase"
+   ]
+  },
+  {
+   "text": "Minutes later, the alert was *cancelled.*",
+   "suche": [
+    "clock ticking",
+    "control room"
+   ]
+  },
+  {
+   "text": "What would you have *decided?*",
+   "suche": [
+    "thinking man",
+    "dark room"
+   ]
+  }
+ ],
+ "caption": "A science rocket looked like a missile on Russian radar. The nuclear briefcase reached the president within minutes. What would you have decided? Tell us below. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#nuclear",
+  "#history",
+  "#declassified",
+  "#russia"
+ ],
+ "quellen": [
+  "Federation of American Scientists / Union of Concerned Scientists: analysis of the January 25, 1995 incident",
+  "Nuclear Threat Initiative: 'When Yeltsin Reached for the Nuclear Briefcase'",
+  "Atomic Heritage Foundation: 'Nuclear Close Calls: The Norwegian Rocket Incident'"
+ ],
+ "story_frage": "A science rocket once put Russia's nuclear forces on alert.",
+ "archiv_begriffe": [
+  "Black Brant XII",
+  "Andøya Rocket Range",
+  "Norwegian rocket incident"
+ ],
+ "buch_suche": "Norwegian rocket incident 1995 nuclear close calls book"
+}
