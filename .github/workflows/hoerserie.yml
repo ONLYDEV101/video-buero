@@ -1,0 +1,77 @@
+name: Hoerserie bauen
+# 11.12.2026 (User-Freigabe): taeglich eine neue Folge "File Nine" fuer Twitch, ca. 0,15-0,30 $ Gemini je Folge.
+on:
+  push:
+    paths: ["hoerserie/folgen/*.json"]
+  schedule:
+    - cron: "40 9 * * *"          # Ersatzlauf, falls der erste scheitert (sonst nichts zu tun)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: hoerserie
+  cancel-in-progress: false
+jobs:
+  bauen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_CACHE: /tmp/gemini_cache
+    steps:
+      - uses: actions/checkout@v4
+      - name: Naechste Folge bestimmen
+        id: w
+        run: |
+          git pull -q --ff-only || true
+          N=$(( $(cat hoerserie/gebaut.txt) + 1 ))
+          if [ -f hoerserie/folgen/$N.json ]; then echo "n=$N" >> "$GITHUB_OUTPUT"; echo "Folge $N"; else echo "Nichts zu tun."; fi
+      - uses: actions/setup-python@v5
+        if: steps.w.outputs.n != ''
+        with:
+          python-version: "3.12"
+      - name: Pruefen
+        if: steps.w.outputs.n != ''
+        working-directory: hoerserie
+        run: python pruefen.py ${{ steps.w.outputs.n }}
+      - name: Werkzeuge
+        if: steps.w.outputs.n != ''
+        run: |
+          for v in 1 2 3 4 5; do
+            curl -sfL --retry 3 -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && tar xJf /tmp/ff.tar.xz -C /tmp && break
+            sleep 60
+          done
+          test -x /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffmpeg
+          echo "/tmp/ffmpeg-master-latest-linux64-gpl/bin" >> "$GITHUB_PATH"
+          (timeout 120 sudo apt-get install -y -qq fonts-liberation || true)
+          pip install -q edge-tts==7.3.1 numpy scipy
+      - name: Bilder malen und sichern
+        if: steps.w.outputs.n != ''
+        run: |
+          cd hoerserie; python -u bilder.py ${{ steps.w.outputs.n }}; cd ..
+          git config user.name "video-buero-bot"; git config user.email "actions@users.noreply.github.com"
+          git add hoerserie/bilder
+          git diff --cached --quiet || git commit -q -m "Hoerserie: Bilder Folge ${{ steps.w.outputs.n }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Folge bauen
+        if: steps.w.outputs.n != ''
+        working-directory: hoerserie
+        run: |
+          N=${{ steps.w.outputs.n }}
+          python -u bauen.py $N
+          mkdir -p aus; mv File_Nine_Folge$N.mp4 aus/
+          python -c "import json; print('File Nine, Episode $N: '+json.load(open('folgen/$N.json'))['name']+'. A fictional audio drama.')" > aus/File_Nine_Folge$N.txt
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 aus/File_Nine_Folge$N.mp4); echo "Dauer $D"
+          python -c "assert 150 < float('$D') < 700"
+      - uses: actions/upload-artifact@v4
+        if: steps.w.outputs.n != ''
+        with:
+          name: hoerserie
+          path: hoerserie/aus/
+          retention-days: 14
+      - name: Merken
+        if: steps.w.outputs.n != ''
+        run: |
+          echo ${{ steps.w.outputs.n }} > hoerserie/gebaut.txt
+          git add hoerserie/gebaut.txt; git commit -q -m "Hoerserie: Folge ${{ steps.w.outputs.n }} gebaut"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
