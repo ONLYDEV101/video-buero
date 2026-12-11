@@ -124,6 +124,70 @@ def schwenk(bild, t, aus, z0, dz, cwd):
         cwd=cwd)
 
 
+# ------------------------------------------------------------------ Einstieg "Modell -> echt" (User 11.12.: "Die Probe ist Bombe")
+HAKEN = "This is *NOT* a toy."
+
+
+def einstieg_modell(szenen, tmp, text0):
+    """Sucht das Archivfoto, das sich als Spielzeugmodell eignet, und legt foto.png (9:16) + toy.png an. False = alter Einstieg."""
+    import base64
+    from archiv_auto import _gemini
+    from nb3 import erzeugen
+    titel = []
+    for s in szenen:
+        titel += [x["datei"] for x in s.get("archiv") or [] if x.get("datei") and x["datei"] not in titel]
+    fotos, teile = [], []
+    for i, d in enumerate(titel[:4]):
+        p = os.path.join(tmp, f"kand{i}.png")
+        if not render.archivfoto(d, p):
+            continue
+        run(["ffmpeg", "-y", "-i", p, "-vf", "scale=640:-2", "-q:v", "4", p + ".jpg"])
+        teile.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(p + ".jpg", "rb").read()).decode()}})
+        fotos.append((p, d))
+    if not fotos:
+        return False
+    teile.append({"text": f"Photos are numbered from 0. Narration right after the opening line 'This is not a toy': \"{text0}\". "
+                  "Pick the ONE photo whose main subject is a single real VEHICLE, MACHINE, SHIP, AIRCRAFT, ROCKET, WEAPON SYSTEM or DEVICE "
+                  "that the narration is about and that would look great as a small tin toy model, and that stays clearly recognisable when the photo is "
+                  "cropped to a vertical 9:16 strip. Never pick people, portraits, documents, maps, places, rooms, buildings, "
+                  "human remains, wrecks with victims. If none fits answer -1. focus_x = horizontal centre of the subject, 0 (left) to 1 (right). "
+                  "subject = what it is, at most 8 words. JSON: {\"best\": number, \"focus_x\": number, \"subject\": \"...\"}"})
+    w = _gemini(teile)
+    if not isinstance(w, dict) or not 0 <= int(w.get("best", -1)) < len(fotos):
+        print("  Einstieg: kein Foto als Modell geeignet")
+        return False
+    p, datei = fotos[int(w["best"])]
+    fx = min(1.0, max(0.0, float(w.get("focus_x", 0.5))))
+    ziel, toy = os.path.join(tmp, "e_foto.png"), os.path.join(tmp, "e_toy.png")
+    run(["ffmpeg", "-y", "-i", p, "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,"
+         f"crop={W}:{H}:'min(max(iw*{fx}-{W}/2,0),iw-{W})':0,setsar=1", "-frames:v", "1", ziel])
+    run(["ffmpeg", "-y", "-i", ziel, "-vf", "scale=720:-2", "-q:v", "3", ziel + ".jpg"])
+    erzeugen("Use the reference photo only for composition. Photorealistic close-up photo of a small vintage TIN TOY model of exactly this "
+             f"subject ({str(w.get('subject', ''))[:80]}): same shape, same view, SAME size and SAME position in the frame as in the reference, so both "
+             "pictures line up perfectly. It stands on a wooden archive desk covered with old papers, warm desk lamp, shallow depth of field, "
+             "dark archive shelves blurred in the background. The desk edge is at the same height as the horizon or ground line in the reference. "
+             "Vertical 9:16. No text, no letters, no hands, no people, no watermark.", toy, [ziel + ".jpg"], "9:16")
+    print("  Einstieg: Modell ->", datei)
+    return True
+
+
+def einstieg_szenen(t0, t1, cwd):
+    """teil0 = Modell mit Zoom, teil1 = echtes Foto, weiche Deckung genau am Schnitt."""
+    def zoom(bild, t, formel, aus):
+        run(["ffmpeg", "-y", "-framerate", str(FPS), "-loop", "1", "-t", f"{t:.3f}", "-i", bild, "-vf",
+             f"scale={2 * W}:{2 * H}:force_original_aspect_ratio=increase,crop={2 * W}:{2 * H},zoompan=z='{formel}':x='(iw-iw/zoom)/2':"
+             f"y='(ih-ih/zoom)*0.55':d=1:s={W}x{H}:fps={FPS},scale=out_range=tv,setsar=1,format=yuv420p", "-t", f"{t:.3f}", "-an",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", aus], cwd=cwd)
+    n = max(1, round(t0 * FPS))
+    zoom("e_toy.png", t0, f"1+0.28*pow(min(on/{n},1),3)", "teil0.mp4")
+    zoom("e_toy.png", 0.2, "1.28", "e_a.mp4")
+    zoom("e_foto.png", t1, f"1.28-0.23*min(on/{round(min(t1, 2.2) * FPS)},1)", "e_b.mp4")
+    run(["ffmpeg", "-y", "-i", "e_a.mp4", "-i", "e_b.mp4", "-filter_complex",
+         "[0][1]xfade=transition=fade:duration=0.16:offset=0,drawtext=fontfile=fonts/Anton-Regular.ttf:text='REAL PHOTO':fontsize=44:fontcolor=white:"
+         "box=1:boxcolor=red@0.85:boxborderw=14:x=w-tw-50:y=h*0.58:enable='gte(t,0.15)',format=yuv420p",
+         "-t", f"{t1:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "teil1.mp4"], cwd=cwd)
+
+
 # ------------------------------------------------------------------ Moderator
 def mund_bilder(wav, a, b, zu, auf, start_frame):
     """Je Frame Mund auf/zu nach Lautstärke (klappend), ab und zu blinzeln."""
@@ -161,6 +225,14 @@ def episode(pfad):
     szenen = [dict(s) for s in ep["szenen"]] + [{"text": CTA_TEXT, "cta": True}]
     texte = [sauber(s["text"]) if not s.get("cta") else CTA_SPRECHEN for s in szenen]
     with tempfile.TemporaryDirectory() as tmp:
+        modell = False
+        try:
+            modell = einstieg_modell(szenen, tmp, texte[0])
+        except Exception as e:
+            print("  Einstieg Modell ging nicht:", str(e)[:200])
+        if modell:
+            szenen.insert(0, {"text": HAKEN, "modell": True})
+            texte.insert(0, sauber(HAKEN))
         shutil.copytree(os.path.join(BASIS, "fonts"), os.path.join(tmp, "fonts"))
         roh = os.path.join(tmp, "roh.wav")
         if not sprechen_ganz(" ".join(texte), roh):
@@ -175,7 +247,7 @@ def episode(pfad):
 
         # 10.12. (User): Der Wechsel Comic -> echtes Foto muss in der ersten Sekunde kommen (entscheidet, ob jemand bleibt).
         # Hat Szene 1 kein eigenes Archivfoto, leiht sie sich das erste aus einer späteren Szene.
-        if not any(x.get("datei") for x in szenen[0].get("archiv") or []):
+        if not modell and not any(x.get("datei") for x in szenen[0].get("archiv") or []):
             for s in szenen[1:]:
                 treffer = [x for x in s.get("archiv") or [] if x.get("datei")]
                 if treffer:
@@ -189,11 +261,17 @@ def episode(pfad):
             t = b - a
             ziel = f"teil{k}.mp4"
             foto = None
-            for arch in (sz.get("archiv") or []):
+            for arch in (sz.get("archiv") or []) if not (modell and k < 2) else []:
                 if arch.get("datei") and render.archivfoto(arch["datei"], os.path.join(tmp, f"foto{k}.png")):
                     foto = os.path.join(tmp, f"foto{k}.png"); break
             zeich = os.path.join(tmp, f"z{k}.png")
-            if sz.get("cta"):
+            if modell and k < 2:
+                ok = False
+                if k == 0:
+                    shutil.copy(os.path.join(tmp, "e_toy.png"), zeich)
+                    einstieg_szenen(t, grenzen[2] - grenzen[1], tmp)
+                    zeichnungen += 1
+            elif sz.get("cta"):
                 quelle = os.path.join(tmp, "z0.png")
                 ok = os.path.exists(quelle)
                 if ok:
@@ -203,7 +281,9 @@ def episode(pfad):
             else:
                 ok = zeichnung_aus_text(ep.get("titel", ""), texte[k], zeich)
             zeichnungen += ok and not sz.get("cta")
-            if ok and foto and t > (1.4 if k == 0 else 2.2):
+            if modell and k < 2:
+                pass                            # teil0/teil1 sind schon gebaut
+            elif ok and foto and t > (1.4 if k == 0 else 2.2):
                 h = 0.6 if k == 0 else min(t * 0.5, 1.0) if k <= 2 else t * 0.5
                 x = 0.35 if k <= 2 else 0.8          # Dauer der Kreis-Aufdeckung
                 schwenk(zeich, h + x, f"z{k}.mp4", 1.0, 0.03, tmp)
@@ -243,10 +323,18 @@ def episode(pfad):
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "liste.txt", "-c", "copy", "bild.mp4"], cwd=tmp)
 
         ziel = os.path.join(OUT, f"{eid}.mp4")
+        ton = "[2]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        if modell:                              # Zischen vor dem Schnitt, dumpfer Schlag auf dem Schnitt
+            w, b = int(max(0, grenzen[1] - 0.6) * 1000), int(grenzen[1] * 1000)
+            ton = ("[2]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[s];"
+                   "anoisesrc=c=pink:a=0.6:d=0.7:r=44100,highpass=f=300,lowpass=f=5000,afade=t=in:d=0.5:curve=exp,"
+                   f"afade=t=out:st=0.55:d=0.15,volume=0.35,adelay={w}[w];"
+                   f"sine=f=55:d=1.2:r=44100,afade=t=out:d=1.2,volume=2.5,adelay={b}[b];"
+                   "[s][w][b]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.84:level=0[a]")
         run(["ffmpeg", "-y", "-i", "bild.mp4", "-i", "mod.mp4", "-i", "stimme.wav", "-filter_complex",
              "[1]chromakey=0x00FF00:0.16:0.06,despill=green[m];"
-             "[0][m]overlay=x=-30:y=H-h+40+8*sin(t*2.2):eof_action=repeat," + ",".join(filt) + ",scale=out_range=tv,format=yuv420p[v];"
-             "[2]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+             "[0][m]overlay=x=-30:y=H-h+40+8*sin(t*2.2):eof_action=repeat" + (f":enable='gte(t,{grenzen[1]:.2f})'" if modell else "") + "," + ",".join(filt) + ",scale=out_range=tv,format=yuv420p[v];"
+             + ton,
              "-map", "[v]", "-map", "[a]", "-t", f"{gesamt:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
              "-maxrate", "8M", "-bufsize", "16M", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ac", "2",
              "-movflags", "+faststart", ziel], cwd=tmp)

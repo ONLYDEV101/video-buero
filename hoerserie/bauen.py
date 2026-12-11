@@ -178,6 +178,7 @@ ev(0,ENDE+1,"K","FICTION  ·  AUDIO DRAMA")
 ev(*titel,"T","{\\fad(250,500)\\t(0,6000,\\fscx108\\fscy108)}"+mod.TITEL); ev(titel[0]+1.2,titel[1],"U","{\\fad(400,400)\\fnAnton\\fs44}"+mod.UNTER)
 ev(ENDE-5.5,ENDE+1,"T","{\\fad(400,400)\\fs110}"+mod.VOR[0]+"\\N{\\fs64}"+mod.VOR[1])
 open(f"{D}/u.ass","w",encoding="utf-8").write("\n".join(L))
+json.dump({"bild":bild,"titel":titel,"ende":N/SR,"unt":unt},open(f"{D}/plan.json","w",encoding="utf-8"))   # fuer hochkant.py
 if "--nurton" in sys.argv: sys.exit()
 # ---- Video
 FPS=30; seg=[]

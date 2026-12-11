@@ -1,0 +1,84 @@
+name: Hoerserie posten
+# 11.12.2026 (User: "da muessen die neuen sachen doch auch scheduled werden"): taeglich eine File-Nine-Folge
+# ganz auf YouTube, dazu ein Hochkant-Teaser als YouTube Short, Instagram Reel und TikTok. Immer als FICTION markiert.
+on:
+  schedule:
+    - cron: "13 17 * * *"      # zwischen den beiden Akten-Videos (~15 und ~21 UTC)
+    - cron: "43 18 * * *"      # Ersatzlauf / holt fehlgeschlagene Plattformen nach
+  workflow_dispatch:
+    inputs:
+      posten:
+        description: "Wirklich posten? (sonst nur bauen)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: hoerserie-posten
+  cancel-in-progress: false
+jobs:
+  posten:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      POSTEN: ${{ github.event_name == 'schedule' || github.event.inputs.posten == 'true' }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_BUSINESS_ID: "1910359486633208"
+      STORIES: "false"
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      TIKTOK_ACCOUNT_ID: 6b064d9ed64beccc742452ae
+      TIKTOK_MODUS: oeffentlich
+      TIKTOK_ZUSTIMMUNG: "ja"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Folge bestimmen
+        id: w
+        run: |
+          git pull -q --ff-only || true
+          N=$(python3 hoerserie/posten.py naechste); echo "Folge: ${N:-keine}"; echo "n=$N" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.w.outputs.n != ''
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge
+        if: steps.w.outputs.n != ''
+        run: |
+          for v in 1 2 3 4 5; do
+            curl -sfL --retry 3 -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && tar xJf /tmp/ff.tar.xz -C /tmp && break
+            sleep 60
+          done
+          test -x /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffmpeg
+          echo "/tmp/ffmpeg-master-latest-linux64-gpl/bin" >> "$GITHUB_PATH"
+          (timeout 120 sudo apt-get install -y -qq fonts-liberation || true)
+          pip install -q edge-tts==7.3.1 numpy scipy
+      - name: Folge und Teaser bauen
+        if: steps.w.outputs.n != ''
+        working-directory: hoerserie
+        run: |
+          N=${{ steps.w.outputs.n }}
+          python pruefen.py $N
+          python -u bauen.py $N
+          python -u hochkant.py $N
+          mv File_Nine_Folge$N.mp4 aus/doku_filenine_$N.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 aus/doku_filenine_$N.mp4)
+          K=$(ffprobe -v error -show_entries format=duration -of csv=p=0 aus/filenine_$N.mp4); echo "ganz $D, kurz $K"
+          python -c "assert 150 < float('$D') < 700 and 18 < float('$K') < 60"
+      - uses: actions/upload-artifact@v4
+        if: steps.w.outputs.n != ''
+        with:
+          name: filenine-post
+          path: hoerserie/aus/
+          retention-days: 7
+      - name: Posten (YouTube, Instagram, TikTok)
+        if: steps.w.outputs.n != '' && env.POSTEN == 'true'
+        run: python -u hoerserie/posten.py ${{ steps.w.outputs.n }}
+      - name: Merken
+        if: always() && steps.w.outputs.n != '' && env.POSTEN == 'true'
+        run: |
+          git config user.name "video-buero-bot"; git config user.email "actions@users.noreply.github.com"
+          git add hoerserie/gepostet.json && git commit -q -m "Hoerserie auf YT/IG/TT: Folge ${{ steps.w.outputs.n }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
