@@ -1,6 +1,6 @@
 Konto: @redacted.files.true (Portfolio IG_BUSINESS_ID)
 KONTO @redacted.files.true: 5 Follower, 61 Beiträge
-{"zeit": "2026-12-11T21:28", "typ": "VIDEO", "titel": "Ninety-nine men, one submarine, no clear answer. The Navy fo", "likes": 0, "kommentare": 0, "views": 30, "reach": 24, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 8721, "ig_reels_video_view_total_time": 209326}
+{"zeit": "2026-12-11T21:28", "typ": "VIDEO", "titel": "Ninety-nine men, one submarine, no clear answer. The Navy fo", "likes": 0, "kommentare": 0, "views": 47, "reach": 39, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 7587, "ig_reels_video_view_total_time": 303511}
 {"zeit": "2026-12-11T17:22", "typ": "VIDEO", "titel": "At two seventeen in the morning, a telephone started ringing", "likes": 1, "kommentare": 0, "views": 6, "reach": 6, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 1561, "ig_reels_video_view_total_time": 9370}
 {"zeit": "2026-12-11T15:53", "typ": "VIDEO", "titel": "No landing strip, no helicopter, just a balloon and a hook. ", "likes": 1, "kommentare": 0, "views": 131, "reach": 113, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 5118, "ig_reels_video_view_total_time": 583540}
 {"zeit": "2026-12-10T20:30", "typ": "VIDEO", "titel": "An island on the map, then a hole in the sea. Ivy Mike was t", "likes": 1, "kommentare": 0, "views": 94, "reach": 87, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 5859, "ig_reels_video_view_total_time": 527373}
@@ -60,7 +60,7 @@ KONTO @redacted.files.true: 5 Follower, 61 Beiträge
 {"zeit": "2026-11-23T02:47", "typ": "VIDEO", "titel": "Operation Paperclip brought over 1,600 German scientists – m", "likes": 0, "kommentare": 0, "views": 8, "reach": 4, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 2949, "ig_reels_video_view_total_time": 14746}
 {"zeit": "2026-11-23T01:44", "typ": "VIDEO", "titel": "Operation Northwoods (1962): the Joint Chiefs of Staff propo", "likes": 0, "kommentare": 0, "views": 4, "reach": 3, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4245, "ig_reels_video_view_total_time": 16983}
 {"zeit": "2026-11-22T22:20", "typ": "VIDEO", "titel": "MKUltra was real – declassified and confirmed by the U.S. Se", "likes": 0, "kommentare": 0, "views": 133, "reach": 117, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 13121, "ig_reels_video_view_total_time": 1574612}
-YOUTUBE The Archivist | True Secret Files: 10 Abos, 17671 Aufrufe, 84 Videos
+YOUTUBE The Archivist | True Secret Files: 10 Abos, 17670 Aufrufe, 84 Videos
 YT {"zeit": "2026-12-11T21:29", "titel": "99 Men Vanished On One Submarine #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-11T17:21", "titel": "The Voice On The Tape | Fiction #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-11T17:21", "titel": "The Voice On The Tape | FILE NINE Ep. 1 (Fiction A", "views": "0", "likes": "0", "kommentare": "0"}
