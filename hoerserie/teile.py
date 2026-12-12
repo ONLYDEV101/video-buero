@@ -1,4 +1,4 @@
-"""TEST (12.12., noch nicht freigegeben): ganze Folge hochkant in 2 Teilen (je >1 min, TikTok-Creator-Rewards-tauglich).
+"""Seit 12.12. live (User-OK): TikTok bekommt statt Teaser die ganze Folge hochkant in 2 Teilen (je >1 min, TikTok-Creator-Rewards-tauglich).
 Im Ordner hoerserie/, nach bauen.py N: python teile.py N -> aus/teil_N_1.mp4, aus/teil_N_2.mp4
 Teil 1 endet am Satzende nahe der Mitte mit Karte "PART 2 ->", Teil 2 startet mit kurzem "PREVIOUSLY"-Schnipsel."""
 import json, os, subprocess, sys
@@ -64,6 +64,9 @@ teil(1, 0, S)
 letzter = max((u for u in U if u[1] <= S), key=lambda u: u[1])
 teil(2, S, ENDE, vorspann=(max(0, letzter[0] - .2), S))
 haken = U[0][3]
-open(f"aus/teil_{F}.txt", "w", encoding="utf-8").write(
-    f"Part 1/2: {haken}\n\nFILE NINE, episode {F}: {J['name']}. A fictional audio drama in parts. Follow so you don't miss part 2.\n\nThis story is fiction. AI voices & images.\n\n#audiodrama #fiction #mystery #thriller #storytime #part1")
+tags = "#audiodrama #fiction #mystery #thriller #storytime"
+open(f"aus/teil_{F}_1.txt", "w", encoding="utf-8").write(
+    f"Part 1/2: {haken}\n\nFILE NINE, episode {F}: {J['name']}. A fictional audio drama in parts. Part 2 is on my profile.\n\nThis story is fiction. AI voices & images.\n\n{tags} #part1")
+open(f"aus/teil_{F}_2.txt", "w", encoding="utf-8").write(
+    f"Part 2/2: FILE NINE, episode {F}: {J['name']}. Watch part 1 first. Follow for the next episode.\n\nThis story is fiction. AI voices & images.\n\n{tags} #part2")
 print("Schnitt bei %.1f von %.1f s" % (S, ENDE))

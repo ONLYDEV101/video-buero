@@ -36,6 +36,15 @@ def schritt(k,f):
 def ig():
     import post_instagram as I; I.posten(KURZ)
 def tt():
-    import post_tiktok as T; T.posten(KURZ)
+    # 12.12. (User-OK): ganze Folge in 2 Teilen (je >1 min), Teil 2 zehn Minuten spaeter; fehlt etwas -> Teaser
+    import post_tiktok as T
+    t1,t2=A+f"teil_{N}_1.mp4",A+f"teil_{N}_2.mp4"
+    if not (os.path.exists(t1) and os.path.exists(t2)): T.posten(KURZ); return
+    if not s.get("tt1"): T.posten(t1); s["tt1"]=True; merk()
+    if not s.get("tt2"):
+        os.environ["TIKTOK_ZEIT"]=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        try: T.posten(t2)
+        finally: os.environ.pop("TIKTOK_ZEIT",None)
+        s["tt2"]=True; merk()
 schritt("yt",lambda:Y.hochladen(GANZ)); schritt("ig",ig); schritt("tt",tt)
 sys.exit(not all(s.get(k) for k in SCHRITTE))

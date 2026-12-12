@@ -63,6 +63,7 @@ jobs:
           python pruefen.py $N
           python -u bauen.py $N
           python -u hochkant.py $N
+          python -u teile.py $N || echo "::warning::Teile fehlgeschlagen, TikTok bekommt Teaser"
           mv File_Nine_Folge$N.mp4 aus/doku_filenine_$N.mp4
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 aus/doku_filenine_$N.mp4)
           K=$(ffprobe -v error -show_entries format=duration -of csv=p=0 aus/filenine_$N.mp4); echo "ganz $D, kurz $K"
