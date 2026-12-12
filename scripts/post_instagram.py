@@ -55,8 +55,22 @@ def konto_finden(token):
     raise RuntimeError("Kein Instagram-Konto zum Token gefunden – Secret IG_USER_ID setzen")
 
 
+def kleiner(video):
+    """12.12.: Meta lehnt manche laengeren/groesseren Videos dauerhaft ab (ProcessingFailedError,
+    z. B. 69-76 s bei ~28 MB). Dann neu kodieren: kleinere Bitrate, 48 kHz Ton, sauberer Farbraum."""
+    import subprocess
+    ziel = os.path.splitext(video)[0] + "_ig.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-profile:v", "high",
+                    "-level", "4.1", "-preset", "medium", "-crf", "24", "-maxrate", "2500k", "-bufsize", "5000k",
+                    "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                    "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", ziel], check=True)
+    print(f"Neu kodiert fuer Instagram: {os.path.getsize(video)//1000000} MB -> {os.path.getsize(ziel)//1000000} MB")
+    return ziel
+
+
 def hochladen(token, nutzer, video, felder, versuche=3):
-    """Mit Wiederholung: Meta meldet gelegentlich ProcessingFailedError beim Upload."""
+    """Mit Wiederholung: Meta meldet gelegentlich ProcessingFailedError beim Upload.
+    Ab dem 2. Fehlschlag wird eine kleiner kodierte Fassung hochgeladen."""
     for i in range(versuche):
         try:
             return _hochladen(token, nutzer, video, felder)
@@ -64,6 +78,11 @@ def hochladen(token, nutzer, video, felder, versuche=3):
             if i == versuche - 1:
                 raise
             print(f"Upload-Versuch {i+1} fehlgeschlagen ({str(e)[:160]}), neuer Versuch in 60 s")
+            if i == 0 and "ProcessingFailed" in str(e) and not video.endswith("_ig.mp4"):
+                try:
+                    video = kleiner(video)
+                except Exception as k:
+                    print(f"Neu kodieren ging nicht: {k}")
             time.sleep(60)
 
 
