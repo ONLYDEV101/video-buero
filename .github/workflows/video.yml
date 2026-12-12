@@ -163,6 +163,10 @@ jobs:
         run: |
           # 12.12. (User: "mach was sinnvoll"): seit 07.12. bekommen YT-Uploads 0 Aufrufe (Drosselung) ->
           # YouTube nur noch 1 Folge/Tag (Abendlauf). IG/TikTok bleiben bei 2.
+          # 12.12. (User-OK): Shorts-Pause bis einschl. 19.12. (Kanal erholen lassen); File-Nine-Folgen laufen weiter ueber hoerserie_posten.yml
+          if [ "${{ github.event.inputs.youtube }}" != "true" ] && [ "$(date -u +%Y%m%d)" -lt 20261220 ]; then
+            echo "YouTube-Shorts pausiert bis 19.12."; exit 0
+          fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 19 ]; then
             echo "YouTube: Nachmittagslauf ausgelassen (nur 1 Upload/Tag)"; exit 0
           fi

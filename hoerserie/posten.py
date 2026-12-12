@@ -34,7 +34,9 @@ def schritt(k,f):
     except BaseException as e: print("::warning::File Nine",k,"ging nicht:",str(e)[:400])
     merk()
 def ig():
-    import post_instagram as I; I.posten(KURZ)
+    # 12.12. (User-OK): Teaser lief auf IG schlecht (3-9 Aufrufe) -> Teil 1 der Folge wie auf TikTok; fehlt er -> Teaser
+    import post_instagram as I
+    t1=A+f"teil_{N}_1.mp4"; I.posten(t1 if os.path.exists(t1) else KURZ)
 def tt():
     # 12.12. (User-OK): ganze Folge in 2 Teilen (je >1 min), Teil 2 zehn Minuten spaeter; fehlt etwas -> Teaser
     import post_tiktok as T
