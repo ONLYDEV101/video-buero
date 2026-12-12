@@ -36,7 +36,11 @@ def schritt(k,f):
 def ig():
     # 12.12. (User-OK): Teaser lief auf IG schlecht (3-9 Aufrufe) -> Teil 1 der Folge wie auf TikTok; fehlt er -> Teaser
     import post_instagram as I
-    t1=A+f"teil_{N}_1.mp4"; I.posten(t1 if os.path.exists(t1) else KURZ)
+    t1=A+f"teil_{N}_1.mp4"
+    if os.path.exists(t1):
+        try: return I.posten(t1)
+        except Exception as e: print("::warning::IG nimmt Teil 1 nicht an, nehme Teaser:",str(e)[:200])
+    I.posten(KURZ)
 def tt():
     # 12.12. (User-OK): ganze Folge in 2 Teilen (je >1 min), Teil 2 zehn Minuten spaeter; fehlt etwas -> Teaser
     import post_tiktok as T
