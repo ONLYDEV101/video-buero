@@ -161,6 +161,11 @@ jobs:
         if: (steps.post.conclusion == 'success' || github.event.inputs.youtube == 'true') && env.YT_REFRESH_TOKEN != ''
         continue-on-error: true
         run: |
+          # 12.12. (User: "mach was sinnvoll"): seit 07.12. bekommen YT-Uploads 0 Aufrufe (Drosselung) ->
+          # YouTube nur noch 1 Folge/Tag (Abendlauf). IG/TikTok bleiben bei 2.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 19 ]; then
+            echo "YouTube: Nachmittagslauf ausgelassen (nur 1 Upload/Tag)"; exit 0
+          fi
           python -u scripts/post_youtube.py out/*.mp4
 
       - name: TikTok öffentlich (automatisch, 4 am Tag)

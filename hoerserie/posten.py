@@ -3,7 +3,8 @@ Merkt jeden Schritt in hoerserie/gepostet.json, damit nichts doppelt hochgeht. U
 import datetime,json,os,re,sys
 sys.path.insert(0,"scripts"); M="hoerserie/gepostet.json"
 stand=json.load(open(M,encoding="utf-8")) if os.path.exists(M) else {}
-SCHRITTE=("yt","short","ig","tt"); heute=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+# 12.12.: kein File-Nine-Short mehr auf YouTube (YT drosselt, Teaser hielt nur 1,7 s) -> nur volle Folge
+SCHRITTE=("yt","ig","tt"); heute=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 if sys.argv[1]=="naechste":
     gebaut=int(open("hoerserie/gebaut.txt").read()); n=""
     for i in range(1,gebaut+1):
@@ -36,5 +37,5 @@ def ig():
     import post_instagram as I; I.posten(KURZ)
 def tt():
     import post_tiktok as T; T.posten(KURZ)
-schritt("yt",lambda:Y.hochladen(GANZ)); schritt("short",lambda:Y.hochladen(KURZ)); schritt("ig",ig); schritt("tt",tt)
+schritt("yt",lambda:Y.hochladen(GANZ)); schritt("ig",ig); schritt("tt",tt)
 sys.exit(not all(s.get(k) for k in SCHRITTE))
