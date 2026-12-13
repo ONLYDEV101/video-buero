@@ -8,12 +8,12 @@ ENDE = P["ende"]; U = P["unt"]
 # Schnitt: Satzende, das der Mitte am nächsten liegt (mind. 70 s pro Teil)
 mitte = ENDE / 2
 S = min((u[1] + .35 for u in U if 70 < u[1] < ENDE - 70), key=lambda s: abs(s - mitte))
-KARTE = 3.0
+KARTE = 4.0
 MITTE = {1: .5, 16: .36, 9: .45, 3: .42, 6: .4, 2: .5, 12: .72}
 def z(s): return "0:%02d:%05.2f" % (s // 60, s % 60)
 KOPF = ["[Script Info]", "PlayResX: 1080", "PlayResY: 1920", "[V4+ Styles]", "Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV",
         "Style: U,Anton,82,&H00FFFFFF,&H00000000,&H00000000,0,1,6,3,2,110,150,560", "Style: K,Anton,40,&H00D7EAF3,&H00000000,&H00000000,0,1,3,1,8,0,0,150",
-        "Style: T,Anton,170,&H00D7EAF3,&H00000000,&H00000000,0,1,6,4,5,60,60,0", "Style: P,Anton,64,&H0000D7FF,&H00000000,&H00000000,0,1,4,2,8,0,0,260",
+        "Style: T,Anton,170,&H00D7EAF3,&H00000000,&H00000000,0,1,6,4,5,60,60,0", "Style: P,Anton,64,&H0000D7FF,&H00000000,&H00000000,0,1,4,2,8,0,0,260", "Style: B,Anton,80,&H0000D7FF,&H50000000,&H50000000,0,3,18,0,8,0,0,250",
         "[Events]", "Format: Layer,Start,End,Style,Text"]
 
 def teil(nr, a0, a1, vorspann=None):
@@ -30,7 +30,10 @@ def teil(nr, a0, a1, vorspann=None):
         off += e - a
     L.append(f"Dialogue: 0,{z(0)},{z(GES)},K,FILE NINE  ·  EP {F}  ·  PART {nr}/2  ·  FICTION")
     if vorspann: L.append(f"Dialogue: 0,{z(0)},{z(vorspann[1] - vorspann[0])},P,PREVIOUSLY...")
-    if nr == 1: L.append(f"Dialogue: 0,{z(dauer_ton)},{z(GES)},T," + "{\\fad(120,0)}PART 2\\N{\\fs80}→ ON MY PROFILE")
+    if nr == 1:
+        # 13.12. (User-OK): nur ~1/3 sah Teil 2 -> Hinweis schon in den letzten 25 s dauerhaft oben + laengere Endkarte
+        L.append(f"Dialogue: 0,{z(max(0, dauer_ton - 25))},{z(dauer_ton)},B," + "{\\fad(300,0)}PART 2 IS LIVE → TAP MY PROFILE")
+        L.append(f"Dialogue: 0,{z(dauer_ton)},{z(GES)},T," + "{\\fad(120,0)\\fs120}WHAT HAPPENS NEXT?\\N{\\fs90\\c&H0000D7FF&}PART 2 → ON MY PROFILE")
     open(f"{D}/teil{nr}.ass", "w", encoding="utf-8").write("\n".join(L))
     # Bilder: Bildwechsel aus dem Plan, auf die Stücke umgerechnet, lange Standbilder alle ~6 s neu ausgeschnitten
     seg = []; off = 0
