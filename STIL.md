@@ -10,6 +10,12 @@ Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwö
 - **Zum Nachdenken bringen** (User 09.12.): spannende Themen mit einer offenen Frage, über die man diskutieren will – „Was hättest du getan?“, „Wie konnte das niemand merken?“, „Könnte das heute wieder passieren?“. Jede Folge braucht einen Aha-Moment (überraschende Tatsache, die man weitererzählen will) und eine Schlussfrage mit echter Meinungsfrage, kein Ja/Nein-Quiz.
 - `stil` nicht setzen (alter Stilwechsel ist abgelöst).
 
+## NEU 13.12.2026 (User: „neue Themen, neue Verschwörungstheorien einbauen, der Kanal nimmt Fahrt auf“) – gilt VOR den Gewichtungen weiter unten
+- **Abwechslung zuerst:** Zuschauer empfinden die vielen Atombomben-/Kalter-Krieg-Folgen als Wiederholung. Pro 8 Folgen höchstens **2 Atom-/Bomben-Themen** (verlorene Bomben, Atomtests, Raketen) und nie 2 davon direkt hintereinander. Die Regel „6–7 von 8 Kalter Krieg“ (09.12.) ist damit aufgehoben.
+- **Neue Säule „Verschwörungstheorien geprüft“:** ca. 2 von 8 Folgen nehmen eine bekannte Verschwörungstheorie (Philadelphia Experiment, Operation Highjump/Antarktis, Montauk, Mondlandung usw.) und zeigen: was behauptet wird → was die Akten wirklich sagen → offene Frage. Immer klar trennen zwischen Behauptung und belegter Tatsache; nie eine Theorie als wahr darstellen. Gesundheits-/Impf-/Wahl-Themen bleiben tabu.
+- Rest-Mix pro 8 Folgen: ca. 2 wahre Verschwörungen/Staatsgeheimnisse (nicht nur USA: auch UK, Frankreich, Sowjetunion, Japan, Neuseeland …), 2 Spionage/Täuschung (Doppelagenten, Fälschungen, Tarnoperationen), 2 „unfassbar & wahr“ (bizarre Unglücke, Firmen-Vertuschungen mit Urteil, Überlebens-Wunder).
+- **Doppelt-Check verschärft:** vor dem Schreiben auch `dokus/gepostet/`, `dokus/warteschlange/` und die Titel in `statistik/aktuell.txt` prüfen; kein Thema, das in den letzten 30 Tagen als Folge ODER Doku lief (z. B. Palomares lief als Folge und am 12.12. noch mal als Doku).
+
 ## Themen-Mix (pro Tag abwechseln, nie 2× dieselbe Kategorie hintereinander)
 1. **Verschwörungen, die wahr waren** (MKUltra, Northwoods, COINTELPRO, Tuskegee …)
 2. **Staatsgeheimnisse** – geheime Bunker/Basen, geheime Programme, die jahrzehntelang geleugnet wurden (Area 51 offiziell bestätigt 2013, Project Greek Island, Operation Mockingbird, Project Azorian, Stargate-Programm …)

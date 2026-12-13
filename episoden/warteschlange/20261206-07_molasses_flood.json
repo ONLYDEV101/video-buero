@@ -1,0 +1,65 @@
+{
+ "id": "20261206-07_molasses_flood",
+ "sprache": "en",
+ "label": "Unsolved Mystery",
+ "titel": "A Wave Of Molasses",
+ "yt_titel": "How Did 2.3 Million Gallons Of Molasses Kill 21?",
+ "hook_kurz": "STICKY DEATH",
+ "klang": "voll",
+ "format": "kurz",
+ "szenen": [
+  {
+   "text": "A wave of *molasses* swept through Boston.",
+   "suche": [
+    "boston street",
+    "flood street"
+   ]
+  },
+  {
+   "text": "1919. A tank holding *2.3 million gallons* burst open.",
+   "suche": [
+    "storage tank",
+    "old factory"
+   ]
+  },
+  {
+   "text": "The wave was up to 25 feet tall. *21 people* died.",
+   "suche": [
+    "debris street",
+    "old photograph"
+   ]
+  },
+  {
+   "text": "A court later ruled the tank was *unsafe* from day one.",
+   "suche": [
+    "courthouse",
+    "old documents"
+   ]
+  },
+  {
+   "text": "Who should pay when *cheap building* kills?",
+   "suche": [
+    "construction steel",
+    "city skyline"
+   ]
+  }
+ ],
+ "caption": "It sounds like a joke. It wasn't. Who do you think should be held responsible when companies cut corners? Tell us below. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#molassesflood",
+  "#boston",
+  "#truestory",
+  "#history",
+  "#disaster"
+ ],
+ "quellen": [
+  "Puleo, S. (2003): 'Dark Tide: The Great Boston Molasses Flood of 1919'",
+  "Massachusetts Superior Court auditor Hugh Ogden report (1925)"
+ ],
+ "story_frage": "A wave of molasses once killed 21 people in Boston.",
+ "archiv_begriffe": [
+  "Great Molasses Flood 1919",
+  "Boston molasses disaster"
+ ],
+ "buch_suche": "Dark Tide Boston molasses flood book"
+}
