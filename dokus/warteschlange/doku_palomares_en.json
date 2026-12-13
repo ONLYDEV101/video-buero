@@ -1,0 +1,820 @@
+{
+ "id": "doku_palomares_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "4 Hydrogen Bombs Fell On A Spanish Village. The Plutonium Is Still There | Documentary",
+ "beschreibung": "On 17 January 1966, an American B-52 bomber collided with a tanker over southern Spain and dropped four hydrogen bombs on and around the village of Palomares. Two broke open and scattered plutonium across the fields, one vanished into the Mediterranean for eighty days, and sixty years later part of the contaminated soil is still behind a fence. This is the documented story of the Palomares accident: the airborne alert, the hunt with the submersible Alvin, the ambassador's swim, the sick veterans and the cleanup that was promised but never finished.\n\nChapters:\n0:00 Four bombs over Spain\n1:04 The bombers that never landed\n2:54 Collision at 31,000 feet\n4:26 Plutonium in the fields\n6:19 The bomb in the sea\n8:12 The swim\n9:35 The soil that stayed\n11:34 Who is responsible?\n13:19 What it means for you\n\nNo nuclear explosion occurred at Palomares. Spain's nuclear safety council states that the accident did not affect residents' health; health effects among U.S. cleanup veterans remain disputed between veterans and the U.S. Air Force. As of our research (December 2026), we found no report of a binding U.S.-Spain cleanup agreement.",
+ "hashtags": [
+  "#documentary",
+  "#coldwar",
+  "#nuclear",
+  "#palomares",
+  "#brokenarrow"
+ ],
+ "quellen": [
+  "U.S. Department of Veterans Affairs, 'Palomares, Spain' radiation exposure page; Federal Register, VA final rule 'Updating Presumptive Radiation Locations Based on the PACT Act', 13 March 2023",
+  "Woods Hole Oceanographic Institution, Oceanus: 'The story of Little Alvin and the lost H-bomb'",
+  "U.S. Government Accountability Office, GAO-24-104082, 'Nuclear Waste: Changing Conditions May Affect Future Management of Contamination Deposited Abroad during U.S. Cold War Activities', January 2024",
+  "U.S. Air Force Safety Center, Palomares Dose Assessment Report, 7 July 2020",
+  "U.S. Court of Appeals for the Federal Circuit, Skaar v. McDonough, No. 21-1757, 8 September 2022; U.S. Supreme Court, docket No. 22-815 (certiorari denied, 2023)",
+  "Consejo de Seguridad Nuclear (CSN), 'Palomares: desde el accidente al plan de restauración' and specific radiological surveillance programmes; U.S. DOE, Spain (Palomares) program page (archived 2009)",
+  "The New York Times, Dave Philipps, 'Decades Later, Sickness Among Airmen After a Hydrogen Bomb Accident', June 2016",
+  "The Diplomat in Spain on the Spain-U.S. declaration of intent of 19 October 2015 and Spain's 2023 request; Infobae/Europa Press on the Spanish Senate motion, 16 March 2026; Press Digital on CIEMAT at the 60th anniversary, 18 January 2026",
+  "Associated Press report of 8 March 1966 (via Papers Past, The Press, Christchurch) on the ambassador's swim; 'El baño del ministro y el embajador: Fraga y Duke en Palomares, 1966', Universidad Complutense de Madrid journals",
+  "NPR, 'For 50 Years, Nuclear Bomb Lost In Watery Grave', 3 February 2008; Air & Space Forces Magazine, 'The Perils of Chrome Dome', August 2011"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "On the morning of the seventeenth of January 1966, a fisherman named Francisco Simó Orts was at sea off the coast of southern Spain when fire and wreckage began falling from the sky. Then he saw something else. A large parachute, drifting slowly down into the water, carrying an object he could not identify.",
+   "bilder": [
+    {
+     "suche": [
+      "fishing boat mediterranean sea",
+      "old fishing boat sea"
+     ]
+    },
+    {
+     "suche": [
+      "parachute sky",
+      "smoke in sky"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "What Francisco had seen was a hydrogen bomb. One of four that had just fallen from an American bomber over the village of Palomares. Three landed on the ground. Two of those broke open and scattered plutonium across the fields. The fourth vanished into the Mediterranean.",
+   "bilder": [
+    {
+     "archiv": "File:Recovered Mk 28RI bomb.JPG",
+     "hinweis": "The bomb from the sea, 1966",
+     "suche": [
+      "military bomb museum",
+      "deep ocean underwater"
+     ]
+    },
+    {
+     "karte": "4 H-BOMBS",
+     "unter": "17 January 1966, Palomares, Spain"
+    }
+   ]
+  },
+  {
+   "text": "It took eighty days, a fleet of warships and a tiny submarine to get that bomb back. But the plutonium on land never fully left. Sixty years later, part of it is still there, behind a fence. So how did the most powerful military on earth drop four nuclear weapons on a friendly country, and why has nobody finished cleaning up?",
+   "bilder": [
+    {
+     "archiv": "File:1966 Palomares B-52 crash - recovered H-bomb.jpg",
+     "hinweis": "Recovered H-bomb, April 1966",
+     "suche": [
+      "navy ship deck",
+      "warship sea"
+     ]
+    },
+    {
+     "suche": [
+      "fence dry field spain",
+      "barbed wire fence field"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Bombers That Never Landed"
+  },
+  {
+   "text": "To understand Palomares, you have to understand a strategy that sounds almost unbelievable today. In the nineteen sixties, the United States Strategic Air Command kept bombers loaded with nuclear weapons in the air around the clock. If the Soviet Union launched a surprise attack, some bombers would already be airborne and could strike back.",
+   "bilder": [
+    {
+     "archiv": "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+     "hinweis": "Cuban Missile Crisis, 1962",
+     "suche": [
+      "cold war meeting room",
+      "old government office"
+     ]
+    },
+    {
+     "archiv": "File:USAF Boeing B-52 Stratofortress flying in blue sky.jpg",
+     "hinweis": "Archive: B-52 bomber",
+     "suche": [
+      "bomber airplane sky",
+      "military jet sky"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The airborne alert was known as Operation Chrome Dome. Day after day, B fifty two bombers took off from bases in the United States, flew long routes toward the edges of the Soviet bloc, and came home again, around twenty four hours later. They carried live thermonuclear bombs.",
+   "bilder": [
+    {
+     "archiv": "File:USAF Boeing B-52 Stratofortress flying overhead with open bomb bay door.jpg",
+     "hinweis": "Archive: B-52, bomb bay open",
+     "suche": [
+      "bomber airplane flying",
+      "military aircraft"
+     ]
+    },
+    {
+     "karte": "24 HOURS",
+     "unter": "airborne, with live H-bombs"
+    }
+   ]
+  },
+  {
+   "text": "One southern route crossed the Atlantic and ran over the Mediterranean. Flights that long needed fuel in the air. So over Spain, the bombers met flying tankers from the base at Morón, near Seville. Spain's dictator, Francisco Franco, had allowed American bases on Spanish soil since the nineteen fifties, in exchange for aid.",
+   "bilder": [
+    {
+     "suche": [
+      "seville spain old town",
+      "spanish airfield"
+     ]
+    },
+    {
+     "archiv": "File:KC-135A refuels B-52D during Vietnam War.jpg",
+     "hinweis": "Archive: KC-135 refuels a B-52",
+     "suche": [
+      "aerial refueling",
+      "airplane refueling"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Refuelling in the air is a delicate manoeuvre. The tanker flies in front, a long boom reaches back, and the bomber has to hold its position just below and behind it, at hundreds of kilometres an hour. Crews did it thousands of times. And the military already knew what could happen when something went wrong.",
+   "bilder": [
+    {
+     "archiv": "File:Catalog-26 0007693 413884959 Piction ID KC-135 Refueling B-52 (55627866093).jpg",
+     "hinweis": "Archive: air refuelling",
+     "suche": [
+      "aerial refueling boom",
+      "military plane refueling"
+     ]
+    },
+    {
+     "suche": [
+      "cockpit pilot flying",
+      "airplane cockpit view"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In February 1958, after a mid air collision over Georgia, a bomber crew jettisoned a Mark fifteen nuclear bomb into the sea near Tybee Island. The Navy searched for weeks. In April 1958, the military declared it irretrievably lost. It has never been found. The Air Force has long said it did not contain a nuclear capsule.",
+   "bilder": [
+    {
+     "archiv": "File:Mk15 bomb side.png",
+     "hinweis": "Mark 15, type lost off Georgia",
+     "suche": [
+      "old bomb museum",
+      "coast georgia sea"
+     ]
+    },
+    {
+     "suche": [
+      "murky water underwater",
+      "sea waves coast"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "Collision At 31,000 Feet"
+  },
+  {
+   "text": "On the seventeenth of January 1966, a B fifty two G bomber from Seymour Johnson Air Force Base in North Carolina was on its way home from a Chrome Dome mission. Seven men were on board. In its bomb bay were four B twenty eight hydrogen bombs.",
+   "bilder": [
+    {
+     "archiv": "File:Boeing B-52G in flight 061026-F-1234S-020.jpg",
+     "hinweis": "A B-52G, same type",
+     "suche": [
+      "bomber airplane flying",
+      "military aircraft sky"
+     ]
+    },
+    {
+     "archiv": "File:Mark 28 thermo-nuclear bombs are downloaded from a B-52H Stratofortress aircraft during Exercise GLOBAL SHIELD '84 - DPLA - 421d18ae296820ac883e6dd02c71adde.jpeg",
+     "hinweis": "Archive: B28 bombs and a B-52",
+     "suche": [
+      "bombs loading aircraft",
+      "military hangar"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Each of these weapons had a maximum yield of about one point four five megatons. That is roughly a hundred times the power of the bomb that destroyed Hiroshima.",
+   "bilder": [
+    {
+     "archiv": "File:Ivy Mike - mushroom cloud.jpg",
+     "hinweis": "First U.S. H-bomb test, 1952",
+     "suche": [
+      "mushroom cloud explosion",
+      "nuclear explosion"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At around half past ten in the morning, at about thirty one thousand feet over the coast, the bomber moved in behind a K C one thirty five tanker for refuelling. According to later accounts, it closed in too fast. The two aircraft collided, and the tanker's fuel exploded.",
+   "bilder": [
+    {
+     "archiv": "File:KC-135A refuels B-52D during Vietnam War.jpg",
+     "hinweis": "Archive: KC-135 refuels a B-52",
+     "suche": [
+      "aerial refueling",
+      "tanker aircraft"
+     ]
+    },
+    {
+     "suche": [
+      "fireball explosion sky",
+      "fire smoke sky"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "All four men on the tanker were killed. The bomber broke apart. Three of its seven crew members died. Four escaped by parachute. Three of them came down in the sea and were picked up by boats. One landed near the village, and local people took him for treatment.",
+   "bilder": [
+    {
+     "karte": "7 DEAD",
+     "unter": "4 tanker crew, 3 bomber crew"
+    },
+    {
+     "suche": [
+      "fishing boats harbor spain",
+      "small boat sea rescue"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Burning debris rained down around Palomares, a poor farming village in the province of Almería. Remarkably, no one on the ground was killed. But the most dangerous part of the wreckage was not burning. It was falling from the sky, some of it under parachutes, some without them.",
+   "bilder": [
+    {
+     "suche": [
+      "almeria spain village",
+      "dry spanish countryside village"
+     ]
+    },
+    {
+     "suche": [
+      "smoke rising field",
+      "burning debris field"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "Plutonium In The Fields"
+  },
+  {
+   "text": "One bomb landed with its parachute in the bed of the Almanzora river, near the coast. It was recovered the next day, largely intact.",
+   "bilder": [
+    {
+     "archiv": "File:Palomares Bomb Casings.jpg",
+     "hinweis": "Palomares bomb casings",
+     "suche": [
+      "old bomb museum",
+      "dry riverbed"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The other two were not so lucky. Their parachutes did not save them. When they hit the ground, the conventional explosives inside them detonated. There was no nuclear explosion. But the blasts turned part of the plutonium inside into fine dust, and the wind carried it across fields, hills and the edges of the village.",
+   "bilder": [
+    {
+     "suche": [
+      "dust blowing field",
+      "wind dust dry land"
+     ]
+    },
+    {
+     "karte": "0 NUCLEAR BLASTS",
+     "unter": "but plutonium scattered"
+    }
+   ]
+  },
+  {
+   "text": "Plutonium is one of the most dangerous substances a person can breathe in. Outside the body, its radiation is stopped by a sheet of paper or by skin. But tiny particles lodged in the lungs can keep irradiating the tissue around them for years, raising the risk of cancer.",
+   "bilder": [
+    {
+     "suche": [
+      "laboratory radiation sign",
+      "geiger counter"
+     ]
+    },
+    {
+     "suche": [
+      "lungs x ray",
+      "medical x ray"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The United States sent about one thousand six hundred military and civilian personnel to search and decontaminate the area, according to the Department of Veterans Affairs. Many were young airmen. Veterans later said they often worked in ordinary clothes or cotton coveralls, sometimes with nothing more than a paper mask, cutting down crops and shovelling soil.",
+   "bilder": [
+    {
+     "suche": [
+      "soldiers working field",
+      "workers shoveling soil"
+     ]
+    },
+    {
+     "karte": "1,600",
+     "unter": "personnel sent to Palomares"
+    }
+   ]
+  },
+  {
+   "text": "The contaminated area was put at around two hundred and twenty six hectares, more than five hundred acres. Tomato harvests were destroyed. The most contaminated soil was packed into steel barrels, nearly five thousand of them, and shipped across the Atlantic to the Savannah River Site, a nuclear facility in South Carolina.",
+   "bilder": [
+    {
+     "suche": [
+      "tomato field",
+      "farm field spain"
+     ]
+    },
+    {
+     "suche": [
+      "steel barrels stacked",
+      "cargo ship port"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Less contaminated land was ploughed and watered, mixing the remaining plutonium deeper into the soil. That was the method of 1966. Mix it in, dilute it, move on. As we will see, it was not the end of the story.",
+   "bilder": [
+    {
+     "suche": [
+      "tractor plowing field",
+      "plowed field soil"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Bomb In The Sea"
+  },
+  {
+   "text": "Meanwhile, one bomb was still missing. In public, American officials said very little, while journalists gathered on the coast. The Navy assembled Task Force sixty five under Rear Admiral William Guest, with minesweepers, sonar ships and divers.",
+   "bilder": [
+    {
+     "archiv": "File:USS Skill (MSO-471) operating off the coast of Spain, in February 1966 (428-NPC-36556).jpg",
+     "hinweis": "USS Skill off Spain, Feb. 1966",
+     "suche": [
+      "navy ship sea",
+      "warship ocean"
+     ]
+    },
+    {
+     "suche": [
+      "sonar screen",
+      "radar screen navy"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The key witness was the fisherman, Francisco Simó Orts. He insisted he had seen a parachute carrying a large object into the water, and he could point to roughly where it went in. Locals gave him a nickname that stuck. Paco el de la bomba. Paco of the bomb.",
+   "bilder": [
+    {
+     "suche": [
+      "old fisherman boat",
+      "fishing harbor spain"
+     ]
+    },
+    {
+     "suche": [
+      "sea coast spain",
+      "mediterranean coastline"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The seabed off Palomares drops steeply into deep canyons. Divers could not reach those depths. So the Navy brought in something brand new. Alvin, a small research submersible from the Woods Hole Oceanographic Institution in Massachusetts, just a few years old.",
+   "bilder": [
+    {
+     "archiv": "File:Alvin (DSV-2) aboard support ship Lulu 1966.jpg",
+     "hinweis": "Alvin on its support ship, 1966",
+     "suche": [
+      "research ship deck",
+      "submarine ship"
+     ]
+    },
+    {
+     "archiv": "File:Alvin (DSV-2) port bow view.jpg",
+     "hinweis": "Submersible Alvin",
+     "suche": [
+      "submersible",
+      "deep sea submarine"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For weeks, Alvin dived into the dark. On the first of March, its pilots spotted a track on the seabed, as if something heavy had slid down the slope. They followed it. In mid March, about two thousand five hundred feet down, a white parachute came into view. Wrapped in it was the bomb.",
+   "bilder": [
+    {
+     "suche": [
+      "deep sea underwater dark",
+      "underwater seabed"
+     ]
+    },
+    {
+     "karte": "~2,500 FEET",
+     "unter": "deep, on a steep slope"
+    }
+   ]
+  },
+  {
+   "text": "Then it got worse. During a lifting attempt in late March, the line parted and the bomb slipped away, deeper down the slope. It had to be found all over again. On the seventh of April, an unmanned recovery vehicle called CURV became tangled in the bomb's parachute. The Navy decided to haul both up together.",
+   "bilder": [
+    {
+     "suche": [
+      "underwater robot",
+      "deep sea rov"
+     ]
+    },
+    {
+     "suche": [
+      "ship crane cable",
+      "navy ship winch"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That day, the bomb was lifted aboard the submarine rescue ship USS Petrel. Eighty days after the collision. The next day, reporters were allowed to photograph it, a rare public look at an American hydrogen bomb.",
+   "bilder": [
+    {
+     "archiv": "File:Recovered Mk 28RI bomb.JPG",
+     "hinweis": "The bomb from the sea, 1966",
+     "suche": [
+      "navy ship deck",
+      "warship"
+     ]
+    },
+    {
+     "archiv": "File:1966 Palomares B-52 crash - recovered H-bomb.jpg",
+     "hinweis": "Recovered H-bomb, April 1966",
+     "suche": [
+      "press photographers",
+      "old camera flash"
+     ]
+    },
+    {
+     "karte": "80 DAYS",
+     "unter": "from collision to recovery"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Swim"
+  },
+  {
+   "text": "Even before the bomb was found, the battle had moved to public opinion. Fear of radioactivity spread along the coast, a coast that Spain was trying to sell to tourists. So in March 1966, two men walked into the sea in front of the cameras. The American ambassador, Angier Biddle Duke, and Spain's minister of information and tourism, Manuel Fraga.",
+   "bilder": [
+    {
+     "suche": [
+      "beach spain sea swimmers",
+      "mediterranean beach"
+     ]
+    },
+    {
+     "suche": [
+      "old film camera",
+      "vintage news camera"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The message was simple. The water is safe. The images went around the world. But some Spanish accounts say the ambassador had already taken a quieter swim near Mojácar, a few kilometres away, without the press. And some locals still doubt that the famous swim took place at Palomares at all.",
+   "bilder": [
+    {
+     "suche": [
+      "spanish coast town",
+      "beach waves"
+     ]
+    },
+    {
+     "suche": [
+      "old newspaper",
+      "newspaper printing press"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Behind the scenes, Madrid was angry. After the accident, Spain banned American flights carrying nuclear weapons over its territory. And two years later, in January 1968, another B fifty two carrying four hydrogen bombs crashed onto the sea ice near Thule Air Base in Greenland.",
+   "bilder": [
+    {
+     "archiv": "File:USAF Boeing B-52 Stratofortress flying in blue sky.jpg",
+     "hinweis": "Archive: B-52 bomber",
+     "suche": [
+      "bomber airplane",
+      "military jet"
+     ]
+    },
+    {
+     "suche": [
+      "arctic ice snow",
+      "greenland ice"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "After Thule, the airborne alert was ended. Two crashes, eight hydrogen bombs, two places contaminated with plutonium. Was keeping nuclear bombers in the air ever worth that risk? Or was it, as its defenders argued, a necessary deterrent at the height of the Cold War?",
+   "bilder": [
+    {
+     "karte": "8 H-BOMBS",
+     "unter": "two crashes, 1966 and 1968"
+    },
+    {
+     "archiv": "File:Mark 28 Thermonuclear Bomb.jpg",
+     "hinweis": "Archive: Mark 28 bombs",
+     "suche": [
+      "nuclear bomb museum",
+      "missile museum"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "The Soil That Stayed"
+  },
+  {
+   "text": "For decades, Palomares tried to move on. Spain's energy research centre, known as CIEMAT, monitored residents, with partial funding and technical advice from the U.S. Department of Energy. Around one hundred and fifty people a year gave urine samples to be checked for plutonium. Spain's nuclear safety council says the accident did not affect the residents' health.",
+   "bilder": [
+    {
+     "suche": [
+      "laboratory test tubes",
+      "scientist laboratory"
+     ]
+    },
+    {
+     "suche": [
+      "medical examination",
+      "doctor office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But in the early two thousands, as new housing and farming were planned, the question returned. Spain began expropriating and restricting plots of land. A survey of around six hundred and sixty hectares was carried out, and in 2009 the final report went to the regulator. Measurable plutonium and americium were still in the ground.",
+   "bilder": [
+    {
+     "suche": [
+      "fence dry land",
+      "barbed wire fence"
+     ]
+    },
+    {
+     "suche": [
+      "geiger counter",
+      "radiation warning sign"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Spain wanted the Americans to take it back. On the nineteenth of October 2015, Secretary of State John Kerry and Spain's foreign minister, José Manuel García Margallo, signed a statement of intent. The two countries would negotiate a binding agreement to clean up the site and move the contaminated soil to a suitable site in the United States.",
+   "bilder": [
+    {
+     "suche": [
+      "diplomats signing document",
+      "pen signing paper"
+     ]
+    },
+    {
+     "karte": "2015",
+     "unter": "a promise to negotiate"
+    }
+   ]
+  },
+  {
+   "text": "García Margallo said it would repair a mistake made fifty years earlier. But that binding agreement was never signed. In 2023, Spain formally asked the United States again to remove the soil. In January 2024, a report by the U.S. Government Accountability Office noted that the two countries had still not reached a final agreement.",
+   "bilder": [
+    {
+     "archiv": "File:United States Capitol - west front.jpg",
+     "hinweis": "U.S. Capitol",
+     "suche": [
+      "government building washington",
+      "capitol building"
+     ]
+    },
+    {
+     "suche": [
+      "old documents desk",
+      "government report pages"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In January 2026, sixty years after the accident, the head of CIEMAT said a definitive solution depends on international agreements, above all with Washington. In March 2026, Spain's Senate approved a motion to clean up the land, with temporary storage in Spain until the soil can go to the United States. In our research for this video, we found no report of a signed deal.",
+   "bilder": [
+    {
+     "karte": "60 YEARS",
+     "unter": "and no final agreement"
+    },
+    {
+     "suche": [
+      "empty field fence",
+      "dry spanish field"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "Who Is Responsible?"
+  },
+  {
+   "text": "So who is responsible? The bombs were American. The plane was American. But the cleanup has become a sixty year diplomatic stalemate. Is it Washington, which never signed the deal it promised to negotiate? Or Madrid, which for decades accepted the reassurance that everything was fine?",
+   "bilder": [
+    {
+     "suche": [
+      "washington dc buildings",
+      "government building"
+     ]
+    },
+    {
+     "suche": [
+      "madrid government building",
+      "spanish flag building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And then there are the men who did the cleanup. In 2016, The New York Times identified forty veterans of the Palomares operation. Twenty one of them had cancer. Nine had died from it. The Air Force's position was that adverse health effects were neither expected nor observed, and that long term cancer risks were low.",
+   "bilder": [
+    {
+     "suche": [
+      "veteran old man portrait",
+      "military veteran"
+     ]
+    },
+    {
+     "karte": "21 OF 40",
+     "unter": "veterans found by the NYT had cancer"
+    }
+   ]
+  },
+  {
+   "text": "Veterans said their claims were rejected because the government relied on Air Force records. An Air Force review later found that a sizeable fraction of the urine samples taken in 1966 had questionable value for estimating doses. In 2020, the Air Force issued a new dose assessment for Palomares.",
+   "bilder": [
+    {
+     "suche": [
+      "urine sample laboratory",
+      "medical lab"
+     ]
+    },
+    {
+     "suche": [
+      "military documents",
+      "old files folder"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One veteran, Victor Skaar, took the Department of Veterans Affairs to court. A veterans court allowed his case to proceed as a class action for others who had been at Palomares. But in September 2022, a federal appeals court vacated that class. In 2023, the Supreme Court declined to hear the case.",
+   "bilder": [
+    {
+     "archiv": "File:USSupremeCourtWestFacade.JPG",
+     "hinweis": "U.S. Supreme Court",
+     "suche": [
+      "supreme court building",
+      "court building columns"
+     ]
+    },
+    {
+     "suche": [
+      "courtroom gavel",
+      "law books"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the end, Congress stepped in. The PACT Act of 2022 added the Palomares response, from January 1966 to March 1967, to the list of radiation risk activities. Veterans who took part are now presumed to have been exposed. For many of them, it came more than fifty years too late.",
+   "bilder": [
+    {
+     "archiv": "File:United States Capitol - west front.jpg",
+     "hinweis": "U.S. Capitol",
+     "suche": [
+      "us capitol building",
+      "congress building"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 8",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "Why should any of this matter today? Because the logic of Palomares never went away. Nuclear weapons are still stored, transported and carried by aircraft, including in Europe. Every system depends on machines that can fail and on people who can make mistakes.",
+   "bilder": [
+    {
+     "archiv": "File:Mark 28 thermo-nuclear bombs are downloaded from a B-52H Stratofortress aircraft during Exercise GLOBAL SHIELD '84 - DPLA - 421d18ae296820ac883e6dd02c71adde.jpeg",
+     "hinweis": "Archive: B28 bombs and a B-52",
+     "suche": [
+      "military aircraft hangar",
+      "bomber on runway"
+     ]
+    },
+    {
+     "suche": [
+      "air base runway",
+      "military airfield"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Palomares also shows how governments can behave after an accident. First, reassure. A swim for the cameras. Then dilute, bury, and ship away what you can. And leave the rest to the next generation of politicians. Sixty years later, the cost of a few seconds of bad flying is still in the soil of a Spanish village.",
+   "bilder": [
+    {
+     "suche": [
+      "beach camera crowd",
+      "news camera"
+     ]
+    },
+    {
+     "suche": [
+      "dry soil close up",
+      "cracked earth"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And it shows who pays. Not the generals who designed the airborne alert, and not the diplomats who negotiated the bases. It is the farmers who lost their harvests, the airmen with shovels, and the village that still lives next to the fence.",
+   "bilder": [
+    {
+     "suche": [
+      "old farmer field",
+      "spanish farmer"
+     ]
+    },
+    {
+     "suche": [
+      "fence field sunset",
+      "village at dusk"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Four bombs fell on Palomares. None of them exploded as a nuclear weapon. In that sense, the world was lucky. But luck is not a safety system.",
+   "bilder": [
+    {
+     "archiv": "File:1966 Palomares B-52 crash - recovered H-bomb.jpg",
+     "hinweis": "Recovered H-bomb, April 1966",
+     "suche": [
+      "navy ship",
+      "ocean"
+     ]
+    },
+    {
+     "archiv": "File:Palomares Bomb Casings.jpg",
+     "hinweis": "Palomares bomb casings",
+     "suche": [
+      "bomb museum",
+      "military museum"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So here is my question to you. Should the United States be made to finally remove the plutonium from Palomares, whatever it costs? Or, after sixty years, should Spain take responsibility for its own soil? Tell me in the comments, and tell me whether you had ever heard of the day four hydrogen bombs fell on Spain.",
+   "bilder": [
+    {
+     "suche": [
+      "mediterranean sea sunset",
+      "coast at dusk"
+     ]
+    },
+    {
+     "karte": "YOUR VIEW?",
+     "unter": "Who should clean up Palomares?"
+    }
+   ]
+  }
+ ]
+}
