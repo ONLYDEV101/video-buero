@@ -68,6 +68,45 @@ def kleiner(video):
     return ziel
 
 
+def dauer(video):
+    import subprocess
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
+                                    capture_output=True, text=True, check=True).stdout.strip())
+    except Exception:
+        return 0.0
+
+
+def ig_kurz(video, grenze=59.0, max_tempo=1.2, ende=9.0):
+    """15.12. (User-OK): Instagram lehnt Reels ab ~65 s ab (ProcessingFailedError, Giant Lance, Philadelphia).
+    Lange Folgen bekommen fuer IG eine Fassung <= 59 s; TikTok/YouTube behalten die volle Laenge.
+    1) leicht beschleunigen (max. 1,2x, Stimme bleibt natuerlich), 2) reicht das nicht: Anfang + die letzten
+    `ende` Sekunden (Schlussfrage) mit kurzer Ueberblendung zusammensetzen."""
+    import subprocess
+    d = dauer(video)
+    if d <= grenze:
+        return video
+    ziel = os.path.splitext(video)[0] + "_ig60.mp4"
+    tempo = min(d / grenze, max_tempo)
+    nd = d / tempo
+    enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p", "-r", "30",
+           "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart"]
+    if nd <= grenze:
+        f = f"[0:v]setpts=PTS/{tempo:.4f}[v];[0:a]atempo={tempo:.4f}[a]"
+    else:
+        x = 0.5                                     # Ueberblendung
+        kopf = grenze - ende + x                    # Laenge Anfangsteil (nach Tempo)
+        start_ende = nd - ende
+        f = (f"[0:v]setpts=PTS/{tempo:.4f},split[v1][v2];[0:a]atempo={tempo:.4f},asplit[a1][a2];"
+             f"[v1]trim=0:{kopf:.2f},setpts=PTS-STARTPTS[va];[v2]trim={start_ende:.2f},setpts=PTS-STARTPTS[vb];"
+             f"[a1]atrim=0:{kopf:.2f},asetpts=PTS-STARTPTS[aa];[a2]atrim={start_ende:.2f},asetpts=PTS-STARTPTS[ab];"
+             f"[va][vb]xfade=transition=fade:duration={x}:offset={kopf - x:.2f}[v];[aa][ab]acrossfade=d={x}[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-filter_complex", f, "-map", "[v]", "-map", "[a]",
+                    *enc, ziel], check=True)
+    print(f"Instagram-Fassung: {d:.1f} s -> {dauer(ziel):.1f} s (Tempo {tempo:.2f}x)")
+    return ziel
+
+
 def hochladen(token, nutzer, video, felder, versuche=3):
     """Mit Wiederholung: Meta meldet gelegentlich ProcessingFailedError beim Upload.
     Ab dem 2. Fehlschlag wird eine kleiner kodierte Fassung hochgeladen."""
@@ -117,6 +156,10 @@ def posten(video):
         nutzer = konto_finden(token)
     basis = os.path.splitext(video)[0]
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
+    try:
+        video = ig_kurz(video)
+    except Exception as e:
+        print(f"Instagram-Kurzfassung ging nicht ({e}) – lade Original")
     mid = hochladen(token, nutzer, video, {"media_type": "REELS", "caption": caption[:2200], "share_to_feed": "true"})
     print(f"Veröffentlicht: {video} -> Medien-ID {mid}")
     # Storys: erst Quiz-Karte ("TRUE or FAKE?"), dann das Reel selbst. Fehler hier stoppen nichts.
