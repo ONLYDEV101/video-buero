@@ -51,5 +51,7 @@ if __name__ == "__main__":
     if os.environ.get("TIKTOK_ZUSTIMMUNG") != "ja":
         sys.exit("TIKTOK_ZUSTIMMUNG fehlt – nichts hochgeladen.")
     for v in sys.argv[1:]:
-        if not v.endswith("_story.mp4"):
+        # 16.12.: post_instagram legt _ig.mp4/_ig60.mp4 (Instagram-Fassungen) in out/ ab -> nicht mitposten
+        # (15.12. ging Radium Girls deshalb 3x auf TikTok)
+        if not v.endswith(("_story.mp4", "_ig.mp4", "_ig60.mp4")):
             posten(v)
