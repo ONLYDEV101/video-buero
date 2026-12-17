@@ -300,7 +300,7 @@ def ass_text(woerter):
     return " ".join(aus)
 
 
-def untertitel(szenen, gesamt, label, ziel, titel="", fotos=()):
+def untertitel(szenen, gesamt, label, ziel, titel="", fotos=(), balken=""):
     zeilen = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0",
               "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
               "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
@@ -310,8 +310,13 @@ def untertitel(szenen, gesamt, label, ziel, titel="", fotos=()):
               "Style: Stamp,Anton,150,&H002020E0,&H00FFFFFF,&H002020E0,&H00000000,0,0,0,0,100,100,6,0,1,9,0,5,40,40,0,1",
               "Style: Hook,Anton,120,&H0000E5FF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,0,1",
               "Style: Foto,Anton,50,&H00000000,&H00FFFFFF,&H0000E5FF,&H00000000,0,0,0,0,100,100,3,0,3,12,0,5,40,40,0,1",
+              "Style: Balken,Anton,96,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,1,0,3,22,0,8,90,90,0,1",
               "Style: CTA,Anton,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,2,0,1,5,3,5,40,40,0,1",
               "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    if balken:   # 17.12. Test: fester weisser Titelbalken oben, Schlagwoerter rot (*Wort*) - Stil wie @60secondquest
+        rot = re.sub(r"\*([^*]+)\*", lambda m: "{\\c&H002020E0&}" + m.group(1) + "{\\c&H00000000&}", balken.upper()).replace("*", "")
+        zeilen.append(f"Dialogue: 4,{zeit(0)},{zeit(gesamt)},Balken,,0,0,0,,{{\\an8\\pos(540,210)}}{rot}")
+        label, titel = "", ""   # Balken ersetzt Label und Hook-Titel
     if label:
         zeilen.append(f"Dialogue: 1,{zeit(0)},{zeit(gesamt)},Label,,0,0,0,,{{\\an8\\pos(540,120)}}{label.upper()}")
     if titel and len(szenen) > 1:   # Hook-Titel gross in den ersten Sekunden (Stopp-Moment beim Scrollen)
@@ -566,10 +571,10 @@ def episode(pfad):
         hook_ok = False
         if len(zeitplan) > 1:
             try:
-                hook_ok = hook_hinter_person(tmp, ep.get("hook_kurz") or ep.get("titel", ""), min(zeitplan[1][0], 3.0))
+                hook_ok = not ep.get("titelbalken") and hook_hinter_person(tmp, ep.get("hook_kurz") or ep.get("titel", ""), min(zeitplan[1][0], 3.0))
             except Exception as e:
                 print("  Hook hinter Person übersprungen:", e)
-        untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), "" if hook_ok else ep.get("titel", ""), fotos)
+        untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), "" if hook_ok else ep.get("titel", ""), fotos, ep.get("titelbalken", ""))
         wechsel = [z[0] for z in zeitplan]
         klangteppich(gesamt, wechsel, os.path.join(tmp, "musik.wav"), [x[0] for x in fotos],
                      wechsel[1:] if ep.get("klang") == "voll" else [], zufall=random.Random(eid + "klang"))
