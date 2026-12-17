@@ -1,7 +1,7 @@
 Konto: @redacted.files.true (Portfolio IG_BUSINESS_ID)
 KONTO @redacted.files.true: 5 Follower, 71 Beiträge
 {"zeit": "2026-12-16T20:56", "typ": "VIDEO", "titel": "Ordinary Alaskans were trained as secret agents for a Soviet", "likes": 0, "kommentare": 0, "views": 2, "reach": 1, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 5179, "ig_reels_video_view_total_time": 5179}
-{"zeit": "2026-12-16T16:22", "typ": "VIDEO", "titel": "It sounds like a joke. It wasn't. Who do you think should be", "likes": 0, "kommentare": 0, "views": 34, "reach": 31, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4061, "ig_reels_video_view_total_time": 129970}
+{"zeit": "2026-12-16T16:22", "typ": "VIDEO", "titel": "It sounds like a joke. It wasn't. Who do you think should be", "likes": 0, "kommentare": 0, "views": 39, "reach": 36, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4057, "ig_reels_video_view_total_time": 146053}
 {"zeit": "2026-12-15T21:27", "typ": "VIDEO", "titel": "A real U.S. Army plan: soldiers living on the Moon by 1966. ", "likes": 0, "kommentare": 0, "views": 69, "reach": 67, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4528, "ig_reels_video_view_total_time": 303406}
 {"zeit": "2026-12-14T21:29", "typ": "VIDEO", "titel": "The biggest Antarctic expedition ever – and the conspiracy t", "likes": 0, "kommentare": 0, "views": 7, "reach": 7, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4371, "ig_reels_video_view_total_time": 30598}
 {"zeit": "2026-12-14T18:49", "typ": "VIDEO", "titel": "There is a door in my basement that wasn't there yesterday. ", "likes": 0, "kommentare": 0, "views": 40, "reach": 38, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 3112, "ig_reels_video_view_total_time": 118259}
@@ -71,6 +71,7 @@ KONTO @redacted.files.true: 5 Follower, 71 Beiträge
 {"zeit": "2026-11-23T01:44", "typ": "VIDEO", "titel": "Operation Northwoods (1962): the Joint Chiefs of Staff propo", "likes": 0, "kommentare": 0, "views": 4, "reach": 3, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4245, "ig_reels_video_view_total_time": 16983}
 {"zeit": "2026-11-22T22:20", "typ": "VIDEO", "titel": "MKUltra was real – declassified and confirmed by the U.S. Se", "likes": 0, "kommentare": 0, "views": 133, "reach": 117, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 13121, "ig_reels_video_view_total_time": 1574612}
 YOUTUBE The Archivist | True Secret Files: 10 Abos, 17742 Aufrufe, 90 Videos
+YT {"zeit": "2026-12-17T02:17", "titel": "The Archivist 24/7 LIVE: Declassified Files, Cold ", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-15T16:35", "titel": "The Secret Score That Decides Who Gets A Home In G", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-14T18:43", "titel": "Room Two Seventeen | FILE NINE Ep. 4 (Fiction Audi", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-13T18:17", "titel": "The Man Who Was Typed | FILE NINE Ep. 3 (Fiction A", "views": "7", "likes": "0", "kommentare": "0"}
