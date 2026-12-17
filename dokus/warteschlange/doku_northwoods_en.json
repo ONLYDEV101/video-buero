@@ -1,0 +1,877 @@
+{
+  "id": "doku_northwoods_en",
+  "sprache": "en",
+  "stimme": "en-US-AndrewMultilingualNeural",
+  "rate": "-4%",
+  "titel": "In 1962, America's Top Generals Signed A Plan To Fake Terror Attacks | Documentary",
+  "beschreibung": "In March 1962, the Chairman of the Joint Chiefs of Staff sent the U.S. Secretary of Defense a top secret plan to manufacture a reason for war with Cuba: a fake airliner shootdown, a staged attack on Guantanamo, even a fake terror campaign in Miami. It was called Operation Northwoods. President Kennedy's government never carried it out, and the documents stayed classified for thirty five years. This is the documented story, from the Bay of Pigs and Operation Mongoose to the memo itself, its release in 1997 and what it means for how wars begin.\n\nChapters:\n0:00 The plan to fake a war\n1:04 The Island Ninety Miles Away\n2:42 Operation Mongoose\n4:20 The Memo\n5:45 A Catalogue Of Pretexts\n8:46 The President Says No\n10:34 Buried For Thirty Five Years\n12:36 Who Is Responsible?\n13:41 What It Means For You\n\nNone of the proposals in the Northwoods documents was carried out. All quotations are taken from the declassified documents or from published reporting listed in the sources.",
+  "hashtags": [
+    "#documentary",
+    "#declassified",
+    "#coldwar",
+    "#operationnorthwoods",
+    "#history"
+  ],
+  "quellen": [
+    "Joint Chiefs of Staff, Memorandum for the Secretary of Defense, 'Justification for US Military Intervention in Cuba (TS)', 13 March 1962, signed L. L. Lemnitzer, with annex 'Pretexts to Justify U.S. Military Intervention in Cuba'; declassified 1997 via the Assassination Records Review Board; published by the National Security Archive, George Washington University, 30 April 2001",
+    "Brig. Gen. William H. Craig to Brig. Gen. Edward Lansdale, memorandum on possible actions to provoke, harass or disrupt Cuba ('Operation Dirty Trick'), 2 February 1962 (JFK Assassination Records, National Archives)",
+    "U.S. Department of State, Foreign Relations of the United States, 1961-1963, Volume X, Cuba: Memorandum from President Kennedy, 30 November 1961 (doc. 278); Lansdale program review 'The Cuba Project', 20 February 1962; memorandum by U. Alexis Johnson on the meeting with the President, 16 March 1962",
+    "ABC News, 'U.S. Military Wanted to Provoke War With Cuba', 2001; James Bamford, 'Body of Secrets' (Doubleday, 2001)",
+    "Assassination Records Review Board, Final Report, September 1998; President John F. Kennedy Assassination Records Collection Act of 1992, Public Law 102-526",
+    "U.S. Department of State, Office of the Historian, 'The Bay of Pigs Invasion and its Aftermath, April 1961 - October 1962'",
+    "Joint Chiefs of Staff, official biography of General Lyman L. Lemnitzer (jcs.mil)",
+    "Naval History and Heritage Command, 'Remember the Maine! To Hell with Spain!' (H-Gram 015) and documentary history on the destruction of USS Maine",
+    "National Security Agency, Robert J. Hanyok, 'Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964', Cryptologic Quarterly, declassified 30 November 2005",
+    "The Christian Science Monitor, 'Plots to Rankle Castro - From Fake Photos to Airfares', 19 November 1997"
+  ],
+  "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+  "abschnitte": [
+    {
+      "text": "Imagine an airliner full of American college students, flying from Florida toward Central America. Somewhere over Cuba, it sends out a distress call. A Cuban fighter jet is attacking. Then the radio goes silent. By the next morning, the newspapers have their story, and the country has its reason for war.",
+      "bilder": [
+        {
+          "suche": [
+            "airplane flying night",
+            "passenger plane sky"
+          ]
+        },
+        {
+          "suche": [
+            "airplane cockpit radio",
+            "pilot cockpit night"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "None of it would have been real. The plane over Cuba would have been an empty drone. The students would have landed safely at a military base under false names. And the people who wrote this scenario down were not conspiracy theorists. They were the Joint Chiefs of Staff of the United States.",
+      "bilder": [
+        {
+          "archiv": "File:LeMay Cuban Missile Crisis.jpg",
+          "hinweis": "Kennedy and his generals, 1962",
+          "suche": [
+            "military generals meeting",
+            "pentagon building"
+          ]
+        },
+        {
+          "suche": [
+            "old typewriter document",
+            "classified documents desk"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The plan was called Operation Northwoods. In March 1962, it reached the Secretary of Defense, signed by America's highest ranking general. It was never carried out, and it stayed secret for thirty five years. So how did the top of the American military come to propose faking terror attacks on its own people, and what stopped them?",
+      "bilder": [
+        {
+          "karte": "13 MARCH 1962",
+          "unter": "a top secret memo to the Pentagon chief"
+        },
+        {
+          "archiv": "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+          "hinweis": "Kennedy's advisers, 1962",
+          "suche": [
+            "government meeting room",
+            "old office meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 1",
+      "untertitel": "The Island Ninety Miles Away"
+    },
+    {
+      "text": "To understand Northwoods, you have to see Cuba the way Washington saw it in the early nineteen sixties. In January 1959, Fidel Castro's rebels overthrew the dictator Fulgencio Batista. The island lies only about ninety miles from Florida. Within two years, Castro had seized American owned businesses and moved steadily closer to the Soviet Union.",
+      "bilder": [
+        {
+          "archiv": "File:Fidel Castro and his men in the Sierra Maestra.jpg",
+          "hinweis": "Castro's rebels, Sierra Maestra",
+          "suche": [
+            "jungle mountains soldiers",
+            "old rifle"
+          ]
+        },
+        {
+          "archiv": "File:Fidel Castro with Augusto Martinez Sanchez 1960.jpg",
+          "hinweis": "Fidel Castro, 1960",
+          "suche": [
+            "havana old street",
+            "cuba old cars"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In April 1959, Castro even visited Washington. But relations collapsed fast, and in January 1961 the United States broke off diplomatic ties. In the middle of the Cold War, a communist ally of Moscow just off the coast of Florida was seen by American leaders as an intolerable threat.",
+      "bilder": [
+        {
+          "archiv": "File:Fidel Castro - MATS Terminal Washington 1959.jpg",
+          "hinweis": "Castro in Washington, 1959",
+          "suche": [
+            "airport crowd vintage",
+            "old airplane airport"
+          ]
+        },
+        {
+          "archiv": "File:Fidel Castro in Washington.jpg",
+          "hinweis": "Castro in Washington, 1959",
+          "suche": [
+            "washington dc monument",
+            "white house"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The first attempt to get rid of him ended in disaster. On the seventeenth of April 1961, about one thousand four hundred Cuban exiles, trained and armed by the CIA, landed at the Bay of Pigs. Within two days, Castro's forces had defeated them. More than a hundred invaders were killed, and well over a thousand were captured.",
+      "bilder": [
+        {
+          "karte": "1,400 EXILES",
+          "unter": "Bay of Pigs, April 1961"
+        },
+        {
+          "suche": [
+            "beach landing boats",
+            "tropical coast sea"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "It was a public humiliation for a president who had been in office for less than three months. John F. Kennedy took the blame in public. In private, trust between the White House, the CIA and the military was badly damaged. Before the end of 1961, the director of the CIA, Allen Dulles, was out of a job.",
+      "bilder": [
+        {
+          "archiv": "File:Allen w dulles.jpg",
+          "hinweis": "CIA director Allen Dulles",
+          "suche": [
+            "old government office",
+            "file cabinet office"
+          ]
+        },
+        {
+          "archiv": "File:Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+          "hinweis": "CIA headquarters, Langley",
+          "suche": [
+            "office building aerial",
+            "government building"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "But Kennedy's government did not give up on Cuba. It simply went looking for another way.",
+      "bilder": [
+        {
+          "suche": [
+            "ocean horizon florida",
+            "sea waves coast"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 2",
+      "untertitel": "Operation Mongoose"
+    },
+    {
+      "text": "On the thirtieth of November 1961, Kennedy signed a memorandum setting up a new secret program against Castro. It became known as Operation Mongoose. Its chief of operations was Brigadier General Edward Lansdale, an Air Force officer known as a specialist in counterinsurgency and psychological warfare.",
+      "bilder": [
+        {
+          "archiv": "File:Kennedy presents AFOUA to 363 TRW.jpg",
+          "hinweis": "President Kennedy, 1962",
+          "suche": [
+            "american flag wind",
+            "white house"
+          ]
+        },
+        {
+          "karte": "30 NOV 1961",
+          "unter": "Operation Mongoose begins"
+        }
+      ]
+    },
+    {
+      "text": "The president's brother, Attorney General Robert Kennedy, pushed the project hard. The aim was to help Cubans bring down the regime from the inside. Lansdale's planning papers from February 1962 set a target date: an open revolt inside Cuba by October 1962. At the CIA, the covert side was overseen by Richard Helms.",
+      "bilder": [
+        {
+          "archiv": "File:Richard M Helms.jpg",
+          "hinweis": "Richard Helms, CIA",
+          "suche": [
+            "government office documents",
+            "man reading files"
+          ]
+        },
+        {
+          "suche": [
+            "calendar pages",
+            "old clock ticking"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Mongoose produced dozens of schemes. Sabotage, propaganda, support for resistance groups. And the military was asked to contribute ideas of its own. On the second of February 1962, a Pentagon officer on the project, Brigadier General William Craig, sent Lansdale a list of possible actions to provoke, harass or disrupt Cuba.",
+      "bilder": [
+        {
+          "suche": [
+            "spy documents",
+            "office desk lamp"
+          ]
+        },
+        {
+          "suche": [
+            "old typewriter typing",
+            "military documents"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "One idea on that list even had its own code name: Operation Dirty Trick. Its stated objective was to provide irrevocable proof that, if John Glenn's Mercury flight into orbit failed, the fault lay with the communists in Cuba. How? By manufacturing evidence of Cuban electronic interference.",
+      "bilder": [
+        {
+          "suche": [
+            "rocket launch",
+            "space rocket liftoff"
+          ]
+        },
+        {
+          "zitat": "Operation Dirty Trick",
+          "quelle": "Brig. Gen. William Craig to Lansdale, 2 Feb. 1962"
+        }
+      ]
+    },
+    {
+      "text": "Glenn flew on the twentieth of February 1962 and came home safely, so Dirty Trick was never needed. But it shows the kind of thinking that was already on paper inside the Pentagon. And the next document would go much further.",
+      "bilder": [
+        {
+          "suche": [
+            "space capsule ocean",
+            "rocket launch smoke"
+          ]
+        },
+        {
+          "suche": [
+            "pentagon building",
+            "military building corridor"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 3",
+      "untertitel": "The Memo"
+    },
+    {
+      "text": "On the thirteenth of March 1962, General Lyman Lemnitzer, the Chairman of the Joint Chiefs of Staff, sent a top secret memorandum to Secretary of Defense Robert McNamara. The subject line read: Justification for U.S. Military Intervention in Cuba.",
+      "bilder": [
+        {
+          "archiv": "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+          "hinweis": "McNamara with Kennedy, 1962",
+          "suche": [
+            "government meeting",
+            "old office meeting"
+          ]
+        },
+        {
+          "zitat": "Justification for US Military Intervention in Cuba",
+          "quelle": "JCS memo, signed L. L. Lemnitzer, 13 March 1962"
+        }
+      ]
+    },
+    {
+      "text": "Attached was a paper prepared for the Mongoose operation, which had asked for a brief but precise description of pretexts that would justify American military intervention. In plain language, the military had been asked how to create a reason for war. And it answered.",
+      "bilder": [
+        {
+          "suche": [
+            "classified folder",
+            "top secret stamp documents"
+          ]
+        },
+        {
+          "suche": [
+            "old documents desk",
+            "papers typewriter"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The paper stated the goal openly. The United States should appear to be suffering defensible grievances from a rash and irresponsible government in Cuba. The world, and the United Nations, should come to see Cuba as a threat to peace in the Western Hemisphere.",
+      "bilder": [
+        {
+          "suche": [
+            "united nations building",
+            "flags row"
+          ]
+        },
+        {
+          "suche": [
+            "newspaper printing press",
+            "old newspapers"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The Joint Chiefs recommended that the proposals be used for further planning, and that responsibility for both overt and covert military operations be given to them. Lemnitzer signed the covering memo. The code word on the papers was Northwoods.",
+      "bilder": [
+        {
+          "karte": "NORTHWOODS",
+          "unter": "code word on the papers"
+        },
+        {
+          "suche": [
+            "signature pen paper",
+            "fountain pen signing"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "These were not fringe figures. The Joint Chiefs were the highest ranking officers of the Army, the Navy, the Air Force and the Marine Corps, the president's top military advisers. And what was on their list still shocks people today.",
+      "bilder": [
+        {
+          "archiv": "File:LeMay Cuban Missile Crisis.jpg",
+          "hinweis": "Kennedy and Gen. LeMay, 1962",
+          "suche": [
+            "military officers",
+            "generals uniform"
+          ]
+        },
+        {
+          "suche": [
+            "military parade",
+            "soldiers marching"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 4",
+      "untertitel": "A Catalogue Of Pretexts"
+    },
+    {
+      "text": "Some proposals targeted the American naval base at Guantanamo Bay, on Cuban soil. Start rumors. Use clandestine radio. Land friendly Cubans in uniform to stage an attack on the base. Burn aircraft. Lob mortar shells into the base from outside. Even hold funerals for mock victims.",
+      "bilder": [
+        {
+          "suche": [
+            "naval base aerial",
+            "military base fence"
+          ]
+        },
+        {
+          "suche": [
+            "mortar fire night",
+            "smoke explosion night"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Then came a reference every American officer would recognize. In February 1898, the battleship USS Maine exploded in Havana harbor, killing more than two hundred and sixty men. The United States blamed Spain, and within months the two countries were at war. To this day, the cause of the explosion has never been settled.",
+      "bilder": [
+        {
+          "suche": [
+            "old battleship",
+            "warship sea"
+          ]
+        },
+        {
+          "karte": "1898",
+          "unter": "USS Maine explodes in Havana"
+        }
+      ]
+    },
+    {
+      "text": "The Northwoods paper suggested that a Remember the Maine incident could be arranged in several forms. One was blunt: we could blow up a U.S. ship in Guantanamo Bay and blame Cuba. The authors added that casualty lists in U.S. newspapers would cause a helpful wave of national indignation.",
+      "bilder": [
+        {
+          "zitat": "We could blow up a US ship in Guantanamo Bay and blame Cuba.",
+          "quelle": "Northwoods annex, March 1962"
+        },
+        {
+          "zitat": "Casualty lists in US newspapers would cause a helpful wave of national indignation.",
+          "quelle": "Northwoods annex, March 1962"
+        }
+      ]
+    },
+    {
+      "text": "Other proposals brought the fake war onto American soil. We could develop a Communist Cuban terror campaign in the Miami area, in other Florida cities and even in Washington, the paper said. The campaign could be pointed at Cuban refugees seeking a haven in the United States.",
+      "bilder": [
+        {
+          "zitat": "We could develop a Communist Cuban terror campaign in the Miami area, in other Florida cities and even in Washington.",
+          "quelle": "Northwoods annex, March 1962"
+        },
+        {
+          "suche": [
+            "miami skyline night",
+            "miami street"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "It suggested sinking a boatload of Cubans on their way to Florida, real or simulated. It mentioned attempts on the lives of Cuban refugees in the United States, even to the extent of wounding, in instances to be widely publicized. And it proposed exploding a few plastic bombs in carefully chosen spots.",
+      "bilder": [
+        {
+          "suche": [
+            "small boat open sea",
+            "boat night ocean"
+          ]
+        },
+        {
+          "suche": [
+            "police lights night",
+            "city street night"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "To complete the picture, Cuban agents would be arrested and prepared documents released to prove Cuban involvement. The plan also suggested hijacking attempts against civilian planes and ships, made to look as if Castro's government condoned them.",
+      "bilder": [
+        {
+          "suche": [
+            "police arrest",
+            "handcuffs"
+          ]
+        },
+        {
+          "suche": [
+            "airport runway plane",
+            "cargo ship sea"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "And then there was the airliner. An aircraft at Eglin Air Force Base in Florida would be painted and numbered as an exact duplicate of a civilian plane belonging to a CIA front company in the Miami area. The real plane would carry passengers, perhaps a group of college students, under carefully prepared aliases.",
+      "bilder": [
+        {
+          "suche": [
+            "airplane hangar",
+            "aircraft painting hangar"
+          ]
+        },
+        {
+          "suche": [
+            "passengers boarding plane",
+            "airport terminal vintage"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Over the sea, the two aircraft would switch places. The plane with the passengers would drop low and return to Eglin. The empty duplicate, now a remote controlled drone, would fly on. Over Cuba, it would send a distress call, saying a Cuban MiG was attacking. Then it would be destroyed by radio signal.",
+      "bilder": [
+        {
+          "suche": [
+            "airplane flying over sea",
+            "jet low altitude"
+          ]
+        },
+        {
+          "suche": [
+            "radio transmitter",
+            "fighter jet sky"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In that scenario, no one on board would actually die. But an entire nation would have been made to believe that young Americans had been shot out of the sky. And other ideas on the list, from wounding refugees to bombs in cities, would have put real people in danger.",
+      "bilder": [
+        {
+          "karte": "0 CARRIED OUT",
+          "unter": "but all of it was put on paper"
+        },
+        {
+          "suche": [
+            "crowd street",
+            "people walking city"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 5",
+      "untertitel": "The President Says No"
+    },
+    {
+      "text": "So what happened next? There is no record that McNamara approved the plan. Three days later, on the sixteenth of March 1962, Lemnitzer was in a meeting on Cuba with President Kennedy. According to a memo of that meeting, Kennedy was skeptical that circumstances would arise that would justify using American forces for overt military action.",
+      "bilder": [
+        {
+          "archiv": "File:Kennedy presents AFOUA to 363 TRW.jpg",
+          "hinweis": "President Kennedy, 1962",
+          "suche": [
+            "white house",
+            "oval office"
+          ]
+        },
+        {
+          "karte": "16 MARCH 1962",
+          "unter": "Kennedy doubts any military action"
+        }
+      ]
+    },
+    {
+      "text": "None of the Northwoods pretexts was ever carried out. Mongoose went on as a covert campaign of sabotage and pressure, but faking attacks on Americans went no further. That autumn, Lemnitzer's term as chairman ended and was not renewed. General Maxwell Taylor took over, and Lemnitzer was sent to Europe, where he became NATO's supreme military commander.",
+      "bilder": [
+        {
+          "archiv": "File:Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+          "hinweis": "CIA headquarters, Langley",
+          "suche": [
+            "government building",
+            "office building aerial"
+          ]
+        },
+        {
+          "suche": [
+            "nato flags",
+            "european city aerial"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Was that the price of Northwoods? Some writers see a link. But no document says so. Lemnitzer's term had simply run out, and Kennedy's relationship with his generals was strained for many reasons. What we do know is that the most extreme plan was stopped by civilian leaders.",
+      "bilder": [
+        {
+          "suche": [
+            "old office window",
+            "man in shadow office"
+          ]
+        },
+        {
+          "suche": [
+            "chess board",
+            "chess pieces"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The pressure on Cuba had consequences nobody had planned for. In October 1962, American spy planes photographed Soviet nuclear missile sites under construction on the island. Soviet leader Nikita Khrushchev later wrote that one reason he sent the missiles was to protect Cuba from an American invasion.",
+      "bilder": [
+        {
+          "archiv": "File:Cuban missiles.jpg",
+          "hinweis": "Soviet missile site, Cuba, 1962",
+          "suche": [
+            "spy plane",
+            "aerial photo"
+          ]
+        },
+        {
+          "archiv": "File:Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+          "hinweis": "Missile site, San Cristobal, 1962",
+          "suche": [
+            "aerial photograph",
+            "military map"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "For thirteen days, the world stood at the edge of nuclear war. Several of the military chiefs, among them Air Force General Curtis LeMay, pushed for air strikes. Kennedy and his civilian advisers chose a naval quarantine instead. The crisis ended with the missiles leaving Cuba and an American pledge not to invade the island.",
+      "bilder": [
+        {
+          "archiv": "File:LeMay Cuban Missile Crisis.jpg",
+          "hinweis": "Kennedy and Gen. LeMay, Oct. 1962",
+          "suche": [
+            "military officers",
+            "fighter jets"
+          ]
+        },
+        {
+          "archiv": "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+          "hinweis": "ExComm, 29 October 1962",
+          "suche": [
+            "government meeting",
+            "navy ships"
+          ]
+        },
+        {
+          "karte": "13 DAYS",
+          "unter": "October 1962"
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 6",
+      "untertitel": "Buried For Thirty Five Years"
+    },
+    {
+      "text": "Northwoods vanished into the classified files. In the mid nineteen seventies, investigations by a presidential commission and by a Senate committee under Frank Church exposed CIA abuses, and the Church Committee documented CIA plots to kill Castro. But the Joint Chiefs' pretext plan did not come out.",
+      "bilder": [
+        {
+          "archiv": "File:Photograph of President Gerald R. Ford Receiving the Report of the Commission on C.I.A. Activities within the United States (Rockefeller Commission) from Vice President Nelson A. Rockefeller and the Committee Members - NARA - 7329687.jpg",
+          "hinweis": "Rockefeller Commission report, 1975",
+          "suche": [
+            "government report",
+            "old documents"
+          ]
+        },
+        {
+          "archiv": "File:FrankChurch.jpg",
+          "hinweis": "Senator Frank Church",
+          "suche": [
+            "senate hearing room",
+            "congress hearing"
+          ]
+        },
+        {
+          "archiv": "File:Church Committee report (Book II) (page 1 crop).jpg",
+          "hinweis": "Church Committee report, 1976",
+          "suche": [
+            "government report pages",
+            "old book pages"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "What changed that was a movie. In 1991, Oliver Stone's film JFK fuelled public suspicion about the Kennedy assassination and about government secrecy. In October 1992, Congress passed the President John F. Kennedy Assassination Records Collection Act.",
+      "bilder": [
+        {
+          "suche": [
+            "old cinema",
+            "movie theater seats"
+          ]
+        },
+        {
+          "archiv": "File:United States Capitol - west front.jpg",
+          "hinweis": "U.S. Capitol",
+          "suche": [
+            "us capitol building",
+            "congress building"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The law created an independent panel, the Assassination Records Review Board, to force agencies to open their files. Its staff was looking for anything connected to the assassination, and that included the Kennedy government's secret war against Castro.",
+      "bilder": [
+        {
+          "suche": [
+            "archive boxes shelves",
+            "library archive"
+          ]
+        },
+        {
+          "suche": [
+            "old files folder",
+            "documents stack"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In 1997, among around fifteen hundred pages of Joint Chiefs records declassified through the board, were the Northwoods papers. Nobody claims they have anything to do with the assassination. But they showed, in black and white, what America's top generals had been willing to propose.",
+      "bilder": [
+        {
+          "karte": "~1,500 PAGES",
+          "unter": "of Joint Chiefs records, 1962 to 1964"
+        },
+        {
+          "suche": [
+            "declassified documents",
+            "black ink redacted documents"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "At first, few people noticed. That changed in 2001, when investigative journalist James Bamford described the plan in his book Body of Secrets. ABC News reported on it, and on the thirtieth of April 2001 the National Security Archive in Washington published the full document online.",
+      "bilder": [
+        {
+          "suche": [
+            "book pages",
+            "bookstore shelves"
+          ]
+        },
+        {
+          "suche": [
+            "old computer screen",
+            "news broadcast studio"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bamford told ABC News why the papers had stayed hidden for so long. Since then, Northwoods has become one of the most quoted declassified documents in the world.",
+      "bilder": [
+        {
+          "zitat": "The reason these were held secret for so long is the Joint Chiefs never wanted to give these up.",
+          "quelle": "James Bamford to ABC News, 2001"
+        }
+      ]
+    },
+    {
+      "text": "It is also one of the most misused. Online, Northwoods is cited as proof of almost every modern conspiracy theory. But the document proves something narrower, and in a way more unsettling. It proves that such plans were written, signed and sent up the chain of command. It does not prove that any of them were carried out.",
+      "bilder": [
+        {
+          "suche": [
+            "smartphone scrolling",
+            "computer screen dark room"
+          ]
+        },
+        {
+          "suche": [
+            "magnifying glass document",
+            "reading documents"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 7",
+      "untertitel": "Who Is Responsible?"
+    },
+    {
+      "text": "So who is responsible? The obvious answer is Lemnitzer. He signed the memo on behalf of the Joint Chiefs. But the paper answered a request from Operation Mongoose, a program created by the White House itself. Does that make the civilians who asked for pretexts any less responsible than the generals who supplied them?",
+      "bilder": [
+        {
+          "archiv": "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+          "hinweis": "Kennedy's inner circle, 1962",
+          "suche": [
+            "government meeting",
+            "conference table"
+          ]
+        },
+        {
+          "suche": [
+            "pentagon building",
+            "military headquarters"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Defenders of the Joint Chiefs argue that planners are supposed to produce every option, even extreme ones, and that civilian leaders exist to say no. Critics reply that some options should never reach paper at all. Is planning to deceive your own public into a war just one more option? Or is it a line that should never be crossed?",
+      "bilder": [
+        {
+          "suche": [
+            "chess board",
+            "pen on documents"
+          ]
+        },
+        {
+          "suche": [
+            "courtroom scales",
+            "balance scale"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In one sense, the system worked. Civilian leaders rejected the plan. But it held because of the judgment of a few people at the top in March 1962. Would a different president, in a more frightened moment, have said yes?",
+      "bilder": [
+        {
+          "archiv": "File:Kennedy presents AFOUA to 363 TRW.jpg",
+          "hinweis": "President Kennedy, 1962",
+          "suche": [
+            "white house",
+            "american flag"
+          ]
+        },
+        {
+          "suche": [
+            "man silhouette window",
+            "dark office"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 8",
+      "untertitel": "What It Means For You"
+    },
+    {
+      "text": "Why should this matter now? Because the idea at the heart of Northwoods is older than the Cold War, and it did not die with it. A war needs a reason the public will accept. And sometimes that reason turns out to be far weaker than it looked at the time.",
+      "bilder": [
+        {
+          "suche": [
+            "television news vintage",
+            "old tv screen"
+          ]
+        },
+        {
+          "suche": [
+            "crowd protest",
+            "people city street"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In August 1964, the Johnson government reported a second North Vietnamese attack on American destroyers in the Gulf of Tonkin. Within days, Congress passed the Gulf of Tonkin Resolution, opening the door to a massive escalation in Vietnam. In 2005, the National Security Agency released a study by its own historian concluding that the second attack did not happen.",
+      "bilder": [
+        {
+          "suche": [
+            "destroyer ship sea",
+            "navy warship night"
+          ]
+        },
+        {
+          "karte": "AUGUST 1964",
+          "unter": "Gulf of Tonkin"
+        }
+      ]
+    },
+    {
+      "text": "No one has shown that Tonkin was staged. Officials may simply have believed what they wanted to believe. But the result was the same: a war escalated over an attack that, according to that study, never took place. Would the public have accepted it if they had known the doubts at the time?",
+      "bilder": [
+        {
+          "suche": [
+            "helicopters jungle",
+            "military helicopter"
+          ]
+        },
+        {
+          "suche": [
+            "old newspaper headline",
+            "newspaper stack"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Northwoods leaves an uncomfortable lesson. When a government wants a war, the first thing it needs is your outrage, and the second is your trust. We only know about this plan because, decades later, the files were opened. Which secrets from our own time will only come out in thirty five years?",
+      "bilder": [
+        {
+          "suche": [
+            "archive boxes",
+            "old files shelves"
+          ]
+        },
+        {
+          "suche": [
+            "city at night",
+            "people looking at phones"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Operation Northwoods was never carried out. A president said no, and the papers sat in a vault for thirty five years. So here is my question to you. Was it just a dark brainstorm by planners doing their job, or proof that democracies need far tighter control over their military and intelligence services? Tell me in the comments, and tell me whether you had heard of Northwoods before today.",
+      "bilder": [
+        {
+          "archiv": "File:LeMay Cuban Missile Crisis.jpg",
+          "hinweis": "Kennedy and his generals, 1962",
+          "suche": [
+            "generals meeting",
+            "military officers"
+          ]
+        },
+        {
+          "karte": "YOUR VIEW?",
+          "unter": "Brainstorm or warning sign?"
+        }
+      ]
+    }
+  ]
+}
