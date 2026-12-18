@@ -1,0 +1,116 @@
+{
+  "id": "20261218-01_ultra_enigma",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "A 29-Year Wartime Secret",
+  "yt_titel": "Why Did Britain Hide Its Enigma Secret For 29 Years?",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "About ten thousand people kept one *secret* for nearly thirty years.",
+      "suche": [
+        "old country mansion",
+        "vintage codebreaking"
+      ]
+    },
+    {
+      "text": "They worked at *Bletchley Park,* an English country estate, during World War II.",
+      "suche": [
+        "english manor house",
+        "world war 2 documents"
+      ]
+    },
+    {
+      "text": "Their job: read the *Enigma* messages of Nazi Germany.",
+      "suche": [
+        "enigma machine",
+        "old typewriter"
+      ]
+    },
+    {
+      "text": "Enigma had about *159 quintillion* possible settings. Germany thought it was unbreakable.",
+      "suche": [
+        "rotating gears",
+        "coded message"
+      ]
+    },
+    {
+      "text": "But Polish mathematicians had broken an early version in *1932,* and shared their methods with Britain in 1939.",
+      "suche": [
+        "old mathematics blackboard",
+        "vintage poland"
+      ]
+    },
+    {
+      "text": "Britain built on that work. Giant *machines* hunted for each day's settings.",
+      "suche": [
+        "old computer machinery",
+        "vintage control room"
+      ]
+    },
+    {
+      "text": "The intelligence got the code name *Ultra.* It shaped decisions on land, at sea and in the air, from convoys to bombing raids.",
+      "suche": [
+        "world war 2 map",
+        "military command room"
+      ]
+    },
+    {
+      "text": "Staff signed the *Official Secrets Act.* Many never learned what their colleagues did, and families never knew.",
+      "suche": [
+        "old documents signing",
+        "secret folder"
+      ]
+    },
+    {
+      "text": "The war ended in 1945. The silence *didn't.* It lasted for decades.",
+      "suche": [
+        "war ending celebration",
+        "closed door"
+      ]
+    },
+    {
+      "text": "Then in *1974,* a former intelligence officer published *The Ultra Secret.*",
+      "suche": [
+        "old book pages",
+        "library shelf"
+      ]
+    },
+    {
+      "text": "It was the first English-language account of the codebreaking. Some of its *claims* are still disputed.",
+      "suche": [
+        "historian reading",
+        "old newspapers"
+      ]
+    },
+    {
+      "text": "Thousands stayed silent for decades. Could *you* keep a secret that big?",
+      "suche": [
+        "crowd walking",
+        "locked vault"
+      ]
+    }
+  ],
+  "caption": "Thousands of people knew. Almost none said a word for decades. At Bletchley Park they cracked Nazi messages, then kept it secret long after the war ended. Could you keep a secret that big for 29 years? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#bletchleypark",
+    "#enigma",
+    "#ww2",
+    "#history",
+    "#declassified"
+  ],
+  "quellen": [
+    "F. W. Winterbotham, The Ultra Secret (Weidenfeld & Nicolson, 1974)",
+    "Dr. Enigma: 'Who spilt the beans? How the Enigma secret was revealed' (2021)",
+    "U.S. Naval Institute, Naval History: 'Secret at Bletchley Park' (1997)",
+    "Imperial War Museum / Bletchley Park Trust: history of the codebreakers"
+  ],
+  "story_frage": "Ten thousand people kept Britain's Enigma secret for decades.",
+  "archiv_begriffe": [
+    "Bletchley Park",
+    "Enigma machine",
+    "Bombe Bletchley Park"
+  ],
+  "buch_suche": "Bletchley Park Enigma Ultra secret book"
+}
