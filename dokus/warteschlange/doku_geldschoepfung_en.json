@@ -1,0 +1,789 @@
+{
+ "id": "doku_geldschoepfung_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "Banks Create 97% Of Britain's Money. Here's How They Really Do It | Documentary",
+ "hashtags": [
+  "#documentary",
+  "#money",
+  "#banking",
+  "#economics",
+  "#finance"
+ ],
+ "quellen": [
+  "Michael McLeay, Amar Radia and Ryland Thomas, 'Money creation in the modern economy', Bank of England Quarterly Bulletin 2014 Q1, 14 March 2014",
+  "Deutsche Bundesbank, Monthly Report April 2017: 'The role of banks, non-banks and the central bank in the money creation process'; Bundesbank explainer 'How money is created'",
+  "Richard A. Werner, 'Can banks individually create money out of nothing? — The theories and the empirical evidence', International Review of Financial Analysis, Vol. 36, 2014, pp. 1-19",
+  "Jaromir Benes and Michael Kumhof, 'The Chicago Plan Revisited', IMF Working Paper WP/12/202, August 2012",
+  "Richard Nixon, 'Address to the Nation Outlining a New Economic Policy: The Challenge of Peace', 15 August 1971 (American Presidency Project); Federal Reserve History, 'Nixon Ends Convertibility of U.S. Dollars to Gold'",
+  "Board of Governors of the Federal Reserve System, Reserve Requirements (ratios reduced to zero effective 26 March 2020); Federal Reserve Balance Sheet Developments report, May 2022",
+  "Bank of England, 'QE at the Bank of England: a perspective on its functioning and effectiveness', Quarterly Bulletin 2022 Q1 (APF peak of £895 billion)",
+  "Swiss Federal Chancellery, popular vote of 10 June 2018 on the Sovereign Money Initiative; Bloomberg, 'Swiss Voters Reject Radical Sovereign Money Plan in Landslide', 10 June 2018",
+  "U.S. Bureau of Labor Statistics CPI release, June 2022; Eurostat euro indicators, 17 November 2022; Office for National Statistics, Consumer price inflation, October 2022",
+  "California Department of Financial Protection and Innovation, order taking possession of Silicon Valley Bank, 10 March 2023; National Audit Office, 'HM Treasury: The nationalisation of Northern Rock', March 2009"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "You go to your bank and ask for a mortgage. Three hundred thousand dollars. The manager checks your salary, you sign the contract, and a few seconds later the number appears in your account. Where did that money come from? Most people would say: from other customers' savings. That answer is wrong.",
+   "bilder": [
+    {
+     "suche": [
+      "bank office loan signing",
+      "signing contract pen"
+     ]
+    },
+    {
+     "suche": [
+      "online banking screen",
+      "laptop bank account"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody took that money out of someone else's account. Nobody printed it. In the moment the loan was approved, the bank created brand new money, simply by typing a number into your account. This is not a conspiracy theory. In two thousand fourteen, the Bank of England explained it in its own official bulletin.",
+   "bilder": [
+    {
+     "archiv": "File:London.bankofengland.arp.jpg",
+     "hinweis": "Bank of England, London",
+     "suche": [
+      "bank of england building",
+      "london financial district"
+     ]
+    },
+    {
+     "suche": [
+      "typing keyboard close up",
+      "computer keyboard numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By the Bank of England's count, around ninety seven percent of the money in Britain's economy existed only as bank deposits, not as coins or notes. So if private banks create most of our money, who gave them that power, who decides how much they create, and what happens to you when they get it wrong?",
+   "bilder": [
+    {
+     "karte": "97%",
+     "unter": "of UK money: bank deposits, 2014"
+    },
+    {
+     "archiv": "File:Bank of England Threadneedle St. (12565194585).jpg",
+     "hinweis": "Threadneedle Street, London",
+     "suche": [
+      "old bank facade columns",
+      "city of london street"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "The Story We Were Taught"
+  },
+  {
+   "text": "Ask most people how a bank works, and you hear the same story. Savers bring their money in. The bank keeps a small part in reserve and lends the rest out to borrowers. For decades, many economics textbooks added a neat formula on top, the so called money multiplier.",
+   "bilder": [
+    {
+     "suche": [
+      "piggy bank coins",
+      "coins saving jar"
+     ]
+    },
+    {
+     "suche": [
+      "economics textbook pages",
+      "university lecture hall"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In that model, the central bank creates a fixed amount of base money, and commercial banks can only multiply it up, step by step, lending out a fraction of every deposit. The bank, in this picture, is a middleman. It cannot lend what it does not have.",
+   "bilder": [
+    {
+     "suche": [
+      "chalkboard formula",
+      "teacher writing chalkboard"
+     ]
+    },
+    {
+     "suche": [
+      "bank teller counter",
+      "cash counting machine"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then, in March two thousand fourteen, three economists at the Bank of England, Michael McLeay, Amar Radia and Ryland Thomas, published an article called Money creation in the modern economy. It told a different story.",
+   "bilder": [
+    {
+     "karte": "14 MARCH 2014",
+     "unter": "Bank of England Quarterly Bulletin"
+    },
+    {
+     "archiv": "File:The Bank of England on Threadneedle Street - geograph.org.uk - 3898553.jpg",
+     "hinweis": "Bank of England, 2014",
+     "suche": [
+      "bank of england building",
+      "london old building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Banks, the authors wrote, do not act simply as intermediaries, lending out deposits that savers place with them. And they do not multiply up central bank money to create new loans. The process actually runs the other way around.",
+   "bilder": [
+    {
+     "zitat": "Whenever a bank makes a loan, it simultaneously creates a matching deposit in the borrower's bank account, thereby creating new money.",
+     "quelle": "Bank of England Quarterly Bulletin, 2014"
+    },
+    {
+     "suche": [
+      "bank documents desk",
+      "financial report paper"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In other words, the loan comes first, and the deposit is created with it. Your mortgage does not move existing money from a saver to you. It brings new money into the world. And the paper adds a mirror image: when you pay a loan back, that money is destroyed again.",
+   "bilder": [
+    {
+     "suche": [
+      "house keys handover",
+      "new home keys"
+     ]
+    },
+    {
+     "suche": [
+      "paper shredder",
+      "shredding documents"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Three years later, Germany's central bank, the Bundesbank, published a similar explanation in its April two thousand seventeen monthly report. Banks, it said, can create money through accounting entries, and they do not need spare central bank reserves before they lend. The economist John Kenneth Galbraith had put it more sharply back in nineteen seventy five.",
+   "bilder": [
+    {
+     "archiv": "File:Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+     "hinweis": "Frankfurt, seat of the ECB",
+     "suche": [
+      "frankfurt skyline",
+      "frankfurt bank towers"
+     ]
+    },
+    {
+     "archiv": "File:John Kenneth Galbraith 1982.jpg",
+     "hinweis": "John Kenneth Galbraith, 1982",
+     "suche": [
+      "old library books",
+      "vintage typewriter"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He wrote that the process by which banks create money is so simple that the mind is repelled. But how did we end up here? To understand that, we have to go back more than three hundred years.",
+   "bilder": [
+    {
+     "zitat": "The process by which banks create money is so simple that the mind is repelled.",
+     "quelle": "J. K. Galbraith, Money: Whence It Came, Where It Went, 1975"
+    },
+    {
+     "archiv": "File:John Kenneth Galbraith.jpg",
+     "hinweis": "Galbraith at the LSE",
+     "suche": [
+      "old library books",
+      "lecture hall"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "From Gold To Promises"
+  },
+  {
+   "text": "In seventeenth century London, merchants stored gold with goldsmiths for safekeeping and received paper receipts in return. Soon people were paying each other with the receipts instead of the gold. And the goldsmiths noticed something: not everyone came back for their gold at the same time.",
+   "bilder": [
+    {
+     "suche": [
+      "gold coins pile",
+      "antique gold coins"
+     ]
+    },
+    {
+     "suche": [
+      "old paper document quill",
+      "antique manuscript"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So they started issuing more receipts than they had gold in the vault. It worked, as long as the trust held. Then, in sixteen ninety four, King William the Third needed money for his war against France.",
+   "bilder": [
+    {
+     "archiv": "File:King William III by Thomas Murray.jpg",
+     "hinweis": "King William III",
+     "suche": [
+      "royal palace interior",
+      "old oil painting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A group of investors offered the government a loan of one point two million pounds. In return, they received a royal charter on the twenty seventh of July sixteen ninety four. Their company was called the Governor and Company of the Bank of England. Money and state debt were tied together from day one.",
+   "bilder": [
+    {
+     "karte": "£1.2 MILLION",
+     "unter": "the loan that founded the Bank of England"
+    },
+    {
+     "archiv": "File:The Bank of England, London, 1885-1895.jpg",
+     "hinweis": "Bank of England, 1885 to 1895",
+     "suche": [
+      "old london street",
+      "victorian street"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For the next two centuries, paper money was, at least in theory, a promise to pay in gold or silver. In nineteen forty four, at Bretton Woods in New Hampshire, the Allied nations built a new system around the dollar. Other currencies were pegged to the dollar, and the dollar was convertible into gold at thirty five dollars an ounce for foreign governments.",
+   "bilder": [
+    {
+     "archiv": "File:Morgenthau Bretton Woods opening 1944.jpg",
+     "hinweis": "Bretton Woods opening, 1944",
+     "suche": [
+      "conference hall vintage",
+      "old hotel ballroom"
+     ]
+    },
+    {
+     "archiv": "File:Photograph of a vault with gold bars - NARA - 296609.jpg",
+     "hinweis": "Gold vault, 1938",
+     "suche": [
+      "gold bars vault",
+      "bank vault door"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That ended on a Sunday evening. On the fifteenth of August nineteen seventy one, after a weekend of secret talks at Camp David, President Richard Nixon went on television and announced that the United States would suspend temporarily the convertibility of the dollar into gold.",
+   "bilder": [
+    {
+     "karte": "15 AUG 1971",
+     "unter": "the dollar leaves gold"
+    },
+    {
+     "archiv": "File:Nixon 30-0316a.jpg",
+     "hinweis": "President Richard Nixon",
+     "suche": [
+      "vintage television",
+      "old tv broadcast"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Temporarily turned out to be forever. Since then, the world's major currencies have not been backed by any metal. A dollar, a euro or a pound is worth something because people accept it, governments demand taxes in it, and central banks manage it. And most of it is created, every day, by ordinary commercial banks.",
+   "bilder": [
+    {
+     "archiv": "File:Goldvault nyc.jpg",
+     "hinweis": "New York Fed gold vault",
+     "suche": [
+      "gold bars stack",
+      "bank vault"
+     ]
+    },
+    {
+     "suche": [
+      "money printing press",
+      "banknotes stack"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The Experiment In Bavaria"
+  },
+  {
+   "text": "Even after the Bank of England paper, one question remained. Does every single bank really create money from scratch when it lends, or does it secretly fund each loan from somewhere else? In two thousand thirteen, the British economist Richard Werner decided to test it in the real world.",
+   "bilder": [
+    {
+     "suche": [
+      "small town bank building",
+      "village street germany"
+     ]
+    },
+    {
+     "suche": [
+      "scientist notebook",
+      "researcher writing notes"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "According to his paper, Werner asked several large European banks to take part. They declined. A small cooperative bank agreed: Raiffeisenbank Wildenberg, in a small town in Lower Bavaria, in southern Germany.",
+   "bilder": [
+    {
+     "suche": [
+      "bavaria village church",
+      "german countryside town"
+     ]
+    },
+    {
+     "suche": [
+      "bank branch entrance",
+      "small bank office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the seventh of August two thousand thirteen, with the bank's directors present, Werner personally borrowed two hundred thousand euros, at the time about two hundred sixty five thousand dollars. Then he examined how the bank booked the transaction, line by line, in its internal accounts.",
+   "bilder": [
+    {
+     "karte": "€200,000",
+     "unter": "test loan, 7 August 2013"
+    },
+    {
+     "suche": [
+      "accounting ledger",
+      "spreadsheet on computer screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His finding, published in the International Review of Financial Analysis in two thousand fourteen: the money was credited to his account immediately. In his account of the bank's books, the bank did not draw the sum from other customers' deposits or from another bank. In his words, the study established for the first time empirically that banks individually create money out of nothing.",
+   "bilder": [
+    {
+     "zitat": "banks individually create money out of nothing",
+     "quelle": "Richard Werner, International Review of Financial Analysis, 2014"
+    },
+    {
+     "suche": [
+      "bank statement document",
+      "financial papers desk"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Not everyone accepts that wording. Critics, for example in a column on the economics portal VoxEU, argue that banks do not create money out of thin air, but out of an asset: the borrower's promise to pay it back. Maybe both are true. The bank creates new money, but it is backed by your debt.",
+   "bilder": [
+    {
+     "suche": [
+      "signing loan contract",
+      "handshake business office"
+     ]
+    },
+    {
+     "suche": [
+      "calculator paperwork",
+      "debt bills table"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And that is the key. Every new dollar or euro in your bank account exists because someone, somewhere, took on a debt. So what happens when banks create too much of it?",
+   "bilder": [
+    {
+     "suche": [
+      "credit card swipe",
+      "credit cards wallet"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Boom And The Run"
+  },
+  {
+   "text": "Banks are not completely free. The Bank of England stresses that lending is limited by the interest rates set by the central bank, by competition, by how many people want to borrow, and by rules on how much capital a bank must hold. But in the years before two thousand eight, those brakes were weak.",
+   "bilder": [
+    {
+     "archiv": "File:Bank of England, London.JPG",
+     "hinweis": "Bank of England, London",
+     "suche": [
+      "london financial district",
+      "central bank building"
+     ]
+    },
+    {
+     "suche": [
+      "brake pedal car",
+      "stop sign"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Banks in America, Britain and Europe lent enormous amounts for property. Every mortgage created new deposits, and the new money pushed house prices higher, which in turn justified even bigger mortgages. As long as prices rose, everyone seemed to win.",
+   "bilder": [
+    {
+     "suche": [
+      "suburban houses aerial",
+      "housing construction"
+     ]
+    },
+    {
+     "suche": [
+      "for sale sign house",
+      "real estate sign"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One of the most aggressive lenders in Britain was Northern Rock, a bank from Newcastle. It funded a large part of its mortgage book not with customer savings, but with short term borrowing on the financial markets. When those markets froze in the summer of two thousand seven, the money stopped coming.",
+   "bilder": [
+    {
+     "archiv": "File:Northern Rock Northumberland Street.jpg",
+     "hinweis": "Northern Rock branch, October 2007",
+     "suche": [
+      "bank branch street",
+      "newcastle city street"
+     ]
+    },
+    {
+     "suche": [
+      "stock market screen red",
+      "trading screens falling"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the fourteenth of September two thousand seven, news broke that the Bank of England was providing emergency support. Customers queued outside branches to take out their savings. It was the first run on a British bank in more than a century. In February two thousand eight, Northern Rock was nationalised.",
+   "bilder": [
+    {
+     "karte": "14 SEPT 2007",
+     "unter": "queues outside Northern Rock"
+    },
+    {
+     "suche": [
+      "people queue street",
+      "line of people waiting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A year later the whole system shook. Lehman Brothers collapsed in September two thousand eight, and governments spent hundreds of billions to rescue banks. That is the uncomfortable twist: private banks create most of the money, but when they fail, the public is asked to carry the risk.",
+   "bilder": [
+    {
+     "suche": [
+      "wall street sign",
+      "new york stock exchange"
+     ]
+    },
+    {
+     "suche": [
+      "newspaper headlines crisis",
+      "financial crisis news"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Printing Press Nobody Sees"
+  },
+  {
+   "text": "After the crash, central banks reached for a tool that sounds technical but is enormous: quantitative easing. A central bank creates new reserves electronically and uses them to buy government bonds and other assets from the market. The goal is to push down interest rates and keep money flowing.",
+   "bilder": [
+    {
+     "archiv": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+     "hinweis": "Federal Reserve, Washington",
+     "suche": [
+      "federal reserve building",
+      "washington dc government building"
+     ]
+    },
+    {
+     "suche": [
+      "computer screen numbers",
+      "digital data screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Before the crisis, the Federal Reserve's balance sheet was below one trillion dollars. By the spring of two thousand twenty two, after the pandemic, it stood at about eight point nine trillion dollars. The Bank of England's purchases reached a peak of eight hundred ninety five billion pounds by the end of two thousand twenty one.",
+   "bilder": [
+    {
+     "karte": "$8.9 TRILLION",
+     "unter": "Federal Reserve balance sheet, 2022"
+    },
+    {
+     "archiv": "File:The Entrance to the FOMC Board Room.jpg",
+     "hinweis": "Federal Reserve board room",
+     "suche": [
+      "conference room table",
+      "government meeting room"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In March two thousand twenty, the Fed took another quiet step. It cut the reserve requirement, the share of deposits banks had to hold at the central bank, from up to ten percent to zero. Effective the twenty sixth of March. The old textbook brake simply no longer existed.",
+   "bilder": [
+    {
+     "karte": "0%",
+     "unter": "U.S. reserve requirement since March 2020"
+    },
+    {
+     "archiv": "File:Federal Reserve Building - eagle and pediment - 2012-09-13.jpg",
+     "hinweis": "Federal Reserve Building",
+     "suche": [
+      "government building eagle",
+      "marble columns"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In two thousand twenty, the broad American money supply, known as M two, grew by about a quarter in a single year. According to an analysis published by the Cato Institute, that was the fastest growth since nineteen forty three, in the middle of the Second World War.",
+   "bilder": [
+    {
+     "karte": "+25%",
+     "unter": "U.S. M2 money supply in 2020"
+    },
+    {
+     "suche": [
+      "dollar bills counting",
+      "money stacks"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then prices took off. In June two thousand twenty two, American inflation hit nine point one percent, the highest since nineteen eighty one. In October, it reached ten point six percent in the euro area and eleven point one percent in Britain. Energy prices and the war in Ukraine played a huge role. How much of it was the money itself? Economists still argue about that.",
+   "bilder": [
+    {
+     "karte": "9.1%",
+     "unter": "U.S. inflation, June 2022"
+    },
+    {
+     "suche": [
+      "supermarket prices shelf",
+      "gas station price sign"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Who Should Hold The Pen?"
+  },
+  {
+   "text": "If the power to create money is this important, should private banks have it at all? The question is not new. In the nineteen thirties, after the Great Depression, economists in Chicago and the Yale professor Irving Fisher promoted a radical idea that became known as the Chicago Plan.",
+   "bilder": [
+    {
+     "archiv": "File:Prof Irving Fisher, noted economist - photo. by Bain News Service, New York. LCCN90711700.jpg",
+     "hinweis": "Irving Fisher",
+     "suche": [
+      "vintage university building",
+      "old newspaper archive"
+     ]
+    },
+    {
+     "suche": [
+      "great depression bread line",
+      "1930s city street"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Banks would have to hold one hundred percent reserves for deposits. Only the state would create money, and banks could only lend money that already existed. Fisher claimed it would end bank runs and sharply reduce debt.",
+   "bilder": [
+    {
+     "archiv": "File:Irvingfisher.jpg",
+     "hinweis": "Irving Fisher, 1927",
+     "suche": [
+      "old bank vault",
+      "antique safe"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "For decades, the plan was a footnote. Then, in two thousand twelve, two economists at the International Monetary Fund, Jaromir Benes and Michael Kumhof, published a working paper called The Chicago Plan Revisited. Their model found support for all of Fisher's claims. The paper stated that it did not represent the official views of the IMF.",
+   "bilder": [
+    {
+     "karte": "2012",
+     "unter": "IMF working paper: The Chicago Plan Revisited"
+    },
+    {
+     "suche": [
+      "international conference room",
+      "economists meeting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Switzerland actually voted on a version of this idea. The so called Vollgeld initiative, German for sovereign money, would have given the Swiss National Bank the sole right to create money, including the money in bank accounts. The government, parliament and the central bank all opposed it.",
+   "bilder": [
+    {
+     "archiv": "File:Federal Palace of Switzerland in Bern.jpg",
+     "hinweis": "Federal Palace, Bern",
+     "suche": [
+      "swiss flag",
+      "bern old town"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Thomas Jordan, then head of the Swiss National Bank, was reported as calling it a dangerous experiment. On the tenth of June two thousand eighteen, about seventy six percent of voters rejected it. Only twenty four point three percent said yes.",
+   "bilder": [
+    {
+     "karte": "75.7% NO",
+     "unter": "Swiss sovereign money vote, 10 June 2018"
+    },
+    {
+     "archiv": "File:Bundeshaus Nordfassade.jpg",
+     "hinweis": "Swiss parliament building",
+     "suche": [
+      "ballot box voting",
+      "voting booth"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So the people of one of the richest countries on earth looked at the alternative and chose to keep the current system. Were they right to fear the unknown? Or did they simply not understand what they were voting on?",
+   "bilder": [
+    {
+     "archiv": "File:Swiss Federal Palace from South.jpg",
+     "hinweis": "Federal Palace, Bern",
+     "suche": [
+      "swiss mountains city",
+      "bern city view"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "Here is the part that matters for your own life. The money in your current account is not a pile of cash with your name on it. Legally, it is a promise from your bank, a debt the bank owes you. That is why governments guarantee deposits, up to two hundred fifty thousand dollars in the United States and one hundred thousand euros in the European Union.",
+   "bilder": [
+    {
+     "suche": [
+      "bank account app phone",
+      "mobile banking app"
+     ]
+    },
+    {
+     "suche": [
+      "atm withdrawing money",
+      "cash machine"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And promises can be tested. On the ninth of March two thousand twenty three, customers and investors tried to pull forty two billion dollars out of Silicon Valley Bank in a single day. The next morning, regulators shut the bank down. Most of its deposits had been above the insured limit.",
+   "bilder": [
+    {
+     "karte": "$42 BILLION",
+     "unter": "withdrawals attempted in one day, SVB 2023"
+    },
+    {
+     "suche": [
+      "smartphone banking app",
+      "silicon valley office building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "There is a second effect. New money does not reach everyone at the same time. It flows first to those who borrow it and to the assets it buys, often property and stocks. Economists call this the Cantillon effect, after the eighteenth century writer Richard Cantillon: those closest to new money may benefit before prices rise for everyone else.",
+   "bilder": [
+    {
+     "suche": [
+      "luxury apartment building",
+      "city skyline apartments"
+     ]
+    },
+    {
+     "suche": [
+      "stock market chart",
+      "stock ticker screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So when house prices rise faster than wages for years, is that just the market? Or is it partly the result of who creates money, and what they choose to lend it for?",
+   "bilder": [
+    {
+     "suche": [
+      "young couple apartment viewing",
+      "house keys door"
+     ]
+    },
+    {
+     "suche": [
+      "city apartment windows night"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 8",
+   "untertitel": "Epilogue"
+  },
+  {
+   "text": "Today, most of the money you earn, spend and save was created by a private bank at the moment someone took out a loan. The Bank of England says it. The Bundesbank says it. A small bank in Bavaria showed it in its own books. And yet most people still believe their bank is lending out someone else's savings.",
+   "bilder": [
+    {
+     "archiv": "File:London.bankofengland.arp.jpg",
+     "hinweis": "Bank of England, London",
+     "suche": [
+      "bank of england",
+      "city of london"
+     ]
+    },
+    {
+     "suche": [
+      "bavaria village bank",
+      "german small town"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The system has given us easy credit, homes and growth. It has also given us bubbles, bank runs and bailouts. Who should have the power to create money, private banks, central banks or elected governments? And would you trust any of them with it? Tell me in the comments.",
+   "bilder": [
+    {
+     "archiv": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+     "hinweis": "Federal Reserve, Washington",
+     "suche": [
+      "federal reserve building",
+      "money printing"
+     ]
+    }
+   ]
+  }
+ ],
+ "beschreibung": "When a bank gives you a loan, it does not hand you someone else's savings. It creates new money. The Bank of England said so in 2014, and by its count about 97 percent of the money in Britain's economy existed as bank deposits. This documentary follows the story from the goldsmiths of 17th century London and Nixon's 1971 gold shock to a test loan in a small Bavarian bank, the 2007 run on Northern Rock, trillions in quantitative easing, the inflation of 2022 and Switzerland's 2018 vote on taking money creation away from banks.\n\nChapters:\n0:00 Who creates your money?\n1:08 The Story We Were Taught\n3:26 From Gold To Promises\n5:36 The Experiment In Bavaria\n7:38 The Boom And The Run\n9:25 The Printing Press Nobody Sees\n11:22 Who Should Hold The Pen?\n13:20 What It Means For You\n14:53 Epilogue\n\nThis video explains how money is created according to central bank publications and peer reviewed research; it is not financial advice. Interpretations that remain debated among economists are presented as open questions."
+}
