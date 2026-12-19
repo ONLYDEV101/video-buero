@@ -142,6 +142,15 @@ jobs:
         if: steps.ep.outputs.liste != ''
         run: python -u scripts/render.py ${{ steps.ep.outputs.liste }}
 
+      - name: Astra prüft den Einstieg (nur Bericht)
+        # 19.12. (User): GPT-6.3 Astra als Prüfer. Ohne Secret OPENAI_API_KEY wird übersprungen; blockiert nie.
+        if: steps.ep.outputs.liste != ''
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python -u scripts/astra_pruefen.py out/*.mp4
+
       - uses: actions/upload-artifact@v4
         if: steps.ep.outputs.liste != ''
         with:
