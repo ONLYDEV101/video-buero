@@ -65,22 +65,22 @@
   {
    "text": "Alaska Natives in the region quickly *mobilized* against it.",
    "suche": [
-    "arctic village",
-    "snow village"
+    "sea ice",
+    "arctic"
    ]
   },
   {
    "text": "The plan was *canceled.* No device ever reached the site.",
    "suche": [
-    "empty tundra",
-    "snowy tundra"
+    "snow landscape",
+    "arctic"
    ]
   },
   {
    "text": "Would a nuclear harbor have been *worth it?*",
    "suche": [
-    "arctic harbor",
-    "icy sea"
+    "iceberg",
+    "sea ice"
    ]
   }
  ],
