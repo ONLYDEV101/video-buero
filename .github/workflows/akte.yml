@@ -1,0 +1,65 @@
+name: Akten posten
+# Akten-Stil (freigegeben 20.12.2026): eine faellige Akte pro Lauf auf Instagram, YouTube und TikTok.
+on:
+  schedule:
+    - cron: "5 16 * * *"            # 17:05 deutscher Zeit
+  workflow_dispatch:
+    inputs:
+      heute:
+        description: "Datum erzwingen (JJJJ-MM-TT), leer = heute"
+        required: false
+permissions:
+  contents: write
+jobs:
+  akte:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_BUSINESS_ID: "1910359486633208"
+      IG_KURZ: nein
+      STORIES: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Faellige Akte holen
+        id: akte
+        env:
+          HEUTE: ${{ inputs.heute }}
+        run: echo "id=$(python scripts/akte_auto.py)" >> "$GITHUB_OUTPUT"
+      - name: ffmpeg
+        if: steps.akte.outputs.id != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Instagram
+        id: ig
+        if: steps.akte.outputs.id != ''
+        continue-on-error: true
+        run: python scripts/post_instagram.py "out/${{ steps.akte.outputs.id }}.mp4"
+      - name: YouTube
+        id: yt
+        if: steps.akte.outputs.id != ''
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/post_youtube.py "out/${{ steps.akte.outputs.id }}.mp4"
+      - name: TikTok
+        id: tt
+        if: steps.akte.outputs.id != ''
+        continue-on-error: true
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TIKTOK_ACCOUNT_ID: 6b064d9ed64beccc742452ae
+          TIKTOK_MODUS: oeffentlich
+          TIKTOK_ZUSTIMMUNG: "ja"
+        run: python scripts/post_tiktok.py "out/${{ steps.akte.outputs.id }}.mp4"
+      - name: Als gepostet markieren
+        if: steps.akte.outputs.id != '' && (steps.ig.outcome == 'success' || steps.yt.outcome == 'success' || steps.tt.outcome == 'success')
+        run: |
+          git config user.name "video-buero"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p akten/gepostet
+          git mv "akten/warteschlange/${{ steps.akte.outputs.id }}.json" akten/gepostet/
+          git commit -m "Akte gepostet: ${{ steps.akte.outputs.id }}"
+          git pull --rebase -q && git push

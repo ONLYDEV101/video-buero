@@ -157,7 +157,8 @@ def posten(video):
     basis = os.path.splitext(video)[0]
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
     try:
-        video = ig_kurz(video)
+        if os.environ.get("IG_KURZ", "ja") != "nein":     # 20.12.: Akten-Videos (bis 90 s) unverkuerzt posten
+            video = ig_kurz(video)
     except Exception as e:
         print(f"Instagram-Kurzfassung ging nicht ({e}) – lade Original")
     mid = hochladen(token, nutzer, video, {"media_type": "REELS", "caption": caption[:2200], "share_to_feed": "true"})
