@@ -1,0 +1,35 @@
+name: Hoerbuch
+on:
+  workflow_dispatch:
+    inputs:
+      auftrag:
+        description: "verschluesselter Auftrag (auftraege/*.json.enc)"
+        required: true
+jobs:
+  hoerbuch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Auftrag entschluesseln
+        env:
+          HB_KEY: ${{ secrets.HOERBUCH_KEY }}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:HB_KEY -in "${{ inputs.auftrag }}" -out /tmp/auftrag.json
+      - name: Sprechen und schneiden
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python scripts/hoerbuch.py /tmp/auftrag.json
+      - name: Ergebnis verschluesseln
+        env:
+          HB_KEY: ${{ secrets.HOERBUCH_KEY }}
+        run: |
+          tar -C out -cf /tmp/hoerbuch.tar hoerbuch
+          mkdir -p out/enc
+          openssl enc -aes-256-cbc -pbkdf2 -pass env:HB_KEY -in /tmp/hoerbuch.tar -out out/enc/hoerbuch.tar.enc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hoerbuch
+          path: out/enc
+          retention-days: 3
