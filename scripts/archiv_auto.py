@@ -65,13 +65,17 @@ def suche(begriff):
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": begriff + " filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "size|extmetadata|url", "iiurlwidth": 512})
-    for versuch in range(3):
+    for versuch in range(4):
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=KOPF), timeout=30))
+            # 20.12.: Bei Überlastung kommt HTTP 200 mit {"error": "cirrussearch-too-busy-error"} – das galt bisher
+            # als "0 Treffer" (A-4 Skyhawk lief deshalb ohne ein einziges Archivfoto). Jetzt: neuer Versuch.
+            if d.get("error"):
+                raise RuntimeError(d["error"].get("code", "API-Fehler"))
             break
         except Exception as e:
             print(f"  Suche '{begriff}' Fehler: {str(e)[:80]} – warte")
-            time.sleep(20 * (versuch + 1))
+            time.sleep(12 * (versuch + 1))
     else:
         return []
     woerter = [w for w in re.findall(r"[a-z0-9-]+", begriff.lower()) if len(w) > 3 and w not in FUELL]
@@ -108,11 +112,12 @@ def ergaenzen(pfad, probe=False):
     begriffe = d.get("archiv_begriffe") or []
     if not begriffe:
         print(pfad, "ohne archiv_begriffe – übersprungen"); return
-    fotos = []
+    fotos, gesehen = [], set()
     for b in begriffe:
         for t in suche(b):
-            if t not in fotos:
-                fotos.append(t)
+            stamm = re.sub(r"\W+", "", os.path.splitext(t)[0].lower())   # gleiches Foto als .jpg und .tif nur einmal
+            if stamm not in gesehen:
+                gesehen.add(stamm); fotos.append(t)
         time.sleep(4)
     plaetze = None
     if fotos:

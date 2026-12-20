@@ -32,21 +32,42 @@
    "suche": [
     "old documents",
     "classified folder"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Arbenz en propaganda.jpg",
+     "hinweis": "Archive photo"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "President Arbenz resigned on June 27, *1954.*",
    "suche": [
     "government building",
     "flag waving"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Jacobo Arbenz 1945.jpg",
+     "hinweis": "Archive photo"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "The CIA's history of it was declassified in *1997.*",
    "suche": [
     "cia headquarters",
     "declassified documents"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:The CIA Original Headquarters Building.jpg",
+     "hinweis": "CIA headquarters"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Can you *trust* what you hear on the radio?",

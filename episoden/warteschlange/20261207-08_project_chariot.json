@@ -11,28 +11,56 @@
    "suche": [
     "alaska coast",
     "arctic ocean"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Storax Sedan nuke.jpg",
+     "hinweis": "Plowshare test, 1962"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Project Chariot, 1958. The site: Cape Thompson, *Alaska.*",
    "suche": [
     "arctic coastline",
     "alaska landscape"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Project Chariot plans.jpg",
+     "hinweis": "Original plan"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "A string of nuclear devices would blast out the *basin.*",
    "suche": [
     "explosion crater",
     "nuclear test desert"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Sedan Plowshare Crater.jpg",
+     "hinweis": "Sedan test crater"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Part of Operation *Plowshare:* peaceful uses for nuclear explosives.",
    "suche": [
     "old documents",
     "scientists meeting"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:HD.8A.042 (11327453953).jpg",
+     "hinweis": "Archive photo"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Alaska Natives in the region quickly *mobilized* against it.",

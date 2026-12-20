@@ -119,7 +119,24 @@ def gruenschirm(datei):
         return False
 
 
+def zu_dunkel(datei, lang=0.0):
+    """True, wenn der Clip fast schwarz ist (20.12.: Operation Trust hatte Szenen, in denen man nichts sah)."""
+    try:
+        hell = []
+        for t in ((0.5, lang / 2, max(0.5, lang - 1)) if lang > 3 else (0.5,)):
+            roh = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", datei, "-frames:v", "1", "-vf", "scale=32:32",
+                                  "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, timeout=30).stdout
+            if roh:
+                hell.append(sum(roh) / len(roh))
+        return bool(hell) and sum(hell) / len(hell) < DUNKEL
+    except Exception:
+        return False
+
+
 # ------------------------------------------------------------------ Pexels
+DUNKEL = 38      # mittlere Helligkeit 0-255; darunter ist nach dem dunklen Look nichts mehr zu erkennen
+
+
 class Pexels:
     def __init__(self, zufall):
         self.key = os.environ.get("PEXELS_API_KEY")
@@ -158,12 +175,15 @@ class Pexels:
                     if re.search(r"green ?screen|chroma|blue ?screen|\balpha\b|cartoon|animation|animated|illustration|infographic|motion graphic|chart|fantasy|monster|anime|demon|dragon|wizard", tags) or \
                             (re.search(tiere, tags) and not re.search(tiere, q.lower())):
                         continue
-                    passend = any(w[:5] in tags for w in stich)
+                    # 20.12.: wie viele Suchwörter stehen wirklich in den Schlagwörtern? Volltreffer kommen zuerst.
+                    passend = sum(bool(re.search(r"\b" + re.escape(w[:max(5, len(w) - 2)]), tags)) for w in stich)
                     groessen = [f for f in v.get("videos", {}).values() if f.get("url") and f.get("width", 0) >= 960]
                     wahl = sorted(groessen, key=lambda f: abs(f["width"] - 1920))
                     if wahl:
-                        (extra if passend else schwach).append(("pb%s" % v["id"], wahl[0]["url"], float(v.get("duration") or 5)))
+                        (extra if passend else schwach).append(("pb%s" % v["id"], wahl[0]["url"], float(v.get("duration") or 5), passend))
                 self.zufall.shuffle(extra)
+                extra.sort(key=lambda e: -e[3])           # stabil: innerhalb gleicher Güte bleibt es gemischt
+                extra, schwach = [e[:3] for e in extra], [e[:3] for e in schwach]
                 treffer += extra + (schwach[:2] if len(extra) < 3 else [])
                 print(f"  Pixabay '{q}': {len(extra)} Clips")
             except Exception as e:
@@ -172,6 +192,8 @@ class Pexels:
         return treffer
 
     def clip(self, anfragen, ziel):
+        notfall = None                                    # dunkler Clip nur, wenn gar nichts Helleres da ist
+        dunkel = 0
         for q in anfragen:
             for vid, link, lang in self.suche(q):
                 if vid in self.benutzt:
@@ -184,10 +206,18 @@ class Pexels:
                     if gruenschirm(ziel):
                         print("  Greenscreen erkannt, übersprungen:", vid)
                         continue
+                    if dunkel < 5 and zu_dunkel(ziel, lang):
+                        print("  Zu dunkel, übersprungen:", vid)
+                        dunkel += 1
+                        if notfall is None:
+                            shutil.copyfile(ziel, ziel + ".dunkel"); notfall = lang
+                        continue
                     return lang
                 except Exception as e:
                     print("  Download ging nicht:", str(e)[:150])
-        return None
+        if notfall is not None:
+            shutil.copyfile(ziel + ".dunkel", ziel)
+        return notfall
 
 
 # ------------------------------------------------------------------ Bild
