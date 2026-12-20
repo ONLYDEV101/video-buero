@@ -11,7 +11,14 @@
    "suche": [
     "ancient shipwreck",
     "diver underwater"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Ancient Greece Bronze Statue of a Youth, from Antikythera Shipwreck, c. 340-330 BC.jpg",
+     "hinweis": "Found in the same wreck"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "The *Antikythera mechanism* was pulled up off Greece in 1901.",

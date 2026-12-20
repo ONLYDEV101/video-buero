@@ -1,78 +1,103 @@
 {
-  "id": "20261218-08_philby_vanishes",
-  "sprache": "en",
-  "label": "Cold War Files",
-  "titel": "The Spy Who Vanished From Beirut",
-  "yt_titel": "How Did A Top British Spy Vanish From Beirut?",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261218-08_philby_vanishes",
+ "sprache": "en",
+ "label": "Cold War Files",
+ "titel": "The Spy Who Vanished From Beirut",
+ "yt_titel": "How Did A Top British Spy Vanish From Beirut?",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "A top British spy vanished from *Beirut* in one night.",
+   "suche": [
+    "beirut harbor",
+    "old cargo ship"
+   ]
+  },
+  {
+   "text": "*Kim Philby* had spied for the Soviets since the 1930s.",
+   "suche": [
+    "old british passport",
+    "cambridge university"
+   ],
+   "archiv": [
     {
-      "text": "A top British spy vanished from *Beirut* in one night.",
-      "suche": [
-        "beirut harbor",
-        "old cargo ship"
-      ]
-    },
-    {
-      "text": "*Kim Philby* had spied for the Soviets since the 1930s.",
-      "suche": [
-        "old british passport",
-        "cambridge university"
-      ]
-    },
-    {
-      "text": "In January 1963, an old MI6 friend *confronted* him.",
-      "suche": [
-        "interrogation room",
-        "tape recorder"
-      ]
-    },
-    {
-      "text": "Philby confessed. Then on *23 January 1963,* he disappeared.",
-      "suche": [
-        "freighter ship",
-        "night harbor"
-      ]
-    },
-    {
-      "text": "He resurfaced in *Moscow.* Soviet asylum was announced in July.",
-      "suche": [
-        "moscow skyline",
-        "soviet flag"
-      ]
-    },
-    {
-      "text": "None of the Cambridge Five were ever *prosecuted.*",
-      "suche": [
-        "london parliament",
-        "courtroom"
-      ]
-    },
-    {
-      "text": "Did Britain let him *walk?*",
-      "suche": [
-        "old documents",
-        "closed door"
-      ]
+     "datei": "File:Kim Philby 1955.jpg",
+     "hinweis": "Kim Philby, 1955"
     }
-  ],
-  "caption": "He confessed to MI6 in Beirut, then vanished and reappeared in Moscow. Britain's most famous double agent never stood trial. Did they let him walk? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#spy",
-    "#coldwar",
-    "#mi6",
-    "#history",
-    "#declassified"
-  ],
-  "quellen": [
-    "The National Archives (UK): 'Confessions from the Cambridge Five' (KV 2/4727, Beirut interrogation transcript)",
-    "EBSCO Research Starters: 'Kim Philby Defects'",
-    "Soviet asylum announced 30 July 1963 (reference histories of the Cambridge Five)"
-  ],
-  "story_frage": "A top British spy confessed in Beirut, then vanished.",
-  "archiv_begriffe": [
-    "Kim Philby",
-    "Kim Philby Moscow"
-  ],
-  "buch_suche": "Kim Philby Cambridge Spies book"
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "In January 1963, an old MI6 friend *confronted* him.",
+   "suche": [
+    "interrogation room",
+    "tape recorder"
+   ]
+  },
+  {
+   "text": "Philby confessed. Then on *23 January 1963,* he disappeared.",
+   "suche": [
+    "freighter ship",
+    "night harbor"
+   ]
+  },
+  {
+   "text": "He resurfaced in *Moscow.* Soviet asylum was announced in July.",
+   "suche": [
+    "moscow skyline",
+    "soviet flag"
+   ],
+   "archiv": [
+    {
+     "datei": "File:KGB-Lubyanka-1983.jpg",
+     "hinweis": "KGB headquarters, 1983"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "None of the Cambridge Five were ever *prosecuted.*",
+   "suche": [
+    "london parliament",
+    "courtroom"
+   ],
+   "archiv": [
+    {
+     "datei": "File:Guy Burgess.jpg",
+     "hinweis": "Guy Burgess"
+    },
+    {
+     "datei": "File:Donald Duart Maclean.jpg",
+     "hinweis": "Donald Maclean"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "Did Britain let him *walk?*",
+   "suche": [
+    "old documents",
+    "closed door"
+   ]
+  }
+ ],
+ "caption": "He confessed to MI6 in Beirut, then vanished and reappeared in Moscow. Britain's most famous double agent never stood trial. Did they let him walk? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#spy",
+  "#coldwar",
+  "#mi6",
+  "#history",
+  "#declassified"
+ ],
+ "quellen": [
+  "The National Archives (UK): 'Confessions from the Cambridge Five' (KV 2/4727, Beirut interrogation transcript)",
+  "EBSCO Research Starters: 'Kim Philby Defects'",
+  "Soviet asylum announced 30 July 1963 (reference histories of the Cambridge Five)"
+ ],
+ "story_frage": "A top British spy confessed in Beirut, then vanished.",
+ "archiv_begriffe": [
+  "Kim Philby",
+  "Kim Philby Moscow"
+ ],
+ "buch_suche": "Kim Philby Cambridge Spies book"
 }

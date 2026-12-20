@@ -12,14 +12,28 @@
    "suche": [
     "radar screen",
     "rocket launch"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Black Brant XII Launch - GPN-2000-001325.jpg",
+     "hinweis": "Black Brant XII rocket"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "A Norwegian aurora rocket launched in *1995.*",
    "suche": [
     "aurora sky",
     "rocket launch"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Rocketrangewinter.JPG",
+     "hinweis": "Andøya Rocket Range"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Radar saw a possible *missile.* The nuclear briefcase reached Yeltsin.",

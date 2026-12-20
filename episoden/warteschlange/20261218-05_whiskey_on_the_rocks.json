@@ -1,116 +1,137 @@
 {
-  "id": "20261218-05_whiskey_on_the_rocks",
-  "sprache": "en",
-  "label": "Cold War Files",
-  "titel": "The Soviet Sub On Sweden's Rocks",
-  "yt_titel": "Why Did A Soviet Sub Run Aground In Sweden?",
-  "klang": "voll",
-  "format": "lang",
-  "szenen": [
+ "id": "20261218-05_whiskey_on_the_rocks",
+ "sprache": "en",
+ "label": "Cold War Files",
+ "titel": "The Soviet Sub On Sweden's Rocks",
+ "yt_titel": "Why Did A Soviet Sub Run Aground In Sweden?",
+ "klang": "voll",
+ "format": "lang",
+ "szenen": [
+  {
+   "text": "A Soviet submarine got stuck on the rocks of a *neutral* country.",
+   "suche": [
+    "submarine surfaced",
+    "rocky coast"
+   ],
+   "archiv": [
     {
-      "text": "A Soviet submarine got stuck on the rocks of a *neutral* country.",
-      "suche": [
-        "submarine surfaced",
-        "rocky coast"
-      ]
-    },
-    {
-      "text": "On *27 October 1981,* it ran aground near Karlskrona, Sweden. It was deep inside a restricted military zone.",
-      "suche": [
-        "swedish coast",
-        "navy base"
-      ]
-    },
-    {
-      "text": "It was a Whiskey-class boat, labelled *U 137* by Sweden. Fifty-six crew were on board.",
-      "suche": [
-        "old submarine",
-        "sailors"
-      ]
-    },
-    {
-      "text": "Moscow blamed broken *navigation* equipment. Sweden's navy did not buy it.",
-      "suche": [
-        "ship compass",
-        "radar screen"
-      ]
-    },
-    {
-      "text": "Swedish officers found it only a few kilometers from a major *naval base.*",
-      "suche": [
-        "navy port",
-        "warship harbor"
-      ]
-    },
-    {
-      "text": "Then Swedish experts measured the hull from outside. They found signs of *uranium-238* near a torpedo tube.",
-      "suche": [
-        "geiger counter",
-        "laboratory measurement"
-      ]
-    },
-    {
-      "text": "On 5 November, the Swedish prime minister said the boat probably carried *nuclear* weapons.",
-      "suche": [
-        "press conference",
-        "television news"
-      ]
-    },
-    {
-      "text": "Moscow never officially confirmed it. Years later, the boat's political officer said some torpedoes had *nuclear warheads.*",
-      "suche": [
-        "old documents",
-        "soviet flag"
-      ]
-    },
-    {
-      "text": "Soviet warships were reportedly waiting just outside Swedish waters. The standoff was *tense.*",
-      "suche": [
-        "warships at sea",
-        "naval patrol"
-      ]
-    },
-    {
-      "text": "On 6 November, Sweden towed the boat out and *handed it back.*",
-      "suche": [
-        "tugboat",
-        "ship towing"
-      ]
-    },
-    {
-      "text": "The press nicknamed it *Whiskey on the Rocks.* It became a Cold War legend.",
-      "suche": [
-        "whiskey glass ice",
-        "rocky shore"
-      ]
-    },
-    {
-      "text": "Was it a navigation mistake, or a *test* of Sweden's defenses? What do you think?",
-      "suche": [
-        "submarine periscope",
-        "dark sea"
-      ]
+     "datei": "File:En rysk U-båt har gått på grund vid Gåsefjärden, Karlskrona, Sverige.jpg",
+     "hinweis": "Near Karlskrona, Sweden"
     }
-  ],
-  "caption": "A Soviet submarine with nuclear-armed torpedoes ran aground in neutral Sweden, and for ten days the world held its breath. Mistake or spy mission? Tell us what you think below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#coldwar",
-    "#submarine",
-    "#sweden",
-    "#history",
-    "#declassified"
-  ],
-  "quellen": [
-    "Wikipedia: Soviet submarine S-363 (U 137) and Swedish submarine incidents (incident dates, crew, measurements)",
-    "U.S. Defense Technical Information Center: 'Whiskey on the Rocks - The Submarine Incident off Karlskrona' (ADA117960)",
-    "Visit Karlskrona: 'U137 - Whiskey on the Rocks'",
-    "The National Interest: 'How a Whiskey on the Rocks Nearly Started a War Between Russia and Sweden'"
-  ],
-  "story_frage": "A Soviet nuclear-armed submarine ran aground in neutral Sweden.",
-  "archiv_begriffe": [
-    "Soviet submarine S-363",
-    "U 137 Karlskrona",
-    "Whiskey class submarine"
-  ],
-  "buch_suche": "Whiskey on the Rocks Soviet submarine Sweden book"
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "On *27 October 1981,* it ran aground near Karlskrona, Sweden. It was deep inside a restricted military zone.",
+   "suche": [
+    "swedish coast",
+    "navy base"
+   ]
+  },
+  {
+   "text": "It was a Whiskey-class boat, labelled *U 137* by Sweden. Fifty-six crew were on board.",
+   "suche": [
+    "old submarine",
+    "sailors"
+   ],
+   "archiv": [
+    {
+     "datei": "File:Whiskey class submarine.jpeg",
+     "hinweis": "Whiskey-class submarine"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "Moscow blamed broken *navigation* equipment. Sweden's navy did not buy it.",
+   "suche": [
+    "ship compass",
+    "radar screen"
+   ]
+  },
+  {
+   "text": "Swedish officers found it only a few kilometers from a major *naval base.*",
+   "suche": [
+    "navy port",
+    "warship harbor"
+   ]
+  },
+  {
+   "text": "Then Swedish experts measured the hull from outside. They found signs of *uranium-238* near a torpedo tube.",
+   "suche": [
+    "geiger counter",
+    "laboratory measurement"
+   ]
+  },
+  {
+   "text": "On 5 November, the Swedish prime minister said the boat probably carried *nuclear* weapons.",
+   "suche": [
+    "press conference",
+    "television news"
+   ]
+  },
+  {
+   "text": "Moscow never officially confirmed it. Years later, the boat's political officer said some torpedoes had *nuclear warheads.*",
+   "suche": [
+    "old documents",
+    "soviet flag"
+   ]
+  },
+  {
+   "text": "Soviet warships were reportedly waiting just outside Swedish waters. The standoff was *tense.*",
+   "suche": [
+    "warships at sea",
+    "naval patrol"
+   ]
+  },
+  {
+   "text": "On 6 November, Sweden towed the boat out and *handed it back.*",
+   "suche": [
+    "tugboat",
+    "ship towing"
+   ]
+  },
+  {
+   "text": "The press nicknamed it *Whiskey on the Rocks.* It became a Cold War legend.",
+   "suche": [
+    "whiskey glass ice",
+    "rocky shore"
+   ]
+  },
+  {
+   "text": "Was it a navigation mistake, or a *test* of Sweden's defenses? What do you think?",
+   "suche": [
+    "submarine periscope",
+    "dark sea"
+   ],
+   "archiv": [
+    {
+     "datei": "File:Whiskey-class submarine underway in the Pacific Ocean c1964.jpg",
+     "hinweis": "Whiskey-class sub, c. 1964"
+    }
+   ],
+   "nur_archiv": true
+  }
+ ],
+ "caption": "A Soviet submarine with nuclear-armed torpedoes ran aground in neutral Sweden, and for ten days the world held its breath. Mistake or spy mission? Tell us what you think below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#coldwar",
+  "#submarine",
+  "#sweden",
+  "#history",
+  "#declassified"
+ ],
+ "quellen": [
+  "Wikipedia: Soviet submarine S-363 (U 137) and Swedish submarine incidents (incident dates, crew, measurements)",
+  "U.S. Defense Technical Information Center: 'Whiskey on the Rocks - The Submarine Incident off Karlskrona' (ADA117960)",
+  "Visit Karlskrona: 'U137 - Whiskey on the Rocks'",
+  "The National Interest: 'How a Whiskey on the Rocks Nearly Started a War Between Russia and Sweden'"
+ ],
+ "story_frage": "A Soviet nuclear-armed submarine ran aground in neutral Sweden.",
+ "archiv_begriffe": [
+  "Soviet submarine S-363",
+  "U 137 Karlskrona",
+  "Whiskey class submarine"
+ ],
+ "buch_suche": "Whiskey on the Rocks Soviet submarine Sweden book"
 }

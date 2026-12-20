@@ -19,7 +19,14 @@
    "suche": [
     "soviet bunker",
     "control panel"
-   ]
+   ],
+   "archiv": [
+    {
+     "datei": "File:Косьвинский Камень.jpg",
+     "hinweis": "Mount Kosvinsky, Russia"
+    }
+   ],
+   "nur_archiv": true
   },
   {
    "text": "Reportedly, if leaders were wiped out, it could *order* a counterstrike.",

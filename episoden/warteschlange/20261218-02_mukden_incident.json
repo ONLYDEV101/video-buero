@@ -1,80 +1,108 @@
 {
-  "id": "20261218-02_mukden_incident",
-  "sprache": "en",
-  "label": "Conspiracy that was TRUE",
-  "titel": "The Bomb That Started A War",
-  "yt_titel": "Did Japan Stage The Railway Blast That Started A War?",
-  "klang": "voll",
-  "szenen": [
+ "id": "20261218-02_mukden_incident",
+ "sprache": "en",
+ "label": "Conspiracy that was TRUE",
+ "titel": "The Bomb That Started A War",
+ "yt_titel": "Did Japan Stage The Railway Blast That Started A War?",
+ "klang": "voll",
+ "szenen": [
+  {
+   "text": "A small blast on a railway line started a *war.*",
+   "suche": [
+    "railway tracks",
+    "train night"
+   ],
+   "archiv": [
     {
-      "text": "A small blast on a railway line started a *war.*",
-      "suche": [
-        "railway tracks",
-        "train night"
-      ]
-    },
-    {
-      "text": "It happened near Mukden, China, on *18 September 1931.*",
-      "suche": [
-        "old train station",
-        "china city night"
-      ]
-    },
-    {
-      "text": "Japan's army blamed *Chinese* saboteurs.",
-      "suche": [
-        "soldiers marching",
-        "railroad bridge"
-      ]
-    },
-    {
-      "text": "Historians say Japanese *officers* planted it themselves.",
-      "suche": [
-        "military officers",
-        "explosion smoke"
-      ]
-    },
-    {
-      "text": "Within days, Japan invaded *Manchuria.*",
-      "suche": [
-        "army tanks vintage",
-        "map of asia"
-      ]
-    },
-    {
-      "text": "A League of Nations inquiry rejected Japan's *self-defense* claim.",
-      "suche": [
-        "old documents stamp",
-        "diplomats meeting"
-      ]
-    },
-    {
-      "text": "Japan quit the League. Who *believes* an army that gains from its own story?",
-      "suche": [
-        "flag waving",
-        "closed door"
-      ]
+     "datei": "File:South Manchuria Railway Line Guide.png",
+     "hinweis": "South Manchuria Railway map"
     }
-  ],
-  "caption": "A tiny blast on a railway track became the excuse for a whole invasion. The army blamed saboteurs; historians say its own officers did it. When have you seen an excuse that was just a bit too convenient? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
-  "hashtags": [
-    "#falseflag",
-    "#history",
-    "#ww2",
-    "#manchuria",
-    "#declassified"
-  ],
-  "quellen": [
-    "U.S. Department of State, Office of the Historian: Mukden Incident, 1931",
-    "Report of the Lytton Commission (League of Nations, 1932)",
-    "National Diet Library, Japan: 'Manchurian Incident of 1931'",
-    "Japan's withdrawal from the League of Nations, 1933 (EBSCO Research Starters)"
-  ],
-  "story_frage": "Japan's army blew up its own railway to start a war.",
-  "archiv_begriffe": [
-    "Mukden Incident",
-    "South Manchuria Railway",
-    "Lytton Commission"
-  ],
-  "buch_suche": "Mukden Incident Japan Manchuria history book"
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "It happened near Mukden, China, on *18 September 1931.*",
+   "suche": [
+    "old train station",
+    "china city night"
+   ],
+   "archiv": [
+    {
+     "datei": "File:Mukden Incident Museum 2.jpg",
+     "hinweis": "Memorial museum, Shenyang"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "Japan's army blamed *Chinese* saboteurs.",
+   "suche": [
+    "soldiers marching",
+    "railroad bridge"
+   ]
+  },
+  {
+   "text": "Historians say Japanese *officers* planted it themselves.",
+   "suche": [
+    "military officers",
+    "explosion smoke"
+   ]
+  },
+  {
+   "text": "Within days, Japan invaded *Manchuria.*",
+   "suche": [
+    "army tanks vintage",
+    "map of asia"
+   ],
+   "archiv": [
+    {
+     "datei": "File:South Manchuria Railway Company map of Manchuria 1929.jpg",
+     "hinweis": "Manchuria map, 1929"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "A League of Nations inquiry rejected Japan's *self-defense* claim.",
+   "suche": [
+    "old documents stamp",
+    "diplomats meeting"
+   ],
+   "archiv": [
+    {
+     "datei": "File:Lytton Commission members at the Japanese Prime Minister's official residence.jpg",
+     "hinweis": "League of Nations inquiry"
+    }
+   ],
+   "nur_archiv": true
+  },
+  {
+   "text": "Japan quit the League. Who *believes* an army that gains from its own story?",
+   "suche": [
+    "flag waving",
+    "closed door"
+   ]
+  }
+ ],
+ "caption": "A tiny blast on a railway track became the excuse for a whole invasion. The army blamed saboteurs; historians say its own officers did it. When have you seen an excuse that was just a bit too convenient? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+ "hashtags": [
+  "#falseflag",
+  "#history",
+  "#ww2",
+  "#manchuria",
+  "#declassified"
+ ],
+ "quellen": [
+  "U.S. Department of State, Office of the Historian: Mukden Incident, 1931",
+  "Report of the Lytton Commission (League of Nations, 1932)",
+  "National Diet Library, Japan: 'Manchurian Incident of 1931'",
+  "Japan's withdrawal from the League of Nations, 1933 (EBSCO Research Starters)"
+ ],
+ "story_frage": "Japan's army blew up its own railway to start a war.",
+ "archiv_begriffe": [
+  "Mukden Incident",
+  "South Manchuria Railway",
+  "Lytton Commission"
+ ],
+ "buch_suche": "Mukden Incident Japan Manchuria history book"
 }
