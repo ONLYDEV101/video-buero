@@ -1,0 +1,40 @@
+[
+ {
+  "name": "gesicht_zu",
+  "groesse": "1024x1536",
+  "prompt": "Photorealistic cinematic still, 35mm film grain, a fictional man in his early sixties who does not resemble any real or famous person: lean weathered face, short silver hair, trimmed grey beard, round wire glasses, dark charcoal three-piece suit, thin black tie. He sits behind a desk in a vast dark underground archive, endless steel shelves of file boxes fading to black behind him, single green-shaded desk lamp lighting him from the side, half of his face in deep shadow, manila folders and a reel-to-reel recorder on the desk. He looks straight into the camera, calm, as if about to reveal something. Mood: 1960s cold war mystery, muted teal and amber. No text, no logos. Vertical portrait, chest up, face centred in the upper half, mouth closed, neutral expression."
+ },
+ {
+  "name": "gesicht_halb",
+  "vorlage": "gesicht_zu",
+  "groesse": "1024x1536",
+  "prompt": "Keep this exact image, same man, same pose, framing, light and background, pixel-identical everywhere. Change ONLY the mouth: lips slightly parted as if speaking a soft vowel."
+ },
+ {
+  "name": "gesicht_auf",
+  "vorlage": "gesicht_zu",
+  "groesse": "1024x1536",
+  "prompt": "Keep this exact image, same man, same pose, framing, light and background, pixel-identical everywhere. Change ONLY the mouth: open mid-word as if saying 'ah', natural, teeth barely visible."
+ },
+ {
+  "name": "gesicht_blinzeln",
+  "vorlage": "gesicht_zu",
+  "groesse": "1024x1536",
+  "prompt": "Keep this exact image, same man, same pose, framing, light and background, pixel-identical everywhere. Change ONLY the eyes: eyelids fully closed as in a natural blink."
+ },
+ {
+  "name": "cover",
+  "groesse": "1024x1536",
+  "prompt": "Premium hardcover book cover artwork WITHOUT any text: a lone figure with a lantern stands tiny at the bottom of a colossal circular shaft carved into blue-black ice, walls lined with thousands of rusted steel filing drawers spiralling upward, one single drawer open far above and glowing warm red-orange. Cinematic, mysterious, monumental scale, film grain, palette black, cold steel blue and one accent of ember red. Leave calm dark empty space in the top third and the bottom fifth for a title. No letters, no numbers, no logos."
+ },
+ {
+  "name": "tunnel",
+  "groesse": "1536x1024",
+  "prompt": "Cinematic wide shot, seen from behind: an archivist in a long dark coat walks with a lamp down an endless corridor of steel shelves full of file boxes, dust in the light beam, one box on the floor spilling papers with black redaction bars (no legible text). 1960s cold war mystery, muted teal and amber, film grain, large dark negative space on the left. No text, no logos."
+ },
+ {
+  "name": "buchszene",
+  "groesse": "1536x1024",
+  "prompt": "Dark moody product scene: an empty worn steel desk in an underground archive seen slightly from above, green-shaded lamp, scattered old black and white photo prints turned face down, red wax pencil, paper clips, manila folders, magnifying glass; clear empty space in the centre of the desk where a book could lie. Film grain, teal and amber. No text, no logos."
+ }
+]

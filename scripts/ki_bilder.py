@@ -20,9 +20,17 @@ def main():
     print("Modelle:", [m for m in alle if any(x in m for x in ("image", "sora", "video", "tts", "astra"))])
     if sys.argv[1] == "modelle":
         return
-    bild = os.environ.get("BILD_MODELL") or next((m for m in ("gpt-image-2.6", "gpt-image-2", "gpt-image-1.5", "gpt-image-1") if m in alle), None)
+    bild = os.environ.get("BILD_MODELL") or next((m for m in ("gpt-image-2.6-sunburst", "gpt-image-2.5-sunburst", "gpt-image-2") if m in alle), None)
     print("nutze", bild); os.makedirs("out/ki", exist_ok=True); fehler = 0
     for a in json.load(open(sys.argv[1], encoding="utf-8")):
+        if a.get("text"):                                   # Sprecherstimme mit Regieanweisung
+            r = urllib.request.Request(API + "audio/speech", json.dumps({"model": "gpt-4o-mini-tts", "voice": a.get("stimme", "onyx"), "input": a["text"],
+                "instructions": a.get("regie", ""), "response_format": "wav"}).encode(), {"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
+            try:
+                open(f"out/ki/{a['name']}.wav", "wb").write(urllib.request.urlopen(r, timeout=300).read()); print("ok", a["name"])
+            except urllib.error.HTTPError as e:
+                print("HTTP", e.code, e.read()[:400]); fehler += 1
+            continue
         feld = {"model": bild, "prompt": a["prompt"], "size": a.get("groesse", "1024x1536"), "quality": a.get("qualitaet", "high")}
         if a.get("vorlage"):
             g = uuid.uuid4().hex; teile = b""
