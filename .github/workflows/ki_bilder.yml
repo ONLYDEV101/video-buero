@@ -1,0 +1,24 @@
+name: KI-Bilder
+on:
+  workflow_dispatch:
+    inputs:
+      auftrag:
+        description: "modelle oder Pfad zu auftraege/*.json"
+        default: "modelle"
+jobs:
+  bilder:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bilder erzeugen
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AUFTRAG: ${{ inputs.auftrag }}
+        run: python scripts/ki_bilder.py "$AUFTRAG"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ki
+          path: out/ki
+          if-no-files-found: ignore
