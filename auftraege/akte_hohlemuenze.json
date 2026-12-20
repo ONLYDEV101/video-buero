@@ -1,0 +1,246 @@
+{
+ "id": "akte_hohlemuenze",
+ "kopf": [
+  "FBI case",
+  "Brooklyn",
+  "1953"
+ ],
+ "titel": [
+  "The nickel that|hid a",
+  "Soviet secret"
+ ],
+ "titel_bis": 2.6,
+ "titel_groesse": 150,
+ "quelle_kurz": "Footage: U.S. Dept. of Defense, 1958 · partly re-enacted · public domain",
+ "teile": [
+  {
+   "original": "film.mp4",
+   "ab": 323.95,
+   "bis": 331.4,
+   "text": "The nickel had split into two equal segments, revealing a small piece of microfilm. The coin was hollow.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 334,
+     "sek": 2.6
+    },
+    {
+     "film": "film.mp4",
+     "ab": 318.5,
+     "sek": 1.6
+    },
+    {
+     "film": "film.mp4",
+     "ab": 321.2,
+     "sek": 1.6
+    },
+    {
+     "film": "film.mp4",
+     "ab": 336
+    }
+   ],
+   "sw": true,
+   "pause": 0.1
+  },
+  {
+   "ton": "../stimmen/ki/c1.wav",
+   "text": "This is a real Defense Department film. And the coin was real, too.",
+   "clips": [
+    {
+     "archivar": true
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/c2.wav",
+   "text": "Brooklyn, 1953. Inside the nickel was a tiny photograph. Ten columns of numbers. The FBI could not read them. Not for almost four years.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 304
+    },
+    {
+     "film": "film.mp4",
+     "ab": 309
+    },
+    {
+     "film": "film.mp4",
+     "ab": 343
+    },
+    {
+     "film": "film.mp4",
+     "ab": 347
+    },
+    {
+     "film": "film.mp4",
+     "ab": 339.6
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c3.wav",
+   "text": "Then a man walked into the American embassy in Paris. He said he was a Soviet spy. And he did not want to go home.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 553
+    },
+    {
+     "film": "film.mp4",
+     "ab": 351.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 636
+    },
+    {
+     "film": "film.mp4",
+     "ab": 358
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c4.wav",
+   "text": "With his help, the code finally broke. It was a welcome letter from Moscow, to a spy who had just arrived in America. And that spy was him.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 345.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 206
+    },
+    {
+     "film": "film.mp4",
+     "ab": 217
+    },
+    {
+     "film": "film.mp4",
+     "ab": 448
+    },
+    {
+     "archivar": true,
+     "breite": 0.66,
+     "sek": 2.2,
+     "sw": false
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c5.wav",
+   "text": "He also led the FBI to his boss. A quiet man with a studio in Brooklyn.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 373
+    },
+    {
+     "film": "film.mp4",
+     "ab": 382
+    },
+    {
+     "film": "film.mp4",
+     "ab": 388
+    }
+   ],
+   "sw": true
+  },
+  {
+   "original": "film.mp4",
+   "ab": 393.9,
+   "bis": 398.0,
+   "text": "Well, I thought he was an artist. He dressed like an artist.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 394
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c6.wav",
+   "text": "He was a Soviet colonel. Agents found hollow bolts. Hollow pencils. Hollow cufflinks.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 433
+    },
+    {
+     "film": "film.mp4",
+     "ab": 515.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 503
+    },
+    {
+     "film": "film.mp4",
+     "ab": 524
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c7.wav",
+   "text": "He got thirty years, and he never talked. In 1962, he was traded on a bridge near Berlin, for an American pilot.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 677
+    },
+    {
+     "film": "film.mp4",
+     "ab": 710
+    },
+    {
+     "film": "film.mp4",
+     "ab": 719
+    },
+    {
+     "film": "film.mp4",
+     "ab": 731.5
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/c8.wav",
+   "text": "But one thing was never explained. How did a letter from Moscow end up in a paperboy's change? Maybe look at your coins tonight.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 466
+    },
+    {
+     "film": "film.mp4",
+     "ab": 301
+    },
+    {
+     "film": "film.mp4",
+     "ab": 313
+    },
+    {
+     "film": "film.mp4",
+     "ab": 334
+    },
+    {
+     "archivar": true,
+     "breite": 0.62,
+     "sek": 3.0,
+     "sw": false
+    }
+   ],
+   "sw": true,
+   "pause": 0.8
+  }
+ ],
+ "quellen": [
+  "The Hollow Coin, U.S. Department of Defense 1958, National Archives 653944, CC0",
+  "FBI, Famous Cases: Rudolf Ivanovich Abel (Hollow Nickel Case)"
+ ]
+}

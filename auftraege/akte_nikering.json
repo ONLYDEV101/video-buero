@@ -1,0 +1,260 @@
+{
+ "id": "akte_nikering",
+ "kopf": [
+  "Declassified",
+  "United States",
+  "1953-1974"
+ ],
+ "titel": [
+  "Nuclear missiles|near your",
+  "hometown"
+ ],
+ "titel_bis": 2.8,
+ "titel_groesse": 150,
+ "quelle_kurz": "Footage: U.S. Army, The Inner Ring, 1960s · public domain",
+ "teile": [
+  {
+   "original": "film.mp4",
+   "ab": 571.0,
+   "bis": 579.6,
+   "text": "Cities under the protection of the U.S. Army's Nike Hercules Defense Systems, the inner ring defense of the continental United States.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1209,
+     "sek": 2.9
+    },
+    {
+     "film": "film.mp4",
+     "ab": 576.5,
+     "sek": 1.9
+    },
+    {
+     "film": "film.mp4",
+     "ab": 598.3,
+     "sek": 1.9
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1571
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "ton": "../stimmen/ki/r1.wav",
+   "text": "The Army put this on film. It was describing weapons that stood next to people's homes.",
+   "clips": [
+    {
+     "archivar": true
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r2.wav",
+   "text": "From 1953, it built close to 300 Nike missile sites across America. Around New York. Chicago. San Francisco.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 564
+    },
+    {
+     "film": "film.mp4",
+     "ab": 60
+    },
+    {
+     "film": "film.mp4",
+     "ab": 706.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 689
+    },
+    {
+     "film": "film.mp4",
+     "ab": 852
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r3.wav",
+   "text": "The first missiles carried ordinary explosives. Then came the Hercules. At American sites, it almost always carried a nuclear warhead.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1098.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 712.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1132.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1142.5
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r4.wav",
+   "text": "If Soviet bombers came, the plan was to set off a nuclear weapon in the sky. Near the cities it was protecting.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 157
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1254
+    },
+    {
+     "film": "film.mp4",
+     "ab": 607
+    },
+    {
+     "film": "film.mp4",
+     "ab": 616.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 88
+    }
+   ]
+  },
+  {
+   "original": "film.mp4",
+   "ab": 1124.3,
+   "bis": 1132.6,
+   "text": "This is how it will be, near our great cities, and with the Army overseas, if on some fatal day enemy bombers attack.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1124.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1151.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1157
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1163
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r5.wav",
+   "text": "The bombers never came. But in May 1958, something else did.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1230
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1140
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r6.wav",
+   "text": "Middletown, New Jersey. Men were working on the older missiles, the ones without nuclear warheads. One exploded. It set off seven more. Ten men were killed.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 696.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1104
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1098.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 618,
+     "sek": 2.2
+    },
+    {
+     "film": "film.mp4",
+     "ab": 620.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1146.5
+    }
+   ],
+   "sw": true
+  },
+  {
+   "ton": "../stimmen/ki/r7.wav",
+   "text": "Weeks later, the nuclear version went into service.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1209
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r8.wav",
+   "text": "By the spring of 1974, almost all of these sites had been shut down. One of them still stands, near San Francisco. It opens on the first Saturday of the month.",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 1128.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 1146.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 852.5
+    },
+    {
+     "film": "film.mp4",
+     "ab": 866
+    },
+    {
+     "film": "film.mp4",
+     "ab": 876
+    }
+   ]
+  },
+  {
+   "ton": "../stimmen/ki/r9.wav",
+   "text": "The others are out there too. Under parks. Behind fences. So, was there one near your town?",
+   "clips": [
+    {
+     "film": "film.mp4",
+     "ab": 84
+    },
+    {
+     "film": "film.mp4",
+     "ab": 888
+    },
+    {
+     "archivar": true,
+     "breite": 0.62,
+     "sek": 3.6
+    }
+   ],
+   "pause": 0.8
+  }
+ ],
+ "quellen": [
+  "The Big Picture: The Inner Ring, National Archives 2569884, CC0",
+  "National Park Service: Nike Missile Site SF-88; Restoring a Nike Missile Site; Sandy Hook / Guardian Park",
+  "Wikipedia: Project Nike, MIM-14 Nike Hercules (Einsatz ab Juni 1958, Sprengkopf W31)",
+  "Armed Services Explosives Safety Board 1958 (8 von 14 Raketen)"
+ ]
+}

@@ -30,8 +30,15 @@ def dauer(f):
 _M = []
 
 
+def _norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
 def woerter(wav, text):
-    """Zeiten je Wort (Whisper), Schreibweise aus dem Originaltext."""
+    """Zeiten je Wort (Whisper), Schreibweise aus dem Originaltext. Gleiche Woerter werden einander zugeordnet,
+    alles dazwischen (Zahlen, Verhoerer) wird nach Buchstabenlaenge verteilt. Kein initial_prompt: damit
+    ueberspringt Whisper Text, den es schon 'kennt', und die Untertitel haengen."""
+    import difflib
     import numpy as np, wave
     from faster_whisper import WhisperModel
     if not _M:
@@ -41,21 +48,29 @@ def woerter(wav, text):
         run("ffmpeg", "-v", "error", "-y", "-i", wav, "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", k)
         with wave.open(k) as w:
             a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype("float32") / 32768
-    gehoert = [(x.start, x.end) for s in _M[0].transcribe(a, word_timestamps=True, beam_size=5, initial_prompt=text)[0] for x in s.words]
-    soll = text.split()
-    if not gehoert:
-        return [(i * len(a) / 16000 / len(soll), (i + 1) * len(a) / 16000 / len(soll), w) for i, w in enumerate(soll)]
-    # Zeiten gleichmaessig auf die Sollwoerter abbilden (Anzahl kann leicht abweichen, z. B. Zahlen)
-    n, m = len(soll), len(gehoert)
-    aus = []
-    for i, w in enumerate(soll):
-        g = gehoert[min(m - 1, int(i * m / n))]
-        aus.append([g[0], g[1], w])
-    for i in range(1, n):
-        if aus[i][0] <= aus[i - 1][0]:
-            aus[i][0] = aus[i - 1][0] + 0.12
-        aus[i - 1][1] = aus[i][0]
-    return [tuple(x) for x in aus]
+    ende = len(a) / 16000
+    geh = [(x.start, x.end, _norm(x.word)) for s in _M[0].transcribe(a, word_timestamps=True, beam_size=5, condition_on_previous_text=False)[0] for x in s.words]
+    geh = [g for g in geh if g[2]]
+    soll = text.split(); n = len(soll)
+    z = [None] * n
+    for m in difflib.SequenceMatcher(None, [_norm(w) for w in soll], [g[2] for g in geh], autojunk=False).get_matching_blocks():
+        for i in range(m.size):
+            z[m.a + i] = geh[m.b + i][:2]
+    print(f"    Untertitel: {sum(x is not None for x in z)}/{n} Woerter genau zugeordnet", flush=True)
+    i = 0
+    while i < n:
+        if z[i]:
+            i += 1; continue
+        j = i
+        while j < n and not z[j]:
+            j += 1
+        von = z[i - 1][1] if i else (min(geh[0][0], 0.3) if geh else 0.0)
+        bis = z[j][0] if j < n else max(von + 0.1, geh[-1][1] if geh else ende)
+        laenge = [len(w) + 2 for w in soll[i:j]]; t = von
+        for q, l in enumerate(laenge):
+            e = t + max(0.02, bis - von) * l / sum(laenge); z[i + q] = (t, e); t = e
+        i = j
+    return [(x, min(ende, max(y, x + 0.12)), w) for (x, y), w in zip(z, soll)]
 
 
 def zeit(s):
@@ -74,6 +89,7 @@ def untertitel(alle, d, ziel, gesamt, ki=()):
          "Style: Q,Special Elite,27,&H00B4BEC4,&H0,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,1,0,2,40,40,330,1", "", "[Events]",
          "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
     y = FY + FH + 95
+    alle = [(x[0], min(x[1], alle[i + 1][0]) if i + 1 < len(alle) else x[1], *x[2:]) for i, x in enumerate(alle)]
     gruppe = []
 
     def weg():
