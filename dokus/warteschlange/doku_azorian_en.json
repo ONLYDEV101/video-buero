@@ -1,0 +1,941 @@
+{
+  "id": "doku_azorian_en",
+  "sprache": "en",
+  "stimme": "en-US-AndrewMultilingualNeural",
+  "rate": "-4%",
+  "titel": "The CIA Built A Fake Mining Ship To Steal A Soviet Nuclear Sub | Documentary",
+  "beschreibung": "In 1968, the Soviet missile submarine K-129 sank in the Pacific with all 98 men aboard. Moscow never found it, but American underwater listening systems did. Six years later, the CIA sent a giant ship, disguised as Howard Hughes's deep sea mining venture, to lift the wreck from about three miles down with a steel claw. This is the documented story of Project Azorian: the cover story, the lift that went wrong, the burial at sea of six Soviet sailors, the burglary and leaks that exposed it, and the famous answer it left behind: 'We can neither confirm nor deny.'\n\nChapters:\n0:00 The ship that went fishing for a submarine\n1:04 Lost With All Hands\n2:32 The Ocean Was Listening\n4:26 A Billionaire's Cover Story\n6:11 The Claw\n7:49 Six Sailors\n9:22 The Leak\n11:15 Who Is Responsible?\n12:57 What It Means For You\n\nWhat exactly was recovered in 1974 has never been officially disclosed. Where accounts differ, the narration says so; cost figures are published estimates, not official numbers. Sources are listed below.",
+  "hashtags": [
+    "#documentary",
+    "#cia",
+    "#coldwar",
+    "#declassified",
+    "#projectazorian"
+  ],
+  "quellen": [
+    "Central Intelligence Agency, 'Project AZORIAN: The Story of the Hughes Glomar Explorer', Studies in Intelligence (1985), declassified and released 2010; published by the National Security Archive, Electronic Briefing Book No. 305, 12 February 2010",
+    "U.S. Department of State, Foreign Relations of the United States, 1969-1976, Volume XXXV, National Security Policy 1973-1976, Chapter 4 'The Hughes Glomar Explorer's Secret Mission to Recover a Sunken Soviet Submarine' (incl. editorial note doc. 183 on the 5 June 1974 Summa burglary and documents on the 1975 MATADOR decision)",
+    "CIA, 'The Exposing of Project AZORIAN' and CIA Museum exhibit 'Project AZORIAN' (cia.gov); CIA, 'Honoring the Mission of Project AZORIAN', 29 July 2022",
+    "Phillippi v. Central Intelligence Agency, 546 F.2d 1009 (D.C. Cir. 1976)",
+    "U.S. National Archives, Office of Government Information Services, 'What the FOIA is Glomar?', January 2024",
+    "U.S. Naval Institute, Proceedings, 'In the Wake of a Sunken Soviet Submarine', December 2010; DVIDS, 'Gates recalls past Russian encounters' (Robert Gates on the 1992 handover to Boris Yeltsin)",
+    "TIME, 'Espionage: The Great Submarine Snatch', 31 March 1975; The New York Times, Seymour M. Hersh, report on the Glomar Explorer, 19 March 1975",
+    "USNI News, 'Former CIA Spy Ship Hughes Glomar Explorer Sold for Scrap', 9 September 2015",
+    "Norman Polmar and Michael White, 'Project Azorian: The CIA and the Raising of the K-129' (Naval Institute Press, 2010)"
+  ],
+  "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+  "thumbnail": {
+    "zeilen": [
+      "THE CIA STOLE",
+      "A SOVIET SUB"
+    ],
+    "archiv": "File:Hughes Glomar Explorer At Port of Long Beach.jpg"
+  },
+  "abschnitte": [
+    {
+      "text": "Three miles below the surface of the Pacific, a Soviet submarine lies broken on the sea floor. It carries nuclear missiles. Ninety eight men died with it. Moscow has searched for weeks and given up. It has no idea where the wreck is. But someone else does.",
+      "bilder": [
+        {
+          "archiv": "File:Soviet ballistic missile submarine K-129.jpg",
+          "hinweis": "K-129, the lost submarine",
+          "suche": [
+            "submarine ocean surface",
+            "dark deep ocean"
+          ]
+        },
+        {
+          "suche": [
+            "deep ocean darkness",
+            "underwater dark blue"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Six years later, a giant ship owned by one of the richest men in America sails into that exact spot. Officially, it is there to mine the ocean floor for metal. In reality, it is working for the Central Intelligence Agency, and it is about to try something nobody had ever done before.",
+      "bilder": [
+        {
+          "archiv": "File:Hughes Glomar Explorer At Port of Long Beach.jpg",
+          "hinweis": "Hughes Glomar Explorer, 1976",
+          "suche": [
+            "large ship harbor",
+            "cargo ship ocean"
+          ]
+        },
+        {
+          "archiv": "File:Howard Hughes 1938.jpg",
+          "hinweis": "Howard Hughes, 1938",
+          "suche": [
+            "vintage newspaper",
+            "old businessman office"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The plan was to reach down three miles with a giant steel claw, grab the submarine and lift it into the belly of the ship, while Soviet ships watched nearby. It was called Project Azorian. So what did the CIA really pull out of the Pacific, and why is the answer still classified today?",
+      "bilder": [
+        {
+          "karte": "PROJECT AZORIAN",
+          "unter": "the CIA's secret salvage operation"
+        },
+        {
+          "archiv": "File:USNS Glomar Explorer (T-AG-193).jpg",
+          "hinweis": "The Glomar Explorer",
+          "suche": [
+            "ship at sea",
+            "ocean waves ship"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 1",
+      "untertitel": "Lost With All Hands"
+    },
+    {
+      "text": "The submarine was called K one twenty nine. It was a Soviet diesel electric boat of the type NATO called Golf Two, built to carry three nuclear armed ballistic missiles. In February 1968, it left its base on the Kamchatka peninsula in the Soviet Far East and slipped out into the Pacific for a routine patrol.",
+      "bilder": [
+        {
+          "archiv": "File:Image Submarine Golf II class.jpg",
+          "hinweis": "Archive: a Golf II class sub",
+          "suche": [
+            "submarine surfaced",
+            "military submarine sea"
+          ]
+        },
+        {
+          "archiv": "File:Soviet ballistic missile submarine K-129.jpg",
+          "hinweis": "K-129",
+          "suche": [
+            "submarine ocean",
+            "naval vessel"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Its job was simple and terrifying. It was to stay within range of the United States, ready to fire if war came. This was the height of the Cold War. Both superpowers kept submarines like this hidden at sea every single day.",
+      "bilder": [
+        {
+          "archiv": "File:Soviet Golf II-class submarine and USS Pharris (FF-1094) underway off Copenhagen in February 1978.jpg",
+          "hinweis": "A Golf II sub shadowed, 1978",
+          "suche": [
+            "warship ocean",
+            "navy ship sea"
+          ]
+        },
+        {
+          "suche": [
+            "nuclear missile launch",
+            "missile silo"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Then, in early March 1968, K one twenty nine stopped answering. It missed its scheduled radio check ins. The Soviet Pacific Fleet launched a massive search, with ships and aircraft sweeping the ocean for weeks. They found nothing.",
+      "bilder": [
+        {
+          "suche": [
+            "old radio equipment",
+            "morse code radio"
+          ]
+        },
+        {
+          "suche": [
+            "navy ships at sea",
+            "warships formation"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "All ninety eight men aboard were declared lost. To this day, the exact cause of the sinking has never been officially established. Was it an explosion on board, a flooding accident, or something else? Moscow could not even answer the most basic question: where was the wreck?",
+      "bilder": [
+        {
+          "karte": "98 MEN",
+          "unter": "lost with K-129, March 1968"
+        },
+        {
+          "suche": [
+            "stormy ocean night",
+            "dark sea waves"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The Soviet search had one big problem. It was looking in the wrong place. And thousands of miles away, the United States was quietly listening to the ocean.",
+      "bilder": [
+        {
+          "suche": [
+            "ocean horizon",
+            "sea surface aerial"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 2",
+      "untertitel": "The Ocean Was Listening"
+    },
+    {
+      "text": "Since the nineteen fifties, the U.S. Navy had been building a secret network of underwater microphones on the sea floor, known as SOSUS, the Sound Surveillance System. Its purpose was to hear Soviet submarines. The U.S. Air Force ran its own listening stations, built to detect nuclear explosions anywhere on Earth.",
+      "bilder": [
+        {
+          "archiv": "File:Watch floor.gif",
+          "hinweis": "A SOSUS watch floor",
+          "suche": [
+            "sonar screen",
+            "control room monitors"
+          ]
+        },
+        {
+          "archiv": "File:Point Sur Lightstation and Naval Facility Point Sur 1969.png",
+          "hinweis": "Naval Facility Point Sur, 1969",
+          "suche": [
+            "coastal station",
+            "radar station coast"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In March 1968, those systems recorded a sharp acoustic event in the North Pacific. By combining the data from several stations, American analysts narrowed the source down to an area just a few miles across, well over a thousand nautical miles northwest of Hawaii. That was hundreds of miles from where the Soviet Navy had been searching.",
+      "bilder": [
+        {
+          "suche": [
+            "sound wave graph",
+            "audio waveform screen"
+          ]
+        },
+        {
+          "karte": "NW OF HAWAII",
+          "unter": "where the analysts placed the wreck"
+        }
+      ]
+    },
+    {
+      "text": "Next came the Navy's most secretive submarine, USS Halibut. It had been specially fitted out for deep sea spying. In the summer of 1968, it was sent to the spot the analysts had calculated.",
+      "bilder": [
+        {
+          "archiv": "File:USS Halibut SSGN-587.jpg",
+          "hinweis": "USS Halibut",
+          "suche": [
+            "submarine surfaced",
+            "navy submarine"
+          ]
+        },
+        {
+          "archiv": "File:USS Halibut (SSGN-587) firing a Regulus missile next to USS Lexington (CV-16), 25 March 1960.jpg",
+          "hinweis": "USS Halibut, 1960",
+          "suche": [
+            "navy ship missile",
+            "aircraft carrier sea"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Using towed cameras, Halibut found what Moscow could not. There, at a depth of more than sixteen thousand feet, lay K one twenty nine, broken but recognisable. The Navy took thousands of photographs. The wreck, its missiles and possibly its codes were lying on the ocean floor, and only America knew where.",
+      "bilder": [
+        {
+          "archiv": "File:Model of the sunken and deteriorated K-129 submarine was created by the CIA during the AZORIAN mission that has never been displayed before at the CIA Museum in 2022.jpg",
+          "hinweis": "CIA model of the wreck",
+          "suche": [
+            "sea floor wreck",
+            "shipwreck underwater"
+          ]
+        },
+        {
+          "karte": "16,000+ FEET",
+          "unter": "about three miles down"
+        }
+      ]
+    },
+    {
+      "text": "Those photographs reached the White House. President Richard Nixon and his national security adviser, Henry Kissinger, were among a small circle let into the secret. The question in front of them was outrageous. Could the United States actually bring the submarine up?",
+      "bilder": [
+        {
+          "archiv": "File:President Richard Nixon and Henry Kissinger Stand at an Oval Office Window - DPLA - 405678e4f7c495ebf758e2f660c55e60.jpg",
+          "hinweis": "Nixon and Kissinger",
+          "suche": [
+            "white house exterior",
+            "oval office"
+          ]
+        },
+        {
+          "archiv": "File:Nixon and Kissinger - Flickr - The Central Intelligence Agency.jpg",
+          "hinweis": "Nixon and Kissinger",
+          "suche": [
+            "government meeting",
+            "old office meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Nothing that heavy had ever been lifted from that depth. Many engineers said it could not be done. But the prize was enormous: a Soviet nuclear missile, its warhead, its guidance system and perhaps its cryptographic equipment. The CIA was given the job.",
+      "bilder": [
+        {
+          "suche": [
+            "engineering blueprints",
+            "technical drawings desk"
+          ]
+        },
+        {
+          "archiv": "File:Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+          "hinweis": "CIA headquarters, Langley",
+          "suche": [
+            "government building",
+            "office building aerial"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 3",
+      "untertitel": "A Billionaire's Cover Story"
+    },
+    {
+      "text": "The CIA faced a problem. You cannot build one of the largest and strangest ships in the world without people asking what it is for. So the Agency needed a cover story so bold that nobody would question it. It found one in Howard Hughes.",
+      "bilder": [
+        {
+          "archiv": "File:Howard Hughes 1938.jpg",
+          "hinweis": "Howard Hughes, 1938",
+          "suche": [
+            "vintage photograph man",
+            "old newspaper"
+          ]
+        },
+        {
+          "suche": [
+            "shipyard construction",
+            "ship being built"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hughes was a billionaire aviator and film producer, famous for his eccentricity and his secrecy. By then he had long since vanished from public view. If Howard Hughes suddenly announced a futuristic venture to mine the bottom of the ocean, it would sound strange, but it would also sound exactly like Howard Hughes.",
+      "bilder": [
+        {
+          "suche": [
+            "old hollywood",
+            "vintage airplane"
+          ]
+        },
+        {
+          "archiv": "File:Howard Hughes 1938 flight.jpg",
+          "hinweis": "Hughes, record flight 1938",
+          "suche": [
+            "vintage airplane",
+            "old aircraft"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The story went like this. Hughes's company, the Summa Corporation, would harvest manganese nodules, potato sized lumps of metal scattered across the deep sea floor. Newspapers and magazines covered it as the dawn of a new industry. Mining companies and governments took notice. Almost no one suspected the truth.",
+      "bilder": [
+        {
+          "suche": [
+            "metal ore rocks",
+            "mining minerals"
+          ]
+        },
+        {
+          "suche": [
+            "newspaper printing press",
+            "vintage newspapers"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The ship was built at the Sun Shipbuilding yard in Chester, Pennsylvania, and launched in November 1972. It was called the Hughes Glomar Explorer. In the middle of its hull was something no ordinary ship has: a huge internal pool, with doors in the bottom that could open directly onto the sea.",
+      "bilder": [
+        {
+          "archiv": "File:USNS Glomar Explorer (T-AG-193).jpg",
+          "hinweis": "The Hughes Glomar Explorer",
+          "suche": [
+            "shipyard crane",
+            "large ship dock"
+          ]
+        },
+        {
+          "karte": "NOVEMBER 1972",
+          "unter": "the Glomar Explorer is launched"
+        }
+      ]
+    },
+    {
+      "text": "Even its secret parts had secrets. The giant claw was assembled inside a covered floating barge, the Hughes Mining Barge, built in San Diego, so that no satellite or curious onlooker could see it. At sea, the barge was submerged, the ship moved over it, and the claw was lifted up through those bottom doors.",
+      "bilder": [
+        {
+          "archiv": "File:The Sea Shadow-HAER Photograph.jpg",
+          "hinweis": "The Hughes barge HMB-1, 2012",
+          "suche": [
+            "barge harbor",
+            "floating dock"
+          ]
+        },
+        {
+          "archiv": "File:Mothball fleet Suisun Bay aerial.jpg",
+          "hinweis": "HMB-1 among the mothball fleet",
+          "suche": [
+            "mothball fleet ships",
+            "ships harbor aerial"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 4",
+      "untertitel": "The Claw"
+    },
+    {
+      "text": "The claw was officially called the capture vehicle. Its builders gave it a nickname: Clementine. It hung from a string of heavy steel pipes, screwed together section by section and lowered for three miles through the open water.",
+      "bilder": [
+        {
+          "suche": [
+            "steel pipes industrial",
+            "heavy crane lifting"
+          ]
+        },
+        {
+          "suche": [
+            "drilling rig pipes",
+            "oil rig machinery"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "On the twentieth of June 1974, the Glomar Explorer left Long Beach, California. On the fourth of July, it arrived over the wreck. The lowering of the pipe string began, slowly, one section at a time.",
+      "bilder": [
+        {
+          "archiv": "File:Hughes Glomar Explorer At Port of Long Beach.jpg",
+          "hinweis": "Glomar Explorer, Long Beach",
+          "suche": [
+            "port long beach",
+            "ship leaving harbor"
+          ]
+        },
+        {
+          "karte": "4 JULY 1974",
+          "unter": "on station over K-129"
+        }
+      ]
+    },
+    {
+      "text": "It did not stay alone for long. Soviet vessels came to take a look. According to the CIA's own history, the crew of one of them, the Chazhma, photographed the American ship from its deck and from a helicopter circling overhead. The Soviets watched the operation and apparently swallowed the mining story.",
+      "bilder": [
+        {
+          "suche": [
+            "helicopter over ship",
+            "helicopter sea"
+          ]
+        },
+        {
+          "suche": [
+            "ship binoculars",
+            "sailor binoculars deck"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Then, deep beneath them, Clementine closed around the submarine. Slowly the lift began, the claw and its cargo climbing up through the dark. And then something went wrong.",
+      "bilder": [
+        {
+          "suche": [
+            "deep sea darkness",
+            "underwater light beams"
+          ]
+        },
+        {
+          "suche": [
+            "steel cable tension",
+            "heavy chains"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Part of the claw failed. A large section of the submarine broke away and fell back to the sea floor. The CIA's declassified history is silent on what exactly happened. According to the accounts available today, the part that fell included the sections of greatest intelligence value, including the missiles.",
+      "bilder": [
+        {
+          "archiv": "File:Model of the sunken and deteriorated K-129 submarine was created by the CIA during the AZORIAN mission that has never been displayed before at the CIA Museum in 2022.jpg",
+          "hinweis": "CIA model of the wreck",
+          "suche": [
+            "shipwreck underwater",
+            "sinking debris"
+          ]
+        },
+        {
+          "suche": [
+            "sea floor dust",
+            "underwater sediment"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "On the eighth of August 1974, what remained was finally hauled into the ship's hidden pool. After six years of work, the CIA had a piece of a Soviet submarine. Just a piece.",
+      "bilder": [
+        {
+          "karte": "8 AUGUST 1974",
+          "unter": "a section of K-129 reaches the ship"
+        },
+        {
+          "archiv": "File:USNS Glomar Explorer (T-AG-193).jpg",
+          "hinweis": "The Glomar Explorer",
+          "suche": [
+            "ship at sea night",
+            "ship deck"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 5",
+      "untertitel": "Six Sailors"
+    },
+    {
+      "text": "What exactly was inside that piece? Officially, we still do not know. In 2010, the CIA released its internal history of the operation, but large passages are blacked out. Journalists have reported that the recovered section contained nuclear torpedoes and some documents. The Agency has never confirmed it.",
+      "bilder": [
+        {
+          "suche": [
+            "redacted documents",
+            "classified documents desk"
+          ]
+        },
+        {
+          "suche": [
+            "black marker document",
+            "old files archive"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "One thing the CIA did confirm. Inside the wreckage were the remains of six Soviet sailors.",
+      "bilder": [
+        {
+          "karte": "6 SAILORS",
+          "unter": "found inside the recovered section"
+        },
+        {
+          "suche": [
+            "candle dark",
+            "memorial candles"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "On the fourth of September 1974, the crew of the Glomar Explorer held a funeral at sea. The men were given a military burial. Prayers were read in Russian and English. The Soviet national anthem was played, and the coffins were covered with the Soviet naval flag.",
+      "bilder": [
+        {
+          "suche": [
+            "burial at sea ceremony",
+            "ocean sunset ship"
+          ]
+        },
+        {
+          "karte": "4 SEPTEMBER 1974",
+          "unter": "a burial at sea, filmed by the CIA"
+        }
+      ]
+    },
+    {
+      "text": "The CIA filmed the entire ceremony. It was one of the strangest moments of the Cold War: American intelligence officers honouring enemy sailors in the middle of an operation the enemy was never supposed to know about.",
+      "bilder": [
+        {
+          "suche": [
+            "vintage film camera",
+            "old film reel"
+          ]
+        },
+        {
+          "suche": [
+            "navy flag ocean",
+            "flag waving ship"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Eighteen years later, in October 1992, the director of the CIA, Robert Gates, traveled to Moscow. The Soviet Union no longer existed. Gates handed Russia's President Boris Yeltsin the film of the funeral, along with the flag that had covered the coffins.",
+      "bilder": [
+        {
+          "archiv": "File:Robert Gates CIA photo.jpg",
+          "hinweis": "Robert Gates, CIA director",
+          "suche": [
+            "moscow kremlin",
+            "red square"
+          ]
+        },
+        {
+          "archiv": "File:Boris Yeltsin 1992 official portrait (3x4 cropped).jpg",
+          "hinweis": "Boris Yeltsin, 1990s",
+          "suche": [
+            "kremlin moscow",
+            "russian flag"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "For the families of the crew, it was a first glimpse of what had happened to some of their men. They had waited nearly a quarter of a century. Who decided that they should wait that long?",
+      "bilder": [
+        {
+          "suche": [
+            "old photographs table",
+            "family photographs"
+          ]
+        },
+        {
+          "suche": [
+            "ocean grey sky",
+            "lonely sea"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 6",
+      "untertitel": "The Leak"
+    },
+    {
+      "text": "Back in America, the secret was already falling apart, and it began with a burglary. On the fifth of June 1974, two weeks before the Glomar Explorer sailed, thieves broke into an office of Hughes's Summa Corporation on Romaine Street in Los Angeles.",
+      "bilder": [
+        {
+          "suche": [
+            "burglary night office",
+            "broken door lock"
+          ]
+        },
+        {
+          "suche": [
+            "los angeles 1970s street",
+            "old office building"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "They stole cash and boxes of documents. Among the papers, investigators feared, was a memo that described the real purpose of the ship. The CIA asked the FBI for help. The FBI brought in the Los Angeles police. With every new agency, more people knew that there was something to know.",
+      "bilder": [
+        {
+          "suche": [
+            "filing cabinet documents",
+            "old paper documents"
+          ]
+        },
+        {
+          "suche": [
+            "police car night",
+            "vintage police car"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Reporters started digging. The New York Times reporter Seymour Hersh had been on the story since early 1974. The director of the CIA, William Colby, personally contacted editors and reporters and asked them not to publish. Remarkably, several major news organizations agreed to hold their stories.",
+      "bilder": [
+        {
+          "archiv": "File:William E. Colby appointed DCI, 4 September 1973.jpg",
+          "hinweis": "William Colby, CIA director",
+          "suche": [
+            "newsroom vintage",
+            "typewriter newsroom"
+          ]
+        },
+        {
+          "suche": [
+            "newspaper office 1970s",
+            "typewriter typing"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "On the seventh of February 1975, the Los Angeles Times ran a first story linking the burglary, Hughes, the CIA and a submarine, with key details wrong. Then, on the eighteenth of March 1975, the syndicated columnist Jack Anderson broadcast the story nationally. The next day, the New York Times published Hersh's report.",
+      "bilder": [
+        {
+          "karte": "18 MARCH 1975",
+          "unter": "the secret goes national"
+        },
+        {
+          "suche": [
+            "vintage radio microphone",
+            "old radio broadcast"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The timing could hardly have been worse for the CIA. It had been preparing a second mission, code named Matador, to go back and recover the rest of the submarine.",
+      "bilder": [
+        {
+          "archiv": "File:William Colby extracted.jpg",
+          "hinweis": "Colby at the NSC, April 1975",
+          "suche": [
+            "government meeting room",
+            "conference table"
+          ]
+        },
+        {
+          "suche": [
+            "ship ocean sunrise",
+            "ocean ship horizon"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Now Moscow knew. A CIA memo from April 1975 warned that the Soviets would almost certainly try to disrupt a second attempt. In June 1975, the panel of senior officials that oversaw covert operations concluded that the risk was too great. President Gerald Ford accepted their recommendation. Project Azorian was over.",
+      "bilder": [
+        {
+          "zitat": "It seems beyond doubt that the Soviets would go to great lengths to frustrate or disrupt a second mission.",
+          "quelle": "CIA memorandum, 30 April 1975 (FRUS 1969-1976, vol. XXXV)"
+        },
+        {
+          "archiv": "File:Photograph of President Gerald R. Ford, Prime Minister Zulfikar Ali Bhutto of Pakistan, Aziz Ahmed, Agha Shahi, Sahab Zada Yaqub-Khan, Henry Kissinger, Henry Byroade, and Brent Scowcroft at a Meeting in the Oval Office - NARA - 7518543.jpg",
+          "hinweis": "Ford and Kissinger, Oval Office 1975",
+          "suche": [
+            "white house",
+            "oval office desk"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 7",
+      "untertitel": "Who Is Responsible?"
+    },
+    {
+      "text": "So was Project Azorian a triumph or a fiasco? The CIA calls it one of the greatest intelligence coups of the Cold War, while admitting the mission was never completed. The total cost has never been officially released. The most widely cited estimate is around eight hundred million dollars, billions in today's money.",
+      "bilder": [
+        {
+          "karte": "~$800 MILLION",
+          "unter": "most widely cited estimate"
+        },
+        {
+          "archiv": "File:Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+          "hinweis": "CIA headquarters, Langley",
+          "suche": [
+            "government building",
+            "money stacks"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Supporters argue that the gamble made sense. A real Soviet nuclear missile, its warhead and its codes would have been worth almost any price in a world where a mistake could end in nuclear war. And the engineering behind the ship was decades ahead of its time.",
+      "bilder": [
+        {
+          "suche": [
+            "missile launch",
+            "nuclear explosion test"
+          ]
+        },
+        {
+          "suche": [
+            "engineering machinery",
+            "large crane"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Critics see something else. A secret agency spent a fortune of taxpayers' money, deceived its own public with a fake industry, persuaded newspapers to sit on the truth, and pulled up only a fraction of what it went for. Who exactly checked that this was worth it?",
+      "bilder": [
+        {
+          "suche": [
+            "taxes money calculator",
+            "dollar bills"
+          ]
+        },
+        {
+          "suche": [
+            "newspaper stack",
+            "old newspapers"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "And then there are the ninety eight men of K one twenty nine. Their families were never told by Moscow where their sons and husbands lay. Washington knew where they lay, and for nearly a quarter of a century it said nothing to them. Does a government owe the truth to the families of its enemy's dead?",
+      "bilder": [
+        {
+          "archiv": "File:Soviet ballistic missile submarine K-129.jpg",
+          "hinweis": "K-129",
+          "suche": [
+            "ocean memorial",
+            "candle ocean"
+          ]
+        },
+        {
+          "suche": [
+            "grey sea waves",
+            "ocean storm"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The ship itself lived on. The Navy put it into storage in Suisun Bay, California. In the late nineteen nineties, it was converted into an oil drilling ship. In 2015, the former Glomar Explorer was towed to China and broken up for scrap.",
+      "bilder": [
+        {
+          "archiv": "File:Glomar Explorer Suisun Bay CA.jpg",
+          "hinweis": "Glomar Explorer in Suisun Bay",
+          "suche": [
+            "mothball fleet ships",
+            "old ships harbor"
+          ]
+        },
+        {
+          "archiv": "File:Mothball fleet Suisun Bay aerial.jpg",
+          "hinweis": "The mothball fleet, Suisun Bay",
+          "suche": [
+            "ships harbor aerial",
+            "ship scrapyard"
+          ]
+        }
+      ]
+    },
+    {
+      "kapitel": "Chapter 8",
+      "untertitel": "What It Means For You"
+    },
+    {
+      "text": "But the most lasting legacy of Project Azorian is not the ship. It is a single sentence. In March 1975, a reporter for Rolling Stone magazine, Harriet Ann Phillippi, used the Freedom of Information Act to ask the CIA for its records on the Glomar Explorer.",
+      "bilder": [
+        {
+          "archiv": "File:Hughes Glomar Explorer At Port of Long Beach.jpg",
+          "hinweis": "Hughes Glomar Explorer, 1976",
+          "suche": [
+            "old documents",
+            "magazine pages"
+          ]
+        },
+        {
+          "suche": [
+            "letter typewriter",
+            "mailbox letter"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The CIA answered that it could neither confirm nor deny the existence of the records she was asking for. Not yes, not no. Phillippi went to court. Her case, decided by the federal appeals court in Washington in 1976, laid the foundation for a doctrine that lets agencies refuse to say whether records even exist, when the answer itself would reveal a secret.",
+      "bilder": [
+        {
+          "karte": "NEITHER CONFIRM NOR DENY",
+          "unter": "the CIA's answer, 1975"
+        },
+        {
+          "suche": [
+            "courthouse columns",
+            "court gavel"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "That answer now has a name. It is called the Glomar response. Government agencies in America still use it today, and similar answers are given by governments around the world, from police forces to intelligence services.",
+      "bilder": [
+        {
+          "suche": [
+            "government building",
+            "classified folder"
+          ]
+        },
+        {
+          "suche": [
+            "security camera",
+            "surveillance camera street"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Think about what that means. A sentence invented to hide a submarine became a tool that can be used against any citizen who asks what their government knows. How do you hold an agency to account if it will not even tell you whether a file exists?",
+      "bilder": [
+        {
+          "suche": [
+            "person reading documents",
+            "filing room archive"
+          ]
+        },
+        {
+          "archiv": "File:Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+          "hinweis": "CIA headquarters, Langley",
+          "suche": [
+            "government building",
+            "fence security"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Project Azorian also shows something else. Most of the time, a secret like this does not fail because of whistleblowers or investigations. It fails by accident: a burglary, a curious reporter, too many people who know a little. Which secrets of our own time are just one break in away from the front page?",
+      "bilder": [
+        {
+          "suche": [
+            "newspaper headline",
+            "press printing"
+          ]
+        },
+        {
+          "suche": [
+            "dark office night",
+            "office window night"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Somewhere on the floor of the Pacific, most of K one twenty nine still lies where it fell. The CIA has never fully explained what it recovered, and the full story remains classified more than fifty years later.",
+      "bilder": [
+        {
+          "archiv": "File:Model of the sunken and deteriorated K-129 submarine was created by the CIA during the AZORIAN mission that has never been displayed before at the CIA Museum in 2022.jpg",
+          "hinweis": "CIA model of the wreck",
+          "suche": [
+            "sea floor",
+            "shipwreck underwater"
+          ]
+        },
+        {
+          "suche": [
+            "deep ocean darkness",
+            "underwater dark"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "So here is my question to you. Was Project Azorian a brilliant gamble that a nation at risk of nuclear war had every right to take, or a hugely expensive deception that should never have stayed secret for so long? Tell me in the comments, and tell me whether you think the CIA should finally reveal what came up from the deep.",
+      "bilder": [
+        {
+          "archiv": "File:USNS Glomar Explorer (T-AG-193).jpg",
+          "hinweis": "The Glomar Explorer",
+          "suche": [
+            "ship ocean sunset",
+            "ocean horizon"
+          ]
+        },
+        {
+          "suche": [
+            "ocean sunset",
+            "sea horizon"
+          ]
+        }
+      ]
+    }
+  ]
+}
