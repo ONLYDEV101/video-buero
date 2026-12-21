@@ -1,0 +1,35 @@
+name: Astra
+on:
+  workflow_dispatch:
+    inputs:
+      auftrag:
+        description: "verschluesselter Auftrag (auftraege/*.json.enc)"
+        required: true
+jobs:
+  astra:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Auftrag entschluesseln
+        env:
+          HB_KEY: ${{ secrets.HOERBUCH_KEY }}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:HB_KEY -in "${{ inputs.auftrag }}" -out /tmp/auftrag.json
+      - name: Astra fragen
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python scripts/astra_text.py /tmp/auftrag.json
+      - name: Ergebnis verschluesseln
+        if: always()
+        env:
+          HB_KEY: ${{ secrets.HOERBUCH_KEY }}
+        run: |
+          tar -C out -cf /tmp/astra.tar astra
+          mkdir -p out/enc
+          openssl enc -aes-256-cbc -pbkdf2 -pass env:HB_KEY -in /tmp/astra.tar -out out/enc/astra.tar.enc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: astra
+          path: out/enc
+          retention-days: 3
