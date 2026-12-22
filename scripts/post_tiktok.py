@@ -9,6 +9,8 @@ TIKTOK_MODUS       entwurf (Standard: landet im TikTok-Posteingang, Veröffentli
 TIKTOK_ZUSTIMMUNG  "ja" nur, wenn der Kontoinhaber dem Posten zugestimmt hat (TikTok verlangt Vorschau + Zustimmung).
 """
 import json, os, re, sys, urllib.error, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from endkarte import mit_endkarte   # 23.12.: Buch-Endkarte
 
 API = "https://zernio.com/api/v1"
 
@@ -27,6 +29,7 @@ def posten(video):
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
     if "payhip" not in caption.lower():   # 23.12.: Buch-Hinweis (Link steht im Profil)
         caption = caption.rstrip() + "\n\n📕 More in our book – link in bio."
+    video = mit_endkarte(video)
     p = anfrage("/media/presign", {"filename": os.path.basename(video), "contentType": "video/mp4", "size": os.path.getsize(video)})
     with open(video, "rb") as f:
         urllib.request.urlopen(urllib.request.Request(p["uploadUrl"], f.read(), {"Content-Type": "video/mp4"}, method="PUT"), timeout=600)

@@ -7,6 +7,8 @@ Braucht YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (einmalig mit tools/you
 YT_PRIVACY: public | unlisted | private (Standard public; ungeprüfte API-Projekte erzwingt Google privat).
 """
 import json, os, re, sys, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from endkarte import mit_endkarte   # 23.12.: Buch-Endkarte
 
 
 def token():
@@ -67,6 +69,7 @@ def metadaten(video):
 def hochladen(video):
     at = token()
     meta = json.dumps(metadaten(video)).encode()
+    video = mit_endkarte(video)
     groesse = os.path.getsize(video)
     req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                                  meta, {"Authorization": f"Bearer {at}", "Content-Type": "application/json; charset=UTF-8",

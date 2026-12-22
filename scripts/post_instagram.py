@@ -8,6 +8,8 @@ Braucht die Umgebungsvariablen IG_TOKEN (langlebiger Zugriffstoken) und IG_USER_
 API-Version über IG_API_VERSION änderbar (Standard v24.0).
 """
 import json, os, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from endkarte import mit_endkarte   # 23.12.: Buch-Endkarte
 
 VERSION = os.environ.get("IG_API_VERSION", "v24.0")
 TOKEN = os.environ.get("IG_TOKEN", "")
@@ -163,6 +165,7 @@ def posten(video):
             video = ig_kurz(video)
     except Exception as e:
         print(f"Instagram-Kurzfassung ging nicht ({e}) – lade Original")
+    video = mit_endkarte(video)
     mid = hochladen(token, nutzer, video, {"media_type": "REELS", "caption": caption[:2200], "share_to_feed": "true"})
     print(f"Veröffentlicht: {video} -> Medien-ID {mid}")
     # Storys: erst Quiz-Karte ("TRUE or FAKE?"), dann das Reel selbst. Fehler hier stoppen nichts.
