@@ -156,6 +156,8 @@ def posten(video):
         nutzer = konto_finden(token)
     basis = os.path.splitext(video)[0]
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
+    if "payhip" not in caption.lower():   # 23.12.: Buch-Hinweis (Link steht im Profil)
+        caption = caption.rstrip() + "\n\n📕 There's more in our book – link in bio."
     try:
         if os.environ.get("IG_KURZ", "ja") != "nein":     # 20.12.: Akten-Videos (bis 90 s) unverkuerzt posten
             video = ig_kurz(video)

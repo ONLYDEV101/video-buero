@@ -25,6 +25,8 @@ def anfrage(pfad, daten):
 def posten(video):
     basis = os.path.splitext(video)[0]
     caption = open(basis + ".txt", encoding="utf-8").read() if os.path.exists(basis + ".txt") else ""
+    if "payhip" not in caption.lower():   # 23.12.: Buch-Hinweis (Link steht im Profil)
+        caption = caption.rstrip() + "\n\n📕 More in our book – link in bio."
     p = anfrage("/media/presign", {"filename": os.path.basename(video), "contentType": "video/mp4", "size": os.path.getsize(video)})
     with open(video, "rb") as f:
         urllib.request.urlopen(urllib.request.Request(p["uploadUrl"], f.read(), {"Content-Type": "video/mp4"}, method="PUT"), timeout=600)

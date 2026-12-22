@@ -54,6 +54,10 @@ def metadaten(video):
         link = f"https://www.{domain}/s?" + urllib.parse.urlencode({"k": suche, "tag": tag})
         beschreibung = ("📚 Read the full story: " + link
                         + "\n(As an Amazon Associate I earn from qualifying purchases.)\n\n" + beschreibung)
+    # 23.12.: Buch-Hinweis in jede Beschreibung (YouTube-Links sind klickbar)
+    if "payhip.com" not in beschreibung:
+        beschreibung = ("📕 More files like this in our book – The Redacted Files, Vol. 1:\n"
+                        "https://payhip.com/redactedfiles\nAll stores: https://books2read.com/u/P16vdl\n\n" + beschreibung)
     beschreibung = beschreibung[:4800]
     return {"snippet": {"title": titel, "description": beschreibung, "tags": tags, "categoryId": "27"},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
