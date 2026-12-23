@@ -1,0 +1,816 @@
+{
+ "id": "doku_erbschaftsteuer_en",
+ "sprache": "en",
+ "stimme": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "titel": "Germany Waived €3.7 Billion In Tax On Just 34 Company Handovers | Documentary",
+ "beschreibung": "Germany waived three point seven billion euros (about $4.3 billion) in tax on just 34 company handovers in 2025, and it was completely legal. This is the story of the rule that lets heirs of giant company stakes pay almost nothing, the family firms who say it saves jobs, and the Constitutional Court case that could end it.\n\nChapters:\n0:00 Thirty four files, 3.7 billion euros\n1:05 A Tax Almost Nobody Pays\n2:42 The Family Firm Exception\n4:37 The Midnight Compromise\n6:38 The Numbers\n8:31 The Case For The Exception\n10:19 Karlsruhe Decides\n11:53 Who Gets To Decide\n13:18 What It Means For You\n\nNote: The cases before Germany's Federal Constitutional Court (1 BvR 804/22 and 1 BvF 1/23) were heard in October 2026 and no verdict had been delivered at the time of publication. The current law remains in force until the court rules. No individual is accused of any wrongdoing; all reliefs described here are legal under current German law. This video is not tax advice.",
+ "hashtags": [
+  "#documentary",
+  "#germany",
+  "#inheritancetax",
+  "#taxes",
+  "#wealth"
+ ],
+ "quellen": [
+  "Federal Constitutional Court, judgment 1 BvL 21/12 of 17 December 2014 and press release No. 116/2014",
+  "Federal Constitutional Court, order 1 BvL 10/02 of 7 November 2006 (valuation rules unconstitutional)",
+  "Federal Constitutional Court, press releases No. 48/2026 and 49/2026: oral hearings of 12 and 13 October 2026 (1 BvF 1/23, 1 BvR 804/22)",
+  "Destatis (Federal Statistical Office), press release No. 306 of 26 August 2026: inheritance and gift tax 2025",
+  "German Bundestag, Drucksache 20/14895 (February 2025) and 21/4304 (February 2026): tax waivers under section 28a ErbStG, 2021 to 2024",
+  "German Bundestag, Drucksache 21/8794 (October 2026): waivers 2025, no data on recipients under 18",
+  "DIW Berlin, Wochenbericht 4/2026: inheritance tax reform proposals; DIW estimates of annual inheritance volume",
+  "SPD concept paper 'FairErben', 13 January 2026; reactions reported by ZDFheute and Stuttgarter Zeitung",
+  "Stiftung Familienunternehmen and DIHK statements on the October 2026 hearing",
+  "Hearing reports: Haufe, LTO, PwC, EY, Roedl (October 2026); 2016 reform: Bundestag hib and mediation committee reports, September 2016"
+ ],
+ "hinweis": "Narration: AI voice. Footage: Pexels/Pixabay. Archive images: Wikimedia Commons.",
+ "abschnitte": [
+  {
+   "text": "In 2025, German tax offices handled thirty four very special files. Each one involved a company stake worth more than twenty six million euros, about thirty million dollars. The tax on them ran into the billions. And then, on request, most of it was simply waived. Three point seven billion euros. Perfectly legal.",
+   "bilder": [
+    {
+     "archiv": "File:Berlin, Mitte, Wilhelmstraße, Detlev-Rohwedder-Haus.jpg",
+     "hinweis": "Finance Ministry, Berlin",
+     "suche": [
+      "government building berlin",
+      "official documents stamp"
+     ]
+    },
+    {
+     "karte": "€3.7 BILLION",
+     "unter": "tax waived in 2025 · 34 cases"
+    },
+    {
+     "suche": [
+      "tax documents desk close up",
+      "calculator paperwork office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now picture a different heir. Someone whose aunt leaves them a share portfolio and some property. No company, no factory, no special rules. They pay the full tax, at the higher rates for more distant relatives. That person took Germany to its highest court. Their argument, put simply: why should my inheritance be taxed so much more heavily than a company?",
+   "bilder": [
+    {
+     "suche": [
+      "old apartment building europe",
+      "house keys on table"
+     ]
+    },
+    {
+     "archiv": "File:Bundesarchiv B 145 Bild-F083310-0001, Karlsruhe, Bundesverfassungsgericht.jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "courthouse exterior",
+      "court building columns"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In October 2026, the judges in Karlsruhe spent two days on Germany's inheritance tax. Their verdict has not been delivered yet. So here is the question this film is about. Is this the rule that keeps Germany's family firms alive? Or the biggest tax privilege in the country?",
+   "bilder": [
+    {
+     "archiv": "File:MKa 0560-63 Bundesverfassungsgericht (Karlsruhe).jpg",
+     "hinweis": "Constitutional Court from above",
+     "suche": [
+      "aerial city government buildings",
+      "drone shot city"
+     ]
+    },
+    {
+     "karte": "OCTOBER 2026",
+     "unter": "Karlsruhe · verdict still pending"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 1",
+   "untertitel": "A Tax Almost Nobody Pays"
+  },
+  {
+   "text": "First, the basics. Germany taxes what you receive, not what the dead person leaves behind. It is called the inheritance and gift tax, and it applies whether wealth changes hands at a funeral or at a notary's desk while everyone is still alive.",
+   "bilder": [
+    {
+     "suche": [
+      "notary signing documents",
+      "fountain pen signing contract"
+     ]
+    },
+    {
+     "suche": [
+      "family photo album old",
+      "old family photographs"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Close family gets large tax free allowances. A spouse can receive five hundred thousand euros tax free. Each child, four hundred thousand, roughly four hundred and sixty five thousand dollars, from each parent. And those allowances renew every ten years.",
+   "bilder": [
+    {
+     "karte": "€400,000",
+     "unter": "tax-free per child, per parent"
+    },
+    {
+     "suche": [
+      "parents and adult child walking",
+      "family home exterior"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That is why most inheritances in Germany are never taxed at all. They simply stay under the limit. Above it, children pay between seven and thirty percent. Distant relatives and friends pay far more, up to fifty percent.",
+   "bilder": [
+    {
+     "karte": "7–30%",
+     "unter": "children · up to 50% for others"
+    },
+    {
+     "suche": [
+      "inheritance documents table",
+      "lawyer reading will"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the sums are enormous. Researchers at the German Institute for Economic Research, known as DIW, estimate that three to four hundred billion euros are passed on in Germany every year. A generation that built up wealth after the war is now handing it on.",
+   "bilder": [
+    {
+     "suche": [
+      "elderly couple sitting bench",
+      "old man hands close up"
+     ]
+    },
+    {
+     "karte": "€300–400 BILLION",
+     "unter": "passed on every year · DIW estimate"
+    }
+   ]
+  },
+  {
+   "text": "In 2025, the tax offices assessed a record twenty one point four billion euros in inheritance and gift tax, about twenty five billion dollars. Germany's statistics office says the jump came mostly from transfers of twenty million euros and more. So the big money does pay something. The question is how much.",
+   "bilder": [
+    {
+     "karte": "€21.4 BILLION",
+     "unter": "record tax assessed in 2025"
+    },
+    {
+     "suche": [
+      "tax office building",
+      "stacks of files office"
+     ]
+    },
+    {
+     "suche": [
+      "statistics charts on screen",
+      "data analysis screen"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Because there is one kind of wealth the law treats completely differently. Not cash. Not houses. Companies.",
+   "bilder": [
+    {
+     "suche": [
+      "factory production line germany",
+      "industrial machinery workshop"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 2",
+   "untertitel": "The Family Firm Exception"
+  },
+  {
+   "text": "Germany is proud of its family businesses. Thousands of medium sized companies, often in small towns, often world leaders in some narrow niche, often owned by the same family for generations. Germans call this the Mittelstand.",
+   "bilder": [
+    {
+     "suche": [
+      "german small town factory",
+      "workshop engineer machine"
+     ]
+    },
+    {
+     "suche": [
+      "family business workshop",
+      "craftsman workshop tools"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The fear is easy to understand. If an heir has to pay millions in tax on a factory, where does the money come from? You cannot sell a third of a machine. You might have to sell the firm, or cut jobs. So the law makes an exception.",
+   "bilder": [
+    {
+     "suche": [
+      "workers factory floor",
+      "machine shop worker"
+     ]
+    },
+    {
+     "suche": [
+      "for sale sign factory",
+      "empty factory hall"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "If you keep the company running for five years and keep the payroll stable, eighty five percent of its value is tax free. Commit to seven years and stricter job rules, and you can get one hundred percent. A whole company, tax free.",
+   "bilder": [
+    {
+     "karte": "85% OR 100%",
+     "unter": "tax-free · keep the firm 5 or 7 years"
+    },
+    {
+     "suche": [
+      "factory gate workers",
+      "company headquarters entrance"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But this generosity has a history of ending up in court. In 2006, the Constitutional Court ruled that Germany's way of valuing inherited wealth was unconstitutional. Business assets and real estate were valued far too low compared with cash. Parliament had to rewrite the law, and did so for 2009.",
+   "bilder": [
+    {
+     "archiv": "File:Bundesarchiv B 145 Bild-F083310-0001, Karlsruhe, Bundesverfassungsgericht.jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "court building exterior",
+      "courthouse steps"
+     ]
+    },
+    {
+     "suche": [
+      "law books library",
+      "old legal books"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In 2012, Germany's highest tax court, the Federal Fiscal Court in Munich, sent the new rules back to Karlsruhe. On the seventeenth of December 2014, the Constitutional Court ruled again.",
+   "bilder": [
+    {
+     "archiv": "File:Bundesfinanzhof München 1.jpg",
+     "hinweis": "Federal Fiscal Court, Munich",
+     "suche": [
+      "court building munich",
+      "historic building facade"
+     ]
+    },
+    {
+     "archiv": "File:MKa 0560-63 Bundesverfassungsgericht (Karlsruhe).jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "court building aerial",
+      "government complex aerial"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The principle was fine, the judges said. Protecting family firms is a legitimate goal. But the rules went too far. Firms with up to twenty employees could skip the job requirements entirely. Companies could be half made up of passive assets and still count as business. And giant companies got full relief without anyone checking whether they needed it.",
+   "bilder": [
+    {
+     "zitat": "The privileges for business assets are, in their current form, not compatible with the constitution in every respect.",
+     "quelle": "Federal Constitutional Court, press release, 17 Dec 2014 (translated)"
+    },
+    {
+     "suche": [
+      "judge gavel courtroom",
+      "law books shelf"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Parliament got a deadline. A new law by the thirtieth of June 2016.",
+   "bilder": [
+    {
+     "archiv": "File:Deutscher Bundestag Plenarsaal Seitenansicht.jpg",
+     "hinweis": "Bundestag plenary chamber",
+     "suche": [
+      "parliament chamber",
+      "parliament session"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 3",
+   "untertitel": "The Midnight Compromise"
+  },
+  {
+   "text": "Parliament missed it. The Bundestag, Germany's parliament, passed a reform in June 2016. But on the eighth of July, the Bundesrat, the chamber of the sixteen states, stopped it and sent it to a mediation committee. The deadline passed with no new law.",
+   "bilder": [
+    {
+     "archiv": "File:Deutscher Bundestag Plenarsaal Seitenansicht.jpg",
+     "hinweis": "Bundestag plenary chamber",
+     "suche": [
+      "parliament chamber",
+      "parliament session"
+     ]
+    },
+    {
+     "archiv": "File:Berlin reichstag CP.jpg",
+     "hinweis": "Reichstag building, Berlin",
+     "suche": [
+      "berlin reichstag",
+      "berlin government district"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The deal came in the night to the twenty second of September 2016, after more than seven hours of negotiations behind closed doors. The Bundestag approved it a week later. The states signed off on the fourteenth of October. It applied backwards, from the first of July 2016.",
+   "bilder": [
+    {
+     "suche": [
+      "meeting room night",
+      "conference table night lights"
+     ]
+    },
+    {
+     "karte": "22 SEPTEMBER 2016",
+     "unter": "deal after 7+ hours"
+    },
+    {
+     "archiv": "File:Berlin reichstag west panorama 2.jpg",
+     "hinweis": "Reichstag, Berlin",
+     "suche": [
+      "berlin reichstag dusk",
+      "german flag building"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Here is the part almost nobody outside tax law has heard of. Above twenty six million euros of business assets per recipient, the automatic exemption stops. Instead, the heir can choose a shrinking discount, which loses one percentage point for every seven hundred and fifty thousand euros above the line. Or they can apply for something called a needs test.",
+   "bilder": [
+    {
+     "karte": "€26 MILLION",
+     "unter": "≈ $30 million · then the needs test"
+    }
+   ]
+  },
+  {
+   "text": "It works like this. The tax office looks at the heir's own private wealth. Their cash, their shares, their property. Half of that wealth must be used to pay the tax. Whatever is still owed above that can be waived.",
+   "bilder": [
+    {
+     "suche": [
+      "bank statement close up",
+      "financial documents table"
+     ]
+    },
+    {
+     "karte": "50%",
+     "unter": "of private wealth must pay · the rest can be waived"
+    }
+   ]
+  },
+  {
+   "text": "Think about what that means. Two people receive the same company stake worth five hundred million euros. One already owns a lot. The other owns almost nothing besides the stake. The one with less private wealth can walk away paying far less. The richer you are on paper, but the poorer in private, the better the deal.",
+   "bilder": [
+    {
+     "suche": [
+      "chess board two players",
+      "two businessmen silhouette"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And who owns giant company shares but almost nothing else? Critics point to young heirs, even children, who receive company stakes as gifts. In a written answer to parliament, the federal government said it has no data on how many of these recipients were under eighteen.",
+   "bilder": [
+    {
+     "suche": [
+      "child walking empty hallway",
+      "kid shadow wall"
+     ]
+    },
+    {
+     "zitat": "Figures for children up to the age of seventeen are not available.",
+     "quelle": "Federal Government, answer to parliament, Drucksache 21/8794 (translated)"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 4",
+   "untertitel": "The Numbers"
+  },
+  {
+   "text": "For years, there were no official figures at all. The government says statistics on these waivers only exist from 2021. Opposition members of parliament had to ask the government again and again. The answers came in pieces, through written questions and special evaluations by the statistics office.",
+   "bilder": [
+    {
+     "archiv": "File:Deutscher Bundestag Plenarsaal Seitenansicht.jpg",
+     "hinweis": "Bundestag plenary chamber",
+     "suche": [
+      "parliament debate",
+      "parliament seats"
+     ]
+    },
+    {
+     "suche": [
+      "documents archive folders",
+      "paper files stack"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In 2021, ten applications, about four hundred and fifty million euros waived. In 2022, twenty four cases, around one point four billion. In 2023, twenty six cases, about two point one billion euros.",
+   "bilder": [
+    {
+     "karte": "2021 · 2022 · 2023",
+     "unter": "€0.45 bn → €1.4 bn → €2.1 bn"
+    },
+    {
+     "suche": [
+      "rising bar chart",
+      "financial graph rising"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In 2024, there were forty five cases. Forty one of them were not inheritances at all. They were gifts, wealth handed over by owners who were still alive. Ten of the forty five recipients were foundations. In total, around three point four billion euros were waived.",
+   "bilder": [
+    {
+     "karte": "45 CASES",
+     "unter": "2024 · 41 of them gifts"
+    },
+    {
+     "suche": [
+      "handshake business deal",
+      "signing gift contract"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And in 2025, thirty four cases. Three point seven billion euros waived, about four point three billion dollars. Twenty eight of those cases were gifts as well. That money is not even included in the record tax figure. The statistics office reports it separately.",
+   "bilder": [
+    {
+     "karte": "€3.7 BILLION",
+     "unter": "waived in 34 cases · 2025"
+    },
+    {
+     "suche": [
+      "empty office at night",
+      "city office lights night"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Add it up, and from 2021 to 2025 roughly eleven billion euros were waived in about one hundred and forty cases. According to the official figures, around ninety four percent of the tax due in these cases was never paid.",
+   "bilder": [
+    {
+     "karte": "≈ €11 BILLION",
+     "unter": "waived 2021–2025 · ≈ 94% of the tax"
+    },
+    {
+     "suche": [
+      "money vault",
+      "euro banknotes counting"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The gifts tell their own story. Of every one hundred euros of business assets that changed hands in Germany in 2025, eighty three were given away while the owner was alive. This is not about grief. This is planning.",
+   "bilder": [
+    {
+     "karte": "83 OF 100",
+     "unter": "euros of business assets were gifted"
+    },
+    {
+     "suche": [
+      "lawyer advisor meeting",
+      "financial advisor office"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "According to the federal government's subsidy report, as cited in parliament, the tax breaks for business assets cost around eight point eight billion euros a year.",
+   "bilder": [
+    {
+     "archiv": "File:Detlev-Rohwedder-Haus.jpg",
+     "hinweis": "Federal Finance Ministry",
+     "suche": [
+      "ministry building berlin",
+      "government office building"
+     ]
+    },
+    {
+     "karte": "≈ €8.8 BILLION",
+     "unter": "per year · tax breaks for business assets"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 5",
+   "untertitel": "The Case For The Exception"
+  },
+  {
+   "text": "To be fair, the other side has serious arguments. Germany's family firms are not just rich families. They are employers. According to the Foundation for Family Businesses, a lobby group for these firms, the five hundred largest family companies employ almost three million people in Germany.",
+   "bilder": [
+    {
+     "suche": [
+      "factory workers shift change",
+      "workers walking factory gate"
+     ]
+    },
+    {
+     "karte": "2.97 MILLION",
+     "unter": "jobs · 500 largest family firms (industry figures)"
+    }
+   ]
+  },
+  {
+   "text": "The same foundation says these firms created around six hundred and twenty thousand new jobs in Germany between 2013 and 2022, while the big listed DAX companies cut jobs. Its argument: family owners think in generations, not quarters.",
+   "bilder": [
+    {
+     "suche": [
+      "engineer inspecting machine",
+      "industrial robot factory"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Its board member Rainer Kirchdörfer puts it like this.",
+   "bilder": [
+    {
+     "zitat": "Inheritance tax law provides special rules for business assets such as factories, machines and patents for good reasons.",
+     "quelle": "Rainer Kirchdörfer, Foundation for Family Businesses (translated)"
+    }
+   ]
+  },
+  {
+   "text": "The conservative Union parties agree. One of their senior lawmakers in the Bundestag calculated that without the exemption, family firms would have to raise four to six years of profits just to pay the tax. Germany's chambers of commerce, the DIHK, told the court the relief is still necessary.",
+   "bilder": [
+    {
+     "archiv": "File:Berlin reichstag CP.jpg",
+     "hinweis": "Reichstag, Berlin",
+     "suche": [
+      "german parliament building",
+      "berlin government district"
+     ]
+    },
+    {
+     "suche": [
+      "german parliament debate",
+      "politician speaking podium"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And there is a real problem behind it. A company's value is not money in a bank account. It is buildings, machines and know how. If the tax has to be paid in cash, that cash has to come from somewhere.",
+   "bilder": [
+    {
+     "suche": [
+      "machine factory hall",
+      "warehouse industrial"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Even tax advisers who followed the case in court wrote afterwards that the data presented in Karlsruhe did not clearly show, either way, whether the tax typically threatens family firms and jobs. Critics ask a simple question. Why does the needs test look only at whether the heir can pay, and not at whether the jobs are actually in danger? And why should someone who receives shares and collects dividends be treated like a craftsman taking over his father's workshop?",
+   "bilder": [
+    {
+     "suche": [
+      "stock market screen dividends",
+      "stock ticker numbers"
+     ]
+    },
+    {
+     "suche": [
+      "carpenter workshop",
+      "craftsman hands wood"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 6",
+   "untertitel": "Karlsruhe Decides"
+  },
+  {
+   "text": "On the twelfth of October 2026, the Constitutional Court heard the first case. It came from Bavaria. The Bavarian state government argues that the tax free allowances have not changed since 2009, while property prices in places like Munich have doubled or even tripled. It wants higher allowances, and the right to set its own.",
+   "bilder": [
+    {
+     "archiv": "File:Bayerische Staatskanzlei Munich 2014 03.jpg",
+     "hinweis": "Bavarian State Chancellery",
+     "suche": [
+      "munich government building",
+      "munich city center"
+     ]
+    },
+    {
+     "karte": "SINCE 2009",
+     "unter": "allowances unchanged"
+    }
+   ]
+  },
+  {
+   "text": "According to reports from the hearing, not a single other German state backed Bavaria in court.",
+   "bilder": [
+    {
+     "archiv": "File:Gobierno Estatal de Baviera, Múnich, Alemania, 2017-07-07, DD 01.jpg",
+     "hinweis": "Bavarian State Chancellery",
+     "suche": [
+      "munich hofgarten",
+      "munich palace garden"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The next day came the bigger case. The heir with the share portfolio and the property from an aunt. Their complaint targets the core of the system. The exemptions for business assets, the twenty six million euro line, and the needs test.",
+   "bilder": [
+    {
+     "archiv": "File:MKa 0560-63 Bundesverfassungsgericht (Karlsruhe).jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "court building aerial",
+      "government complex aerial"
+     ]
+    },
+    {
+     "suche": [
+      "share certificate documents",
+      "real estate documents keys"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The hearing lasted almost six hours. According to observers in the room, the judges asked pointed questions. Why does the twenty six million euro line depend on what one person receives, and not on the size of the company? And why does the needs test check whether the heir can pay, but not whether the firm and its jobs survive?",
+   "bilder": [
+    {
+     "suche": [
+      "courtroom empty benches",
+      "judge bench courtroom"
+     ]
+    },
+    {
+     "archiv": "File:Bundesarchiv B 145 Bild-F083310-0001, Karlsruhe, Bundesverfassungsgericht.jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "court building columns",
+      "court exterior"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nothing has been decided. Until the court rules, the current law stays in force. Most observers expect a verdict in early 2027. In 2014, the judges did not abolish the privileges. They demanded repairs. Many tax experts expect something similar this time. Last time, the verdict came roughly five months after the hearing.",
+   "bilder": [
+    {
+     "archiv": "File:Bundesarchiv B 145 Bild-F083310-0001, Karlsruhe, Bundesverfassungsgericht.jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "court building columns",
+      "historic court facade"
+     ]
+    },
+    {
+     "karte": "VERDICT",
+     "unter": "expected 2027 · law unchanged until then"
+    }
+   ]
+  },
+  {
+   "kapitel": "Chapter 7",
+   "untertitel": "Who Gets To Decide"
+  },
+  {
+   "text": "Politically, the fight is already on. In January 2026, the Social Democrats, the SPD, presented a plan they call FairErben, fair inheriting. One lifetime allowance of one million euros per heir. A separate allowance of five million euros for companies. Everything above it taxed normally, with the option to pay over up to twenty years. The chambers of commerce replied that a deferral does not make the bill smaller. Every euro of it still has to be earned by the company.",
+   "bilder": [
+    {
+     "archiv": "File:Willy-Brandt-Haus, Berlin, 151024, ako.jpg",
+     "hinweis": "SPD headquarters, Berlin",
+     "suche": [
+      "berlin office building",
+      "political party headquarters"
+     ]
+    },
+    {
+     "karte": "€1M + €5M",
+     "unter": "SPD plan · personal + company allowance"
+    }
+   ]
+  },
+  {
+   "text": "The SPD's deputy parliamentary leader Wiebke Esdar defended it.",
+   "bilder": [
+    {
+     "zitat": "A large share of family-run businesses would not pay a single cent of inheritance tax under our concept.",
+     "quelle": "Wiebke Esdar, SPD, January 2026 (translated)"
+    }
+   ]
+  },
+  {
+   "text": "Their coalition partners said no. The conservatives warned the plan would hurt family firms and Germany as a business location. Chancellor Friedrich Merz is a declared opponent. The Bavarian CSU called the plan hostile to achievement, and pushed again for each state setting its own rules.",
+   "bilder": [
+    {
+     "archiv": "File:Berlin reichstag west panorama 2.jpg",
+     "hinweis": "Reichstag, Berlin",
+     "suche": [
+      "berlin chancellery",
+      "berlin government buildings"
+     ]
+    },
+    {
+     "suche": [
+      "politicians debate podium",
+      "press conference microphones"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Economists are split too. The DIW, for example, proposes cutting the business privileges, raising the personal allowances and simplifying the tax brackets. Economists at the business funded IW institute warn that the SPD plan would burden family firms. So the coalition is stuck. And once again, as in 2006 and in 2014, it may be the judges in Karlsruhe, not the elected parliament, who force the next change.",
+   "bilder": [
+    {
+     "archiv": "File:Bundesarchiv B 145 Bild-F083310-0001, Karlsruhe, Bundesverfassungsgericht.jpg",
+     "hinweis": "Constitutional Court, Karlsruhe",
+     "suche": [
+      "courthouse karlsruhe",
+      "court exterior"
+     ]
+    }
+   ]
+  },
+  {
+   "kapitel": "Epilogue",
+   "untertitel": "What It Means For You"
+  },
+  {
+   "text": "If you live in Germany and inherit a normal family home, the rules that matter to you are the allowances. Four hundred thousand euros per child, set in 2009, in a country where house prices have since risen sharply. For many families in big cities, that limit is now within reach.",
+   "bilder": [
+    {
+     "suche": [
+      "family house suburb germany",
+      "apartment building city"
+     ]
+    },
+    {
+     "suche": [
+      "house keys hand",
+      "moving boxes house"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "If you inherit a company worth half a billion, the rules that matter are completely different. And the less else you own, the less you may pay.",
+   "bilder": [
+    {
+     "suche": [
+      "luxury office skyscraper",
+      "private jet runway"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Maybe that protects jobs. Maybe it protects dynasties. Or both? The court will soon say whether it is still fair under Germany's constitution.",
+   "bilder": [
+    {
+     "suche": [
+      "scales of justice statue",
+      "justice statue"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So here is my question. Should someone who inherits a company pay the same tax rate as someone who inherits a house and some shares? Or would that destroy the firms that hold Germany's economy together? Tell me in the comments. And if you want more stories like this, subscribe.",
+   "bilder": [
+    {
+     "karte": "SAME RATE FOR EVERYONE?",
+     "unter": "tell us in the comments"
+    },
+    {
+     "suche": [
+      "city lights night aerial",
+      "night city timelapse"
+     ]
+    }
+   ]
+  }
+ ]
+}
