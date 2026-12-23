@@ -1,0 +1,14 @@
+name: xAI-Test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Schlüssel prüfen (zeigt nur Status, nie den Schlüssel)
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: |
+          echo "Praefix: ${XAI_API_KEY:0:4}"
+          code=$(curl -s -o r.json -w "%{http_code}" https://api.x.ai/v1/models -H "Authorization: Bearer $XAI_API_KEY")
+          echo "HTTP $code"
+          python3 -c "import json;d=json.load(open('r.json'));print('Modelle:',[m.get('id') for m in d.get('data',[])][:12]) if 'data' in d else print('Antwort:',str(d)[:200])"
