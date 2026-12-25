@@ -36,7 +36,7 @@ permissions:
 jobs:
   bauen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60               # 25.12.: 30 min reichten am 24.12. nicht
     env:
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -159,6 +159,24 @@ jobs:
           path: out/
           retention-days: 14
 
+      - name: Folge VOR dem Posten als gepostet ablegen
+        # 25.12.: Am 24.12. brach das Zeitlimit einen Lauf nach dem Hochladen, aber vor dem Ablegen ab ->
+        # der naechste Lauf postete alles doppelt. Darum erst ablegen + pushen, dann posten.
+        # Klappt der Push nicht, bricht der Lauf hier ab und es wird nichts gepostet.
+        if: steps.ep.outputs.liste != '' && env.IG_TOKEN != '' && steps.ep.outputs.modus == 'warteschlange'
+        run: |
+          mkdir -p episoden/gepostet
+          git mv ${{ steps.ep.outputs.liste }} episoden/gepostet/
+          git add -A episoden   # 06.12.: Archivfotos-Ergaenzung mit committen, sonst scheitert pull --rebase
+          git config user.name "video-buero-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Gepostet: $(basename ${{ steps.ep.outputs.liste }})"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -q && git push; then exit 0; fi
+            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
+          done
+          echo "::error::Konnte die Folge nicht ablegen - es wird nichts gepostet."; exit 1
+
       - name: Auf Instagram posten
         id: post
         continue-on-error: true   # 06.12.: IG-Fehler darf YouTube/TikTok nicht mehr blockieren
@@ -199,22 +217,6 @@ jobs:
           # Zeitfenster statt exakter Stunde (GitHub verspätet geplante Läufe) -> ~4 TikToks/Tag, nachts keine
           H=$(date -u +%-H); if [ "$H" -lt 9 ]; then echo "Nachts kein TikTok."; exit 0; fi
           python scripts/post_tiktok.py out/*.mp4
-
-      - name: Folge als gepostet ablegen
-        if: steps.post.conclusion == 'success' && steps.ep.outputs.modus == 'warteschlange'
-        run: |
-          mkdir -p episoden/gepostet
-          git mv ${{ steps.ep.outputs.liste }} episoden/gepostet/
-          git add -A episoden   # 06.12.: Archivfotos-Ergaenzung mit committen, sonst scheitert pull --rebase
-          git config user.name "video-buero-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Gepostet: $(basename ${{ steps.ep.outputs.liste }})"
-          # 25.12.: robuster Push (5 Versuche). Schlägt der Push fehl, bleibt die Folge in der
-          # Warteschlange und wird beim nächsten Lauf nochmal gepostet -> genau so entstanden die Dubletten.
-          for i in 1 2 3 4 5; do
-            git pull --rebase --autostash -q && git push && break
-            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
-          done
 
       - name: Kommentare (Antworten senden, neue holen)
         if: env.IG_TOKEN != '' && github.event_name != 'push'

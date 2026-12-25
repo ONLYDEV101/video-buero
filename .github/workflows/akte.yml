@@ -35,6 +35,19 @@ jobs:
       - name: ffmpeg
         if: steps.akte.outputs.id != ''
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: VOR dem Posten als gepostet markieren
+        # 25.12.: erst ablegen + pushen, dann posten - ein Abbruch kann so keine Dubletten mehr erzeugen.
+        if: steps.akte.outputs.id != ''
+        run: |
+          git config user.name "video-buero"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p akten/gepostet
+          git mv "akten/warteschlange/${{ steps.akte.outputs.id }}.json" akten/gepostet/
+          git commit -m "Akte gepostet: ${{ steps.akte.outputs.id }}"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -q && git push; then exit 0; fi
+            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
+          done
+          echo "::error::Konnte die Akte nicht ablegen - es wird nichts gepostet."; exit 1
       - name: Instagram
         id: ig
         if: steps.akte.outputs.id != ''
@@ -59,15 +72,3 @@ jobs:
           TIKTOK_MODUS: oeffentlich
           TIKTOK_ZUSTIMMUNG: "ja"
         run: python scripts/post_tiktok.py "out/${{ steps.akte.outputs.id }}.mp4"
-      - name: Als gepostet markieren
-        if: steps.akte.outputs.id != '' && (steps.ig.outcome == 'success' || steps.yt.outcome == 'success' || steps.tt.outcome == 'success')
-        run: |
-          git config user.name "video-buero"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p akten/gepostet
-          git mv "akten/warteschlange/${{ steps.akte.outputs.id }}.json" akten/gepostet/
-          git commit -m "Akte gepostet: ${{ steps.akte.outputs.id }}"
-          # 25.12.: robuster Push (5 Versuche), sonst bleibt die Akte in der Warteschlange und wird neu gepostet.
-          for i in 1 2 3 4 5; do
-            git pull --rebase --autostash -q && git push && break
-            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
-          done
