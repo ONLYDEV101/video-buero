@@ -6,6 +6,14 @@ import json, os, subprocess, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 KARTE = os.path.join(HIER, "..", "assets", "endkarte.png")
 DAUER = 2.5
+# Nebenfassungen, die Render/Poster selbst in out/ ablegen. out/*.mp4 erwischt sie mit -> nie als eigene Folge posten.
+# 15.12. (_ig*) und 23./24.12. (_end) gingen Folgen deshalb mehrfach raus.
+NEBENFASSUNGEN = ("_story.mp4", "_ig.mp4", "_ig60.mp4", "_end.mp4")
+
+
+def nur_folgen(pfade):
+    """Aus einer Dateiliste nur die eigentlichen Folgen (ohne Story-, Instagram- und Endkarten-Fassungen)."""
+    return [p for p in pfade if p.endswith(".mp4") and not p.endswith(NEBENFASSUNGEN)]
 
 
 def _info(v):

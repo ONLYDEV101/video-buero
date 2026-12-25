@@ -10,7 +10,7 @@ TIKTOK_ZUSTIMMUNG  "ja" nur, wenn der Kontoinhaber dem Posten zugestimmt hat (Ti
 """
 import json, os, re, sys, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from endkarte import mit_endkarte   # 23.12.: Buch-Endkarte
+from endkarte import mit_endkarte, nur_folgen   # 23.12.: Buch-Endkarte
 
 API = "https://zernio.com/api/v1"
 
@@ -55,8 +55,7 @@ if __name__ == "__main__":
         sys.exit("Kein ZERNIO_API_KEY – TikTok übersprungen.")
     if os.environ.get("TIKTOK_ZUSTIMMUNG") != "ja":
         sys.exit("TIKTOK_ZUSTIMMUNG fehlt – nichts hochgeladen.")
-    for v in sys.argv[1:]:
+    for v in nur_folgen(sys.argv[1:]):   # ohne _story/_ig/_ig60/_end
         # 16.12.: post_instagram legt _ig.mp4/_ig60.mp4 (Instagram-Fassungen) in out/ ab -> nicht mitposten
         # (15.12. ging Radium Girls deshalb 3x auf TikTok)
-        if not v.endswith(("_story.mp4", "_ig.mp4", "_ig60.mp4")):
-            posten(v)
+        posten(v)

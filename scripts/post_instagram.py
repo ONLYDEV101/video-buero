@@ -9,7 +9,7 @@ API-Version über IG_API_VERSION änderbar (Standard v24.0).
 """
 import json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from endkarte import mit_endkarte   # 23.12.: Buch-Endkarte
+from endkarte import mit_endkarte, nur_folgen   # 23.12.: Buch-Endkarte
 
 VERSION = os.environ.get("IG_API_VERSION", "v24.0")
 TOKEN = os.environ.get("IG_TOKEN", "")
@@ -188,6 +188,5 @@ def posten(video):
 
 
 if __name__ == "__main__":
-    for v in sys.argv[1:]:
-        if v.endswith(".mp4") and not v.endswith("_story.mp4"):
-            posten(v)
+    for v in nur_folgen(sys.argv[1:]):
+        posten(v)
