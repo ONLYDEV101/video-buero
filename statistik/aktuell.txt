@@ -2,8 +2,8 @@ Konto: @redacted.files.true (Portfolio IG_BUSINESS_ID)
 KONTO @redacted.files.true: 5 Follower, 83 Beiträge
 {"zeit": "2026-12-24T20:24", "typ": "VIDEO", "titel": "A Soviet submarine with nuclear-armed torpedoes ran aground ", "likes": 1, "kommentare": 0, "views": 140, "reach": 130, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 11971, "ig_reels_video_view_total_time": 1520330}
 {"zeit": "2026-12-23T21:07", "typ": "VIDEO", "titel": "For about forty years, a faked skull sat at the center of hu", "likes": 0, "kommentare": 0, "views": 1, "reach": 1, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 1833, "ig_reels_video_view_total_time": 1833}
-{"zeit": "2026-12-23T20:03", "typ": "VIDEO", "titel": "A tiny blast on a railway track became the excuse for a whol", "likes": 0, "kommentare": 0, "views": 60, "reach": 53, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 6742, "ig_reels_video_view_total_time": 357337}
-{"zeit": "2026-12-22T15:07", "typ": "VIDEO", "titel": "A science rocket looked like a missile on Russian radar. The", "likes": 0, "kommentare": 0, "views": 34, "reach": 29, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 3988, "ig_reels_video_view_total_time": 115673}
+{"zeit": "2026-12-23T20:03", "typ": "VIDEO", "titel": "A tiny blast on a railway track became the excuse for a whol", "likes": 0, "kommentare": 0, "views": 60, "reach": 54, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 6641, "ig_reels_video_view_total_time": 358616}
+{"zeit": "2026-12-22T15:07", "typ": "VIDEO", "titel": "A science rocket looked like a missile on Russian radar. The", "likes": 0, "kommentare": 0, "views": 34, "reach": 30, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 3896, "ig_reels_video_view_total_time": 116909}
 {"zeit": "2026-12-21T20:56", "typ": "VIDEO", "titel": "A corroded lump from a shipwreck turned out to be a geared a", "likes": 1, "kommentare": 0, "views": 75, "reach": 61, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 6342, "ig_reels_video_view_total_time": 386875}
 {"zeit": "2026-12-21T15:09", "typ": "VIDEO", "titel": "The Soviet Union reportedly built a doomsday backup called P", "likes": 0, "kommentare": 0, "views": 109, "reach": 92, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 8271, "ig_reels_video_view_total_time": 760946}
 {"zeit": "2026-12-20T21:07", "typ": "VIDEO", "titel": "In 1958 the U.S. proposed blasting a harbor in Alaska with n", "likes": 0, "kommentare": 0, "views": 171, "reach": 146, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 9206, "ig_reels_video_view_total_time": 1353340}
@@ -82,9 +82,9 @@ KONTO @redacted.files.true: 5 Follower, 83 Beiträge
 {"zeit": "2026-11-23T02:47", "typ": "VIDEO", "titel": "Operation Paperclip brought over 1,600 German scientists – m", "likes": 0, "kommentare": 0, "views": 8, "reach": 4, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 2949, "ig_reels_video_view_total_time": 14746}
 {"zeit": "2026-11-23T01:44", "typ": "VIDEO", "titel": "Operation Northwoods (1962): the Joint Chiefs of Staff propo", "likes": 0, "kommentare": 0, "views": 4, "reach": 3, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4245, "ig_reels_video_view_total_time": 16983}
 {"zeit": "2026-11-22T22:20", "typ": "VIDEO", "titel": "MKUltra was real – declassified and confirmed by the U.S. Se", "likes": 0, "kommentare": 0, "views": 133, "reach": 117, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 13121, "ig_reels_video_view_total_time": 1574612}
-YOUTUBE The Archivist | True Secret Files: 12 Abos, 18801 Aufrufe, 101 Videos
-YT {"zeit": "2026-12-24T20:26", "titel": "Why Did A Soviet Sub Run Aground In Sweden? #short", "views": "345", "likes": "6", "kommentare": "0"}
-YT {"zeit": "2026-12-23T21:07", "titel": "Who Forged The 'Missing Link' That Fooled Science?", "views": "294", "likes": "2", "kommentare": "1"}
+YOUTUBE The Archivist | True Secret Files: 12 Abos, 19134 Aufrufe, 101 Videos
+YT {"zeit": "2026-12-24T20:26", "titel": "Why Did A Soviet Sub Run Aground In Sweden? #short", "views": "376", "likes": "6", "kommentare": "0"}
+YT {"zeit": "2026-12-23T21:07", "titel": "Who Forged The 'Missing Link' That Fooled Science?", "views": "298", "likes": "2", "kommentare": "1"}
 YT {"zeit": "2026-12-23T20:03", "titel": "Did Japan Stage The Railway Blast That Started A W", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-23T00:10", "titel": "The Archivist 24/7 LIVE: Declassified Files, Cold ", "views": "4", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-22T21:17", "titel": "Why Did Britain Hide Its Enigma Secret For 29 Year", "views": "5", "likes": "0", "kommentare": "0"}
@@ -118,7 +118,7 @@ YT {"zeit": "2026-12-08T15:26", "titel": "The Armies Hidden In Europe #shorts", 
 YT {"zeit": "2026-12-08T12:26", "titel": "The Nuclear Engine Called The Flying Crowbar #shor", "views": "2", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T21:18", "titel": "The Disaster Moscow Denied #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T18:26", "titel": "One Dropped Socket Blew A Silo #shorts", "views": "1", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-07T15:29", "titel": "The Sheep Of Skull Valley #shorts", "views": "2", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-07T15:29", "titel": "The Sheep Of Skull Valley #shorts", "views": "4", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T12:22", "titel": "The Balloon That Fooled America #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-06T21:09", "titel": "The Treasure Code Nobody Cracked #shorts", "views": "42", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-06T16:48", "titel": "6 Secrets They Hid From You | This Week's Declassi", "views": "28", "likes": "1", "kommentare": "0"}
@@ -132,7 +132,7 @@ YT {"zeit": "2026-12-05T12:07", "titel": "The Flash Nobody Explained #shorts", "
 YT {"zeit": "2026-12-04T21:11", "titel": "The Nickel With A Secret #shorts", "views": "114", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-04T18:15", "titel": "The Ship That Never Arrived #shorts", "views": "173", "likes": "2", "kommentare": "0"}
 YT {"zeit": "2026-12-04T15:29", "titel": "The Light Bulb Cartel #shorts", "views": "6", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-04T12:25", "titel": "The Manhole Cover In Space #shorts", "views": "124", "likes": "0", "kommentare": "2"}
+YT {"zeit": "2026-12-04T12:25", "titel": "The Manhole Cover In Space #shorts", "views": "127", "likes": "0", "kommentare": "2"}
 YT {"zeit": "2026-12-03T22:09", "titel": "The Army Made Of Rubber Tanks #shorts", "views": "132", "likes": "3", "kommentare": "0"}
 YT {"zeit": "2026-12-03T19:17", "titel": "The Pilot Who Vanished Mid-Radio #shorts", "views": "53", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-03T17:07", "titel": "The Bank That Lent Trump $2 Billion When Wall Stre", "views": "5", "likes": "0", "kommentare": "0"}
@@ -141,7 +141,7 @@ YT {"zeit": "2026-12-03T13:33", "titel": "They Captured A U-Boat And Hid It #sho
 YT {"zeit": "2026-12-02T22:13", "titel": "The Secret Cloud Over Washington #shorts", "views": "3", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-02T19:20", "titel": "The Ship Nobody Could Sink #shorts", "views": "272", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-02T16:48", "titel": "The CIA Hired The Mafia #shorts", "views": "6", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-02T11:36", "titel": "The Navy Ship That Vanished #shorts", "views": "190", "likes": "2", "kommentare": "4"}
+YT {"zeit": "2026-12-02T11:36", "titel": "The Navy Ship That Vanished #shorts", "views": "191", "likes": "2", "kommentare": "4"}
 YT {"zeit": "2026-12-02T07:40", "titel": "The Command Center On Springs #shorts", "views": "146", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-02T03:46", "titel": "They Copied Every Telegram #shorts", "views": "46", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-01T23:04", "titel": "Five Planes Never Came Home #shorts", "views": "77", "likes": "0", "kommentare": "0"}
@@ -188,7 +188,7 @@ YT {"zeit": "2026-11-25T02:38", "titel": "The Plot to Overthrow a President #sho
 YT {"zeit": "2026-11-25T01:28", "titel": "The CIA's Secret Ship #shorts", "views": "1", "likes": "0", "kommentare": "0"}
 TT /analytics?platform=tiktok&limit=50 Seiten-Info: {"page": 1, "limit": 50, "total": 130, "pages": 3}
 TT /analytics?platform=tiktok&limit=50 Anzahl: 130
-TT {"text": "A Soviet submarine with nuclear-armed torpedo", "publishedAt": "2026-12-24T21:13:13.000Z", "scheduledFor": "2026-12-24T21:13:13.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 6, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 230, "follows": 0, "igReelsAvgWatchTime": 4480, "igReelsVideoViewTotalTime": 1170000, "reelsSkipRate": 0, "complet
+TT {"text": "A Soviet submarine with nuclear-armed torpedo", "publishedAt": "2026-12-24T21:13:13.000Z", "scheduledFor": "2026-12-24T21:13:13.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 6, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 232, "follows": 0, "igReelsAvgWatchTime": 4700, "igReelsVideoViewTotalTime": 1244000, "reelsSkipRate": 0, "complet
 TT {"text": "A Soviet submarine with nuclear-armed torpedo", "publishedAt": "2026-12-24T20:27:49.000Z", "scheduledFor": "2026-12-24T20:27:49.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 6, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 225, "follows": 0, "igReelsAvgWatchTime": 6440, "igReelsVideoViewTotalTime": 1611000, "reelsSkipRate": 0, "complet
 TT {"text": "📕 More in our book – link in bio.", "publishedAt": "2026-12-23T21:08:04.000Z", "scheduledFor": "2026-12-23T21:08:04.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 56, "likes": 1, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 80, "follows": 0, "igReelsAvgWatchTime": 4470, "igReelsVideoViewTotalTime": 401000, "reelsSkipRate": 0, "completionRate": 0.0
 TT {"text": "📕 More in our book – link in bio.", "publishedAt": "2026-12-23T20:04:34.000Z", "scheduledFor": "2026-12-23T20:04:34.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 130, "likes": 4, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 238, "follows": 0, "igReelsAvgWatchTime": 4360, "igReelsVideoViewTotalTime": 1123000, "reelsSkipRate": 0, "completionRate": 
