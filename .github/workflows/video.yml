@@ -25,6 +25,11 @@ on:
         type: boolean
         default: false
 
+# 25.12.: verhindert, dass sich zwei Poster-Läufe überschneiden und dieselbe Folge doppelt posten.
+concurrency:
+  group: inhalt-posten
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -208,7 +213,12 @@ jobs:
           git config user.name "video-buero-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Gepostet: $(basename ${{ steps.ep.outputs.liste }})"
-          git pull --rebase --autostash -q && git push || (sleep 5 && git pull --rebase --autostash -q && git push)
+          # 25.12.: robuster Push (5 Versuche). Schlägt der Push fehl, bleibt die Folge in der
+          # Warteschlange und wird beim nächsten Lauf nochmal gepostet -> genau so entstanden die Dubletten.
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -q && git push && break
+            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
+          done
 
       - name: Kommentare (Antworten senden, neue holen)
         if: env.IG_TOKEN != '' && github.event_name != 'push'

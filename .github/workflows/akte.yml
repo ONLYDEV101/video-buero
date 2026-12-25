@@ -8,6 +8,10 @@ on:
       heute:
         description: "Datum erzwingen (JJJJ-MM-TT), leer = heute"
         required: false
+# 25.12.: gemeinsame Sperre mit "Video bauen" -> nie zwei Poster gleichzeitig (keine Push-Rennen/Dubletten).
+concurrency:
+  group: inhalt-posten
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -62,4 +66,8 @@ jobs:
           mkdir -p akten/gepostet
           git mv "akten/warteschlange/${{ steps.akte.outputs.id }}.json" akten/gepostet/
           git commit -m "Akte gepostet: ${{ steps.akte.outputs.id }}"
-          git pull --rebase -q && git push
+          # 25.12.: robuster Push (5 Versuche), sonst bleibt die Akte in der Warteschlange und wird neu gepostet.
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -q && git push && break
+            echo "Push Versuch $i fehlgeschlagen, neuer Versuch..."; sleep $((i*4))
+          done
