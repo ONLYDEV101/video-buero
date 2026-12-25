@@ -12,28 +12,60 @@
       "suche": [
         "radio telescope",
         "moon night sky"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Vines in Cateaux Luna vineyard 2.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Jodrell Bank followed *Apollo 11.*",
       "suche": [
         "radio dish",
         "space capsule"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:8122General Luna, Llanera, Nueva Ecija 15.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It also tracked Soviet *Luna 15,* which crashed.",
       "suche": [
         "lunar surface",
         "old tape recorder"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Grapes in Chateaux Luna vineyard 2.jpg",
+          "hinweis": "Archive photo"
+        },
+        {
+          "datei": "File:Grapes in Chateaux Luna vineyard 4.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The tapes stayed in archives until *2009.*",
       "suche": [
         "vintage reel to reel",
         "archive shelves"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:2022-07-16 BRP Luna 001.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Would a race like that happen *today?*",
