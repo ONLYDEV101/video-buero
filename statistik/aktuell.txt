@@ -1,5 +1,6 @@
 Konto: @redacted.files.true (Portfolio IG_BUSINESS_ID)
-KONTO @redacted.files.true: 5 Follower, 83 Beiträge
+KONTO @redacted.files.true: 5 Follower, 84 Beiträge
+{"zeit": "2026-12-25T20:06", "typ": "VIDEO", "titel": "Two superpowers raced to the Moon in 1969, and a British rad", "likes": 0, "kommentare": 0, "views": 0, "reach": 0, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 0, "ig_reels_video_view_total_time": 0}
 {"zeit": "2026-12-24T20:24", "typ": "VIDEO", "titel": "A Soviet submarine with nuclear-armed torpedoes ran aground ", "likes": 1, "kommentare": 0, "views": 140, "reach": 130, "saved": 0, "shares": 0, "total_interactions": 1, "ig_reels_avg_watch_time": 11971, "ig_reels_video_view_total_time": 1520330}
 {"zeit": "2026-12-23T21:07", "typ": "VIDEO", "titel": "For about forty years, a faked skull sat at the center of hu", "likes": 0, "kommentare": 0, "views": 1, "reach": 1, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 1833, "ig_reels_video_view_total_time": 1833}
 {"zeit": "2026-12-23T20:03", "typ": "VIDEO", "titel": "A tiny blast on a railway track became the excuse for a whol", "likes": 0, "kommentare": 0, "views": 60, "reach": 54, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 6641, "ig_reels_video_view_total_time": 358616}
@@ -82,11 +83,12 @@ KONTO @redacted.files.true: 5 Follower, 83 Beiträge
 {"zeit": "2026-11-23T02:47", "typ": "VIDEO", "titel": "Operation Paperclip brought over 1,600 German scientists – m", "likes": 0, "kommentare": 0, "views": 8, "reach": 4, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 2949, "ig_reels_video_view_total_time": 14746}
 {"zeit": "2026-11-23T01:44", "typ": "VIDEO", "titel": "Operation Northwoods (1962): the Joint Chiefs of Staff propo", "likes": 0, "kommentare": 0, "views": 4, "reach": 3, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 4245, "ig_reels_video_view_total_time": 16983}
 {"zeit": "2026-11-22T22:20", "typ": "VIDEO", "titel": "MKUltra was real – declassified and confirmed by the U.S. Se", "likes": 0, "kommentare": 0, "views": 133, "reach": 117, "saved": 0, "shares": 0, "total_interactions": 0, "ig_reels_avg_watch_time": 13121, "ig_reels_video_view_total_time": 1574612}
-YOUTUBE The Archivist | True Secret Files: 12 Abos, 19134 Aufrufe, 101 Videos
-YT {"zeit": "2026-12-24T20:26", "titel": "Why Did A Soviet Sub Run Aground In Sweden? #short", "views": "376", "likes": "6", "kommentare": "0"}
-YT {"zeit": "2026-12-23T21:07", "titel": "Who Forged The 'Missing Link' That Fooled Science?", "views": "298", "likes": "2", "kommentare": "1"}
+YOUTUBE The Archivist | True Secret Files: 12 Abos, 19134 Aufrufe, 102 Videos
+YT {"zeit": "2026-12-25T20:07", "titel": "Which Telescope Heard Apollo 11 And A Soviet Probe", "views": "35", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-24T20:26", "titel": "Why Did A Soviet Sub Run Aground In Sweden? #short", "views": "381", "likes": "6", "kommentare": "0"}
+YT {"zeit": "2026-12-23T21:07", "titel": "Who Forged The 'Missing Link' That Fooled Science?", "views": "300", "likes": "2", "kommentare": "1"}
 YT {"zeit": "2026-12-23T20:03", "titel": "Did Japan Stage The Railway Blast That Started A W", "views": "0", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-23T00:10", "titel": "The Archivist 24/7 LIVE: Declassified Files, Cold ", "views": "4", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-23T00:10", "titel": "The Archivist 24/7 LIVE: Declassified Files, Cold ", "views": "5", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-22T21:17", "titel": "Why Did Britain Hide Its Enigma Secret For 29 Year", "views": "5", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-22T16:51", "titel": "The Army Put Nuclear Missiles Next to American Hom", "views": "87", "likes": "1", "kommentare": "0"}
 YT {"zeit": "2026-12-20T14:35", "titel": "The Archivist 24/7 LIVE: Declassified Files, Cold ", "views": "3", "likes": "0", "kommentare": "0"}
@@ -118,7 +120,7 @@ YT {"zeit": "2026-12-08T15:26", "titel": "The Armies Hidden In Europe #shorts", 
 YT {"zeit": "2026-12-08T12:26", "titel": "The Nuclear Engine Called The Flying Crowbar #shor", "views": "2", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T21:18", "titel": "The Disaster Moscow Denied #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T18:26", "titel": "One Dropped Socket Blew A Silo #shorts", "views": "1", "likes": "0", "kommentare": "0"}
-YT {"zeit": "2026-12-07T15:29", "titel": "The Sheep Of Skull Valley #shorts", "views": "4", "likes": "0", "kommentare": "0"}
+YT {"zeit": "2026-12-07T15:29", "titel": "The Sheep Of Skull Valley #shorts", "views": "5", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-07T12:22", "titel": "The Balloon That Fooled America #shorts", "views": "0", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-06T21:09", "titel": "The Treasure Code Nobody Cracked #shorts", "views": "42", "likes": "0", "kommentare": "0"}
 YT {"zeit": "2026-12-06T16:48", "titel": "6 Secrets They Hid From You | This Week's Declassi", "views": "28", "likes": "1", "kommentare": "0"}
@@ -318,8 +320,9 @@ TT {"text": "The CIA and U.S. Army once ran a psychic spy ", "publishedAt": "202
 TT {"text": "A 600-year-old book written in an unknown scr", "publishedAt": "2026-11-25T12:01:34.000Z", "scheduledFor": "2026-11-25T12:01:34.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 245, "likes": 2, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 247, "follows": 2, "igReelsAvgWatchTime": 1140, "igReelsVideoViewTotalTime": 303000, "reelsSkipRate": 0, "comple
 TT {"text": "A general swore a plot against FDR existed. A", "publishedAt": "2026-11-25T07:59:58.000Z", "scheduledFor": "2026-11-25T07:59:58.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "clicks": 0, "views": 0, "follows": 0, "igReelsAvgWatchTime": 0, "igReelsVideoViewTotalTime": 0, "reelsSkipRate": 0, "completionRate": 0
 TT {"text": "For decades, Congress had a nuclear bunker hi", "publishedAt": "2026-11-25T07:53:22.000Z", "scheduledFor": "2026-11-25T07:53:22.000Z", "status": "published", "analytics": {"impressions": 0, "reach": 497, "likes": 2, "comments": 0, "shares": 0, "saves": 1, "clicks": 0, "views": 523, "follows": 6, "igReelsAvgWatchTime": 2170, "igReelsVideoViewTotalTime": 1183000, "reelsSkipRate": 0, "compl
-TT /posts?platform=tiktok&status=published&limit=50 Seiten-Info: {"page": 1, "limit": 50, "total": 142, "pages": 3, "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTItMDlUMjE6MTE6MDAuMzc3WiIsIjZiMTljM2U0ZGFkNzQyOTZhYWQ5ZjcwMSJd"}
-TT /posts?platform=tiktok&status=published&limit=50 Anzahl: 142
+TT /posts?platform=tiktok&status=published&limit=50 Seiten-Info: {"page": 1, "limit": 50, "total": 143, "pages": 3, "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTItMDlUMjE6MjU6NTYuMzY2WiIsIjZiMTljNzY0OWE4MTliNjFlYjFjMTA5NiJd"}
+TT /posts?platform=tiktok&status=published&limit=50 Anzahl: 143
+TT {"text": "Two superpowers raced to the Moon in 1969, an", "scheduledFor": "2026-12-25T20:06:38.165Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7723335651839560993"}
 TT {"text": "\n\n📕 More in our book – link in bio.", "scheduledFor": "2026-12-24T21:16:07.365Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7722982487755935009"}
 TT {"text": "\n\n📕 More in our book – link in bio.", "scheduledFor": "2026-12-24T21:14:48.223Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7722982154426191137"}
 TT {"text": "\n\n📕 More in our book – link in bio.", "scheduledFor": "2026-12-24T21:14:40.489Z", "status": "published", "platformPostUrl": "https://www.tiktok.com/@redacted.files.true/video/7722982129780444455"}
