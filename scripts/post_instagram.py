@@ -109,7 +109,7 @@ def ig_kurz(video, grenze=59.0, max_tempo=1.2, ende=9.0):
     return ziel
 
 
-def hochladen(token, nutzer, video, felder, versuche=3):
+def hochladen(token, nutzer, video, felder, versuche=6):   # 26.12.: Versuch 3 klappte erst, vorher 3x = Abbruch
     """Mit Wiederholung: Meta meldet gelegentlich ProcessingFailedError beim Upload.
     Ab dem 2. Fehlschlag wird eine kleiner kodierte Fassung hochgeladen."""
     for i in range(versuche):
