@@ -195,7 +195,8 @@ jobs:
           if [ "${{ github.event.inputs.youtube }}" != "true" ] && [ "$(date -u +%Y%m%d)" -lt 20261220 ]; then
             echo "YouTube-Shorts pausiert bis 19.12."; exit 0
           fi
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 19 ]; then
+          # 26.12. (User-OK): Abendvideo schon ab 18 UTC statt 19, weil GitHub mal frueher startet
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 18 ]; then
             echo "YouTube: Nachmittagslauf ausgelassen (nur 1 Upload/Tag)"; exit 0
           fi
           python -u scripts/post_youtube.py out/*.mp4
