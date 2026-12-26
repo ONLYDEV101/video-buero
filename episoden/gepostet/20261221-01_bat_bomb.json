@@ -12,14 +12,28 @@
       "suche": [
         "bats flying night",
         "bat cave"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Carlsbad AAF Fire after Bat Bomb Accident.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It began with a dentist, who was visiting *Carlsbad Caverns* when Pearl Harbor was attacked.",
       "suche": [
         "cave entrance",
         "pearl harbor ships"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:\"BAT' radar guided bomb development. 1943-45. Philadelphia Ordnance District. - NARA - 292148.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "His idea: attach a tiny *time-delayed fire bomb* to a sleeping bat.",
@@ -33,7 +47,14 @@
       "suche": [
         "aircraft bomb",
         "bat colony"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:\"BAT' radar guided bomb development. 1943-45. Philadelphia Ordnance District. - NARA - 292147.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The case would open in mid-air, and the bats would *wake up and scatter.*",
@@ -54,7 +75,14 @@
       "suche": [
         "chemistry lab",
         "fire flames"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Japanese bomb hits USS Enterprise (CV-6) flight deck during Battle of the Eastern Solomons, 24 August 1942 (80-G-17489).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In *May 1943,* a test at an Army airfield in New Mexico went wrong.",
@@ -68,7 +96,14 @@
       "suche": [
         "fire hangar",
         "burning building"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:BAT-PB4Y-wingbat.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "The Army walked away. The Navy took over and renamed it *Project X-Ray.*",
@@ -82,7 +117,14 @@
       "suche": [
         "old documents",
         "atomic explosion"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Mexican free-tailed bats exiting Bracken Bat Cave (8006845825).jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "A real plan, a real fire, and a real test. Would you have *approved* it, or run for cover?",
