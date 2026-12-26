@@ -1,0 +1,32 @@
+name: Akte nur Instagram
+# Nur von Hand: gekuerzte Akten-Fassung (Release akten-videos, <id>_kurz.mp4) NUR auf Instagram nachholen.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Akten-ID, z. B. akte_eisstadt"
+        required: true
+concurrency:
+  group: inhalt-posten
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  ig:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_BUSINESS_ID: "1910359486633208"
+      IG_KURZ: nein
+      STORIES: "true"
+      AKTE: ${{ inputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          mkdir -p out
+          gh release download akten-videos -p "${AKTE}_kurz.mp4" -D out
+          python3 -c "import json,os;a=os.environ['AKTE'];open(f'out/{a}_kurz.txt','w',encoding='utf-8').write(json.load(open(f'akten/gepostet/{a}.json',encoding='utf-8'))['caption'])"
+          python3 scripts/post_instagram.py "out/${AKTE}_kurz.mp4"
