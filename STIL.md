@@ -2,6 +2,12 @@
 
 Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwörungen, die sich als wahr herausgestellt haben**, und **echte ungelöste Rätsel/Mysterien**. Label oben im Video (eins davon): `Conspiracy that was TRUE`, `State Secret`, `Declassified`, `Unsolved Mystery`, `Cold War Files`.
 
+## NEU 26.12.2026 (User: „Themen nicht so oft wiederholen, ein Thema in 6 verschiedenen Videos“) – gilt VOR ALLEM anderen
+- **Jedes Thema nur EINMAL**, egal in welchem Format (Short, Akte, Doku). Kein „neuer Blickwinkel“, kein „Part 2“, auch nicht nach 30 Tagen. Hebt die 30-Tage-Regeln unten auf.
+- Vor jeder neuen Folge prüfen: `episoden/gepostet/`, `episoden/warteschlange/`, `episoden/zurueckgestellt/`, `akten/*/`, `dokus/gepostet/` und `THEMEN.md`.
+- **Themenfamilien in `THEMEN.md`:** Was dort „GESPERRT“ ist, wird nicht mehr gemacht, auch nicht mit anderem Ort oder Namen (verlorene Bombe über Spanien = verlorene Bombe vor Georgia = dieselbe Geschichte).
+- Pro 8 Folgen aus jeder Familie höchstens **1**, nie zwei verwandte direkt hintereinander.
+
 ## NEU 09.12.2026 (vom User freigegeben) – gilt VOR allem anderen unten
 - **Format:** Alle Folgen laufen im Archivar-Stil (`scripts/archivar.py`): Zeichentrick -> echtes Archivfoto, eine durchgehende Erzählerstimme, Moderator „The Archivist“. Der Aufruf „Comment & Follow“ wird AUTOMATISCH angehängt -> in der letzten Szene NICHT mehr „Follow for more files“ schreiben, nur die Kommentar-Frage.
 - **Ton:** lehrend und mit Spaß – wie ein Geschichtslehrer, der verrückte wahre Geschichten liebt. Nicht reißerisch-düster, keine Horror-Musik-Sprache.
