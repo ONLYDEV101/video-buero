@@ -199,6 +199,11 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 18 ]; then
             echo "YouTube: Nachmittagslauf ausgelassen (nur 1 Upload/Tag)"; exit 0
           fi
+          # 27.12.: starten beide Laeufe erst nach 18 UTC (wie am 26.12.), trotzdem nur 1 Upload/Tag. Diese Folge ist schon mitgezaehlt.
+          ABENDS=$(git log --since="$(date -u +%Y-%m-%d)T18:00:00Z" --format=%s | grep -c '^Gepostet: ' || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$ABENDS" -gt 1 ]; then
+            echo "YouTube: heute Abend schon eine Folge hochgeladen (nur 1 Upload/Tag)"; exit 0
+          fi
           python -u scripts/post_youtube.py out/*.mp4
 
       - name: TikTok öffentlich (automatisch, 4 am Tag)
