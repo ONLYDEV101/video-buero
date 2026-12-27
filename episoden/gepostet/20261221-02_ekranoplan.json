@@ -11,7 +11,14 @@
       "suche": [
         "huge airplane water",
         "caspian sea"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Muhammad ibn Muhammad Shakir Ruzmah-'i Nathani - The Monster of the Caspian Sea - Walters W659171A - Full Page.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Not a ship, not a plane: an *ekranoplan.*",
