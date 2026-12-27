@@ -12,14 +12,28 @@
       "suche": [
         "old castle",
         "glider plane"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Colditz glider.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Bed slats and floorboards, *hidden behind a false wall.*",
       "suche": [
         "wooden planks",
         "castle attic"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Colditz glider replica.jpg",
+          "hinweis": "Archive photo"
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Launch: the chapel roof. But Americans arrived *first.*",
