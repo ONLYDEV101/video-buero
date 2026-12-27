@@ -1,0 +1,80 @@
+{
+  "id": "20261227-02_almaz_cannon",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Cannon In Orbit",
+  "yt_titel": "Did The Soviets Really Fire A Cannon In Space?",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The Soviets fired a *cannon* from a space station.",
+      "suche": [
+        "space station",
+        "earth from orbit"
+      ]
+    },
+    {
+      "text": "It was called *Salyut 3,* launched in 1974.",
+      "suche": [
+        "rocket launch",
+        "soviet rocket"
+      ]
+    },
+    {
+      "text": "The name was cover. It was really *Almaz,* a military station.",
+      "suche": [
+        "radar screen",
+        "satellite orbit"
+      ]
+    },
+    {
+      "text": "Two cosmonauts lived aboard for *two weeks.*",
+      "suche": [
+        "astronaut spacecraft",
+        "earth view"
+      ]
+    },
+    {
+      "text": "With the crew gone, the gun fired by remote control in *January 1975.*",
+      "suche": [
+        "space darkness",
+        "gun muzzle flash"
+      ]
+    },
+    {
+      "text": "Test results stayed *secret* for years.",
+      "suche": [
+        "classified documents",
+        "old files"
+      ]
+    },
+    {
+      "text": "The only known gun fired in space. *Should space stay weapon-free?*",
+      "suche": [
+        "stars space",
+        "satellite"
+      ]
+    }
+  ],
+  "caption": "A secret Soviet military station carried a real aircraft cannon, and it was fired in orbit in 1975, after the crew had gone home. Should space stay weapon-free? Send this to someone who thinks space is peaceful. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#space",
+    "#soviet",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "Encyclopedia Astronautica: 'Almaz' and 'Salyut 3'",
+    "NASA NSSDCA: Salyut 3 (1974-046A)",
+    "Asif Siddiqi, Challenge to Apollo (NASA, 2000)"
+  ],
+  "story_frage": "A Soviet space station once fired a cannon in orbit.",
+  "archiv_begriffe": [
+    "Almaz space station",
+    "Salyut 3",
+    "Almaz OPS-2",
+    "Salyut 3 cannon"
+  ],
+  "buch_suche": "Soviet Almaz military space station book"
+}
