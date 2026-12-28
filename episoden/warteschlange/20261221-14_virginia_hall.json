@@ -3,57 +3,135 @@
   "sprache": "en",
   "label": "Spy File",
   "titel": "The Most Wanted Spy Had A Wooden Leg",
-  "yt_titel": "Who Was The Gestapo's Most Wanted Woman?",
+  "yt_titel": "The Gestapo Hunted A Spy With A Wooden Leg",
   "klang": "voll",
   "szenen": [
     {
-      "text": "She lost part of her leg in a *hunting accident.*",
+      "text": "The Gestapo hunted a spy with a *wooden leg.*",
       "suche": [
         "forest hunting",
         "old photograph"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Virginia Hall circa 1941.jpg",
+          "hinweis": "Virginia Hall, c. 1941",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "Her prosthetic leg had a name: *Cuthbert.*",
+      "text": "She had lost it in a *hunting accident.* She named the new one *Cuthbert.*",
       "suche": [
         "prosthetic leg",
         "vintage"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Virginia Hall (ca 1930).jpg",
+          "hinweis": "Virginia Hall, c. 1930",
+          "fokus": [
+            0.45,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In WWII, *Virginia Hall* became a British agent in France.",
+      "text": "In World War Two, *Virginia Hall* became a secret agent in occupied France.",
       "suche": [
         "occupied france",
         "1940s street"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:French identification certificate for Marcelle Montagne, an alias of OSS agent Virginia Hall.jpg",
+          "hinweis": "Her forged French papers",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "She built spy networks and helped *prisoners escape.*",
       "suche": [
         "radio transmitter",
         "secret meeting"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Maquis Haute Savoie.jpg",
+          "hinweis": "French Resistance, 1944",
+          "fokus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The Gestapo hunted her and put out *wanted posters.*",
+      "text": "The Gestapo called her one of the *most dangerous* Allied spies.",
       "suche": [
         "wanted poster",
         "gestapo"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Klaus Barbie in uniform.jpg",
+          "hinweis": "Klaus Barbie, Gestapo",
+          "fokus": [
+            0.4,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "She escaped over the *Pyrenees,* on foot, in winter.",
+      "text": "She got away over the *Pyrenees,* on foot, through the snow, on that leg.",
       "suche": [
         "snowy mountains",
         "mountain hike"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Toulouse - Vue sur les Pyrénées.jpg",
+          "hinweis": "The Pyrenees today",
+          "fokus": [
+            0.6,
+            0.3
+          ],
+          "nah": 1.3
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "Later she joined the *CIA.* Could you have done it?",
+      "text": "Then she went back. Later she joined the *CIA.* Could you have done it?",
       "suche": [
         "cia building",
         "spy shadow"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Virginia Hall with Gen. William Donovan (1945).jpg",
+          "hinweis": "Receiving her medal, 1945",
+          "fokus": [
+            0.45,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "Virginia Hall lost part of her leg before the war, then became one of the most effective Allied agents in occupied France. The Gestapo hunted her; she escaped over the Pyrenees and later joined the CIA. Could you have done it? Send this to someone who needs to hear it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

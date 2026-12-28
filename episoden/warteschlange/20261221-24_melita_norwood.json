@@ -25,21 +25,56 @@
       "suche": [
         "laboratory vintage",
         "nuclear research"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Klaus Fuchs - police photograph.jpg",
+          "hinweis": "Fuchs, another atomic spy",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "For decades, she passed secrets to *Moscow.*",
       "suche": [
         "documents secret",
         "kremlin"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:KGB first law.jpg",
+          "hinweis": "The order founding the KGB",
+          "fokus": [
+            0.5,
+            0.3
+          ],
+          "nah": 1.2
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Nobody suspected her for *about 40 years.*",
       "suche": [
         "calendar pages",
         "clock time"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Joe-1 location prediction 1949.jpg",
+          "hinweis": "US chart of Soviet test",
+          "fokus": [
+            0.4,
+            0.4
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In *1999,* at 87, her secret came out.",

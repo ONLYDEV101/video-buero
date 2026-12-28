@@ -2,6 +2,15 @@
 
 Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwörungen, die sich als wahr herausgestellt haben**, und **echte ungelöste Rätsel/Mysterien**. Label oben im Video (eins davon): `Conspiracy that was TRUE`, `State Secret`, `Declassified`, `Unsolved Mystery`, `Cold War Files`.
 
+## NEU 28.12.2026 (User: „Brauchen den Archivar nicht, die Videos laufen ohne Kommentator besser … erkenne Muster“) – gilt VOR ALLEM anderen
+- **Kein Moderator, keine gezeichneten Figuren mehr.** Nur echte Fotos + Erzählstimme. `stil` nicht setzen (nur `"stil": "archivar"` würde den alten Moderator-Stil einschalten – nicht benutzen).
+- **Zahlen dahinter:** YouTube-Median 127–381 ohne Figur, 0 mit Figur; Instagram 119 ohne, 90 mit, 34 bei Folgen mit falschen/blinden Fotos.
+- **Gewinner (49 Reels ab 60 Aufrufen, im Schnitt 10,6 s geschaut; Flops 4,5 s):** Der erste Satz nennt eine **bekannte Macht** (The U.S., The CIA, The Soviets, The Pentagon, The Mafia, Britain, The Gestapo) **+ ein absurdes, greifbares Ding oder eine Tat**. Beispiel: „The Soviets fired a cannon from a space station.“ Kein Datum, keine Ortsangabe, keine unbekannte Person am Anfang.
+- **Das Ding aus dem ersten Satz ist im ersten Foto zu sehen.** Gibt es davon kein gemeinfreies Foto, anderes Thema nehmen.
+- **Jede Szene bekommt 1–2 passende Fotos**, dasselbe Foto darf näher gezeigt wiederkommen. Felder je Foto: `"fokus": [x, y]` (0..1, worauf die Kamera fährt), `"nah": 1.0–2.0` (Ausschnitt), `"ganz": true` (nicht beschneiden), `"blaupause": true` (schwarz-weiße Strichzeichnung als Blaupause).
+- **Lieber kein Foto als ein falsches.** Schild (`hinweis`, max. 26 Zeichen) sagt ehrlich, was zu sehen ist: „A similar cannon“, „Model in a museum“, „U.S. Air Force artwork“.
+- Fotos finden ohne die überlastete Commons-Suche: Bilder des englischen Wikipedia-Artikels (`generator=images`), Commons-Kategorien (`list=categorymembers`) oder Dateinamen (`list=allimages&aiprefix=`).
+
 ## NEU 26.12.2026 (User: „Themen nicht so oft wiederholen, ein Thema in 6 verschiedenen Videos“) – gilt VOR ALLEM anderen
 - **Jedes Thema nur EINMAL**, egal in welchem Format (Short, Akte, Doku). Kein „neuer Blickwinkel“, kein „Part 2“, auch nicht nach 30 Tagen. Hebt die 30-Tage-Regeln unten auf.
 - Vor jeder neuen Folge prüfen: `episoden/gepostet/`, `episoden/warteschlange/`, `episoden/zurueckgestellt/`, `akten/*/`, `dokus/gepostet/` und `THEMEN.md`.
@@ -9,7 +18,7 @@ Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwö
 - Pro 8 Folgen aus jeder Familie höchstens **1**, nie zwei verwandte direkt hintereinander.
 
 ## NEU 09.12.2026 (vom User freigegeben) – gilt VOR allem anderen unten
-- **Format:** Alle Folgen laufen im Archivar-Stil (`scripts/archivar.py`): Zeichentrick -> echtes Archivfoto, eine durchgehende Erzählerstimme, Moderator „The Archivist“. Der Aufruf „Comment & Follow“ wird AUTOMATISCH angehängt -> in der letzten Szene NICHT mehr „Follow for more files“ schreiben, nur die Kommentar-Frage.
+- **Format:** (Moderator „The Archivist“ und Zeichentrick am 28.12. abgeschafft, siehe oben.) Der Aufruf „Comment & Follow“ wird AUTOMATISCH angehängt -> in der letzten Szene NICHT mehr „Follow for more files“ schreiben, nur die Kommentar-Frage.
 - **Ton:** lehrend und mit Spaß – wie ein Geschichtslehrer, der verrückte wahre Geschichten liebt. Nicht reißerisch-düster, keine Horror-Musik-Sprache.
 - **Themen:** **echte Horror-Geschichten und unfassbare wahre Ereignisse** sind ausdrücklich gewünscht (User: „Echte Horror und unfassbare Sachen“). Von 8 neuen Folgen: ca. **4 echte Gänsehaut-/Unfassbar-Geschichten** (gruselige historische Kriminalfälle mit Urteil, unerklärliche Ereignisse, Überlebens-Wunder, bizarre Unfälle, verlassene Orte mit belegter Geschichte, Experimente, die schiefgingen) und ca. **4 aus Kalter Krieg / Atom / Spionage** (bisherige Spitzenreiter).
 - Eiserne Regeln bleiben: nur belegte Fakten mit Quelle; keine lebenden Privatpersonen; keine aktuellen Tragödien (jünger als ~25 Jahre) oder Opfer-Details/Gewalt-Ausschmückung; Opfer immer respektvoll.
@@ -59,10 +68,9 @@ Messwerte (24.11.): Reels werden im Schnitt nur 10–14 s von 35 s geschaut, Lik
 1. **Hook in Szene 1** (max. 8 Wörter): Sofort die **konkreteste, schockierendste Tatsache** – keine Floskel wie „This sounds like fiction“. Gut: „The CIA secretly owned the world's top *encryption* company.“, „A U.S. bomber dropped *two nukes* on North Carolina.“ Schlecht: „This sounds like a conspiracy theory.“
 - **`yt_titel` (PFLICHT seit 09.12., User):** eigener YouTube-Titel als **provokante Frage**, max. 60 Zeichen, konkretes Ding + Rätsel, z. B. „Why Did The CIA Build A Spy Cat?“, „Is There Still An H-Bomb Off Georgia?“, „Who Really Sank The Scorpion?“. Kein „#shorts“ (wird angehängt). Keine Lüge, keine Clickbait-Behauptung, die das Video nicht einlöst.
 - **Zahl im Titel (User-Freigabe 10.12.):** Steckt eine konkrete Zahl im Thema (Truppen, Dollar, Tote, Jahre, Meter), MUSS sie in `yt_titel` UND `titel` stehen. Daten 10.12.: „The Soviets Hid 40,000 Troops“ 261 Aufrufe, „They Caught Spy Film Mid-Air“ 183, Fragetitel ohne Zahl vom 7.–9.12. meist 0–4. Zahl + Aussage darf die Frage ersetzen („The Soviets Hid 40,000 Troops In Cuba“).
-- **Format-Test bis 17.12. (User 10.12.: „aufjedenfall testen“):** Archivar-Stil, Zahlen-Titel und schneller Einstieg eine Woche unverändert laufen lassen, danach auswerten. Vorher nichts davon wieder abschaffen.
 - **Schneller Einstieg (User 10.12.):** Das echte Foto/Dokument erscheint schon nach ~0,6 s. Deshalb bekommt **Szene 1 immer ein echtes Archivfoto** (stärkstes Bild der Folge), wenn eines existiert.
 - **Themen-Bonus (Stream-Daten 10.12.):** Ausbrüche/Fluchten (Alcatraz) und Täuschungsoperationen (Operation Mincemeat, Ghost Army) halten Zuschauer am längsten → bevorzugt einplanen.
-- **`stil`** NICHT setzen – vergibt `scripts/zeichnungen.py` reihum (tinte / zeichentrick / noir / gemaelde, je eigene Stimme).
+- **`stil`** NICHT setzen.
 2. **`titel` = Hook-Titel auf dem Bildschirm** (erscheint gross in den ersten 2–3 s): max. 6 Wörter, Neugier-Lücke, verrät nicht alles. Z. B. „They Hid It Under A Hotel“, „The Ship That Wasn't A Ship“.
    **`hook_kurz`** (Test seit 05.12.): 1–3 Wörter, z. B. „THEY LIED“, „IT WAS REAL“. Steht in Szene 1 ein Mensch im Bild (Archivfoto/Clip), wird dieser Text riesig HINTER die Person gesetzt (Person freigestellt davor) – ersetzt dann den `titel`-Hook. Fehlt eine Person, gilt `titel` wie gehabt.
 3. Szenen 2–6: Fakten in kurzen Sätzen (max. ~12 Wörter pro Szene), jede Szene bringt etwas Neues. Zahlen und Jahreszahlen machen es glaubwürdig. Ab Szene 3 eine **offene Schleife**: „But the strangest part came later.“

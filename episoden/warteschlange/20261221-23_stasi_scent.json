@@ -3,7 +3,7 @@
   "sprache": "en",
   "label": "Conspiracy that was TRUE",
   "titel": "They Kept Human Smell In Jars",
-  "yt_titel": "Why Did The Stasi Keep Human Smell In Jars?",
+  "yt_titel": "East Germany Kept People's Smell In Jars",
   "klang": "voll",
   "szenen": [
     {
@@ -18,7 +18,18 @@
       "suche": [
         "police dog",
         "berlin wall"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Berlin Wall 1961-11-20.jpg",
+          "hinweis": "Building the Wall, 1961",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Agents wiped *cloths* on objects that suspects had touched.",
@@ -39,7 +50,18 @@
       "suche": [
         "east berlin",
         "surveillance"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Wilhelm Zaisser 1947 Trim Edit.jpg",
+          "hinweis": "The first Stasi chief",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "After 1989, the jars turned up in *archives.*",
@@ -53,7 +75,19 @@
       "suche": [
         "cctv camera",
         "city night"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Berlin Wall 1961-11-20.jpg",
+          "hinweis": "Building the Wall, 1961",
+          "fokus": [
+            0.35,
+            0.4
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "The East German Stasi stored people's scent on cloths in sealed jars so dogs could track them later. After 1989 the evidence went on display in museums. How far should a state be allowed to watch its people? Send this to someone who thinks it could never happen. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

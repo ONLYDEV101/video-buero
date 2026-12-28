@@ -3,57 +3,143 @@
   "sprache": "en",
   "label": "Hidden Hero",
   "titel": "He Walked Into Auschwitz On Purpose",
-  "yt_titel": "Why Did He Volunteer For Auschwitz?",
+  "yt_titel": "He Got Himself Sent To Auschwitz On Purpose",
   "klang": "voll",
   "szenen": [
     {
-      "text": "In *1940,* one man let himself be *arrested on purpose.*",
+      "text": "This man got himself sent to *Auschwitz.* On purpose.",
       "suche": [
         "soldiers arrest",
         "black and white street"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Witold Pilecki KL Auschwitz.jpg",
+          "hinweis": "His Auschwitz photo, 1940",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "His name was *Witold Pilecki,* a Polish officer.",
       "suche": [
         "polish officer portrait",
         "old photograph"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Witold Pilecki in b&w.jpg",
+          "hinweis": "Pilecki, before the war",
+          "fokus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "His goal: get inside *Auschwitz* and report what happened there.",
+      "text": "His mission: get inside and *tell the world* what was happening there.",
       "suche": [
         "barbed wire",
         "camp fence"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:AerialAuschwitz1944.jpg",
+          "hinweis": "Auschwitz from above, 1944",
+          "fokus": [
+            0.45,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Inside, he built a *secret resistance network.*",
       "suche": [
         "prisoners",
         "dark barracks"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Witold Pilecki KL Auschwitz.jpg",
+          "hinweis": "His Auschwitz photo, 1940",
+          "fokus": [
+            0.85,
+            0.4
+          ],
+          "nah": 1.3
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "His reports were *smuggled out* to the outside world.",
+      "text": "His reports were smuggled out and *reached London.*",
       "suche": [
         "secret letter",
         "documents"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Arrival platform at Birkenau.jpg",
+          "hinweis": "Auschwitz-Birkenau, 1944",
+          "fokus": [
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In *1943,* he escaped.",
+      "text": "After two and a half years, in *1943,* he escaped.",
       "suche": [
         "forest night",
         "escape running"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Szyszko-Bohusz, Szelagowska,Pilecki.jpg",
+          "hinweis": "Pilecki (right), 1945",
+          "fokus": [
+            0.6,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "After the war, his own country *executed him.* Why was he forgotten?",
+      "text": "After the war, his own country put him on trial and *executed him.* Why was he forgotten?",
       "suche": [
         "memorial candles",
         "grave flowers"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Proces Pileckiego 1948-2.jpg",
+          "hinweis": "His trial, March 1948",
+          "fokus": [
+            0.6,
+            0.35
+          ]
+        },
+        {
+          "datei": "File:Pilecki photo 1947.jpg",
+          "hinweis": "Arrested, 1947",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "Witold Pilecki let himself be captured in 1940 to get inside Auschwitz, organized resistance, smuggled out reports and escaped in 1943. In 1948 the communist authorities in Poland executed him. Why isn't he more famous? Send this to someone who needs to hear it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

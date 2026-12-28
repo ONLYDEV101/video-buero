@@ -3,37 +3,100 @@
   "sprache": "en",
   "label": "Unsolved Mystery",
   "titel": "The Ocean Sound Heard 5,000 km Away",
-  "yt_titel": "What Made The 5,000 km 'Bloop' Sound?",
+  "yt_titel": "The Loudest Mystery Sound In The Ocean",
   "klang": "voll",
   "format": "kurz",
   "szenen": [
     {
-      "text": "In 1997, a sound was heard *thousands of kilometers* apart.",
+      "text": "In 1997, the U.S. picked up a sound across *5,000 kilometers* of ocean.",
       "suche": [
         "ocean waves",
         "underwater deep"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:The Blue Marble (remastered).jpg",
+          "hinweis": "Earth, seen from Apollo 17",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.05
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "U.S. hydrophones named it the *Bloop.*",
+      "text": "Underwater microphones, *Cold War tech* built to track Soviet submarines, caught it. They called it the *Bloop.*",
       "suche": [
         "sonar screen",
         "research ship"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Neptune arc2 DN-ST-90-11493.jpg",
+          "hinweis": "Navy cable ship",
+          "fokus": [
+            0.6,
+            0.5
+          ],
+          "nah": 1.4
+        },
+        {
+          "datei": "File:Neptune arc2 DN-ST-90-11493.jpg",
+          "hinweis": "Navy cable ship",
+          "fokus": [
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "Many guessed a *sea monster.* NOAA says it was an *icequake* in Antarctica.",
+      "text": "People guessed a *sea monster.* The real answer: a giant iceberg, *cracking.*",
       "suche": [
         "iceberg antarctica",
         "glacier ice"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Glacier Bay - Johns Hopkins glacier calving.jpg",
+          "hinweis": "Ice breaking off a glacier",
+          "fokus": [
+            0.5,
+            0.6
+          ]
+        },
+        {
+          "datei": "File:The A38-B Iceberg Splits.gif",
+          "hinweis": "An iceberg splits, 2004",
+          "fokus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Which story do you *prefer?*",
       "suche": [
         "ice breaking",
         "ocean night"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:The A38-B Iceberg Splits.gif",
+          "hinweis": "An iceberg splits, 2004",
+          "fokus": [
+            0.7,
+            0.5
+          ],
+          "nah": 1.4
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "A strange underwater sound in 1997 was picked up from thousands of kilometers away. Years later, NOAA tied it to an Antarctic icequake. Which story do you prefer, monster or ice? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

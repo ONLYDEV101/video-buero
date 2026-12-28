@@ -3,57 +3,135 @@
   "sprache": "en",
   "label": "State Secret",
   "titel": "The Woman Who Fueled America's First Satellite",
-  "yt_titel": "Who Really Launched America Into Space?",
+  "yt_titel": "The Secret Fuel Behind America's First Satellite",
   "klang": "voll",
   "szenen": [
     {
-      "text": "*1957.* The Soviets launch *Sputnik.* America panics.",
+      "text": "America's *first satellite* flew on a fuel almost nobody has heard of.",
       "suche": [
         "sputnik",
         "night sky stars"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Launch of Jupiter C with Explorer 1.jpg",
+          "hinweis": "Real launch, Jan 31, 1958",
+          "fokus": [
+            0.5,
+            0.6
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The US rocket needs a *stronger fuel.* Fast.",
+      "text": "In 1957, the Soviets launched *Sputnik.* America panicked.",
       "suche": [
         "rocket engine",
         "rocket test"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Sputnik 1 Exploded View 3F9A6199 (36924864550) modified.png",
+          "hinweis": "Sputnik 1, museum model",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The job goes to *Mary Sherman Morgan,* a chemist.",
+      "text": "The U.S. rocket was too weak. It needed a *stronger fuel.*",
       "suche": [
         "woman scientist",
         "laboratory 1950s"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Redstone in Grand Central Station July 7 1957.jpg",
+          "hinweis": "Redstone rocket, July 1957",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "She was often the *only woman* in the room.",
+      "text": "The job went to *Mary Sherman Morgan,* often the only woman in the room.",
       "suche": [
         "engineers office",
         "1950s men"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Air Force Plant 56 in 1960 operated by Rocketdyne.jpg",
+          "hinweis": "Rocketdyne plant, 1960",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Her new fuel was called *Hydyne.*",
       "suche": [
         "chemistry flask",
         "fuel"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Juno I awaiting launch with Explorer I.jpg",
+          "hinweis": "Fueled and ready, Jan 1958",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In *1958,* it helped launch *Explorer 1,* America's first satellite.",
+      "text": "In January 1958, it lifted *Explorer 1* into orbit.",
       "suche": [
         "rocket launch",
         "satellite orbit"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Explorer1 people.jpg",
+          "hinweis": "That night, Jan 31, 1958",
+          "fokus": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "Almost nobody knows her name. *Did you?*",
+      "text": "The men held the model up for the cameras. *Did you know her name?*",
       "suche": [
         "earth from space",
         "stars"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Explorer1 people.jpg",
+          "hinweis": "That night, Jan 31, 1958",
+          "fokus": [
+            0.5,
+            0.25
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "After Sputnik, chemist Mary Sherman Morgan developed the fuel Hydyne that helped launch Explorer 1, America's first satellite, in 1958. Did you know her name? Send this to someone who needs to hear it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

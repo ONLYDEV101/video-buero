@@ -3,93 +3,256 @@
   "sprache": "en",
   "label": "True Story",
   "titel": "The Fake Vermeer Göring Loved",
-  "yt_titel": "How Did A Forger Fool The Nazis' Art Expert?",
+  "yt_titel": "He Sold Hitler's No. 2 A Fake Vermeer",
   "klang": "voll",
   "format": "lang",
   "szenen": [
     {
-      "text": "A painter sold a *fake Vermeer* to Hermann Göring, the Nazi air force chief.",
+      "text": "A painter sold a *fake Vermeer* to Hermann Göring, one of the most powerful Nazis.",
       "suche": [
         "old oil painting",
         "art gallery"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hermann Göring - Röhr.jpg",
+          "hinweis": "Hermann Göring",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        },
+        {
+          "datei": "File:Han van Meegeren, werkend aan 'Christus temidden van de schriftgeleerden', om te bewijzen dat hij de Emmaüsgangers van, RP-F-2005-10.jpg",
+          "hinweis": "The forger at work, 1945",
+          "fokus": [
+            0.55,
+            0.45
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "After the war, he was arrested for *treason,* and the penalty could be death.",
       "suche": [
         "courtroom",
         "police arrest"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:HanVanMeegeren1947.jpg",
+          "hinweis": "On his way to court, 1947",
+          "fokus": [
+            0.45,
+            0.5
+          ],
+          "nah": 1.3
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "His name was *Han van Meegeren,* a Dutch artist nobody took seriously.",
       "suche": [
         "painter studio",
         "artist brush"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Han van Meegeren in z'n Haagsche atelier, 1928.jpg",
+          "hinweis": "Van Meegeren, 1928",
+          "fokus": [
+            0.55,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Critics disliked his own work. So he secretly decided to *fool the experts.*",
       "suche": [
         "paint palette",
         "old paintings"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:The Lacemaker (Fake Vermeer).jpg",
+          "hinweis": "A fake Vermeer, c. 1925",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In 1937, a long-lost Vermeer was *discovered,* and leading experts called it genuine.",
       "suche": [
         "museum visitors",
         "art expert"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:EmmausgangersVanMeegeren1937.jpg",
+          "hinweis": "The fake, painted 1937",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "It was his fake. Collectors and museums now *fought* to buy more.",
       "suche": [
         "museum gallery",
         "old frame"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:EmmausgangersVanMeegeren1937.jpg",
+          "hinweis": "The fake, painted 1937",
+          "fokus": [
+            0.6,
+            0.35
+          ],
+          "nah": 1.6
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "During the occupation, one of them reached *Göring,* who treasured it.",
       "suche": [
         "war europe 1940",
         "art collection"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Hermann Göring - Röhr.jpg",
+          "hinweis": "Hermann Göring",
+          "fokus": [
+            0.5,
+            0.3
+          ],
+          "nah": 1.3
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "In 1945, investigators traced that painting back to *one Dutch painter.*",
       "suche": [
         "detective documents",
         "police investigation"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Goeringcaptivity.jpg",
+          "hinweis": "Göring, captured in 1945",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "His only defense sounded insane. He said: *I forged it. Vermeer never painted that.*",
       "suche": [
         "interrogation room",
         "man talking"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Van Meegeren voor het Gerechtshof, Bestanddeelnr 934-6704.jpg",
+          "hinweis": "In court, October 1947",
+          "fokus": [
+            0.5,
+            0.55
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Nobody believed him. So in 1945, he *painted a new fake* while guards watched.",
       "suche": [
         "painting canvas",
         "artist painting"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Han van Meegeren, werkend aan 'Christus temidden van de schriftgeleerden', om te bewijzen dat hij de Emmaüsgangers van, RP-F-2005-10.jpg",
+          "hinweis": "Painting his proof, 1945",
+          "fokus": [
+            0.55,
+            0.45
+          ]
+        },
+        {
+          "datei": "File:Han van Meegeren aan het werk, Bestanddeelnr 900-9593.jpg",
+          "hinweis": "His hands and paints, 1945",
+          "fokus": [
+            0.45,
+            0.35
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Lab tests then found *modern materials* in his paintings. The charge became forgery. In 1947, he got one year.",
       "suche": [
         "laboratory microscope",
         "judge gavel"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Stuk van overtuiging behorende bij het proces-verbaal tegen H.A. van Meegeren, NG-2010-135.jpg",
+          "hinweis": "Evidence from the trial",
+          "fokus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "datei": "File:Proces Van Meegeren, Bestanddeelnr 902-4285.jpg",
+          "hinweis": "The trial, October 1947",
+          "fokus": [
+            0.4,
+            0.6
+          ],
+          "nah": 1.2
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "He died weeks later. If experts fell for it, *what else hangs in museums?*",
       "suche": [
         "museum corridor",
         "old paintings"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Smiling girl (Fake Vermeer).jpg",
+          "hinweis": "Another fake Vermeer",
+          "fokus": [
+            0.45,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "A Dutch painter fooled experts, museums and Hermann Göring with fake Vermeers, then had to paint one in custody to prove he was a forger, not a traitor. What painting do you think we still get wrong? Send this to someone who loves art. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

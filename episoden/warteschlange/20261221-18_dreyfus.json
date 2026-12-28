@@ -3,57 +3,152 @@
   "sprache": "en",
   "label": "Conspiracy that was TRUE",
   "titel": "The Army Forged Evidence In Paris",
-  "yt_titel": "Did The French Army Forge Evidence In 1898?",
+  "yt_titel": "The French Army Forged Evidence Against An Innocent Man",
   "klang": "voll",
   "szenen": [
     {
-      "text": "A French officer was convicted with *forged evidence.*",
+      "text": "The French Army *forged evidence* to keep an innocent man in prison.",
       "suche": [
         "paris old street",
         "military court"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Alfred Dreyfus in captivity on Devil's Island 1898.jpg",
+          "hinweis": "On Devil's Island, 1898",
+          "fokus": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In 1894, Captain Dreyfus was convicted of *spying* for Germany.",
+      "text": "In 1894, Captain *Alfred Dreyfus* was convicted of spying for Germany.",
       "suche": [
         "old military uniform",
         "french flag"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Alfred Dreyfus (1859-1935) - photo originale.jpg",
+          "hinweis": "Alfred Dreyfus, c. 1894",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The proof: a *handwritten memo* from the German embassy.",
+      "text": "The only proof: this *handwritten note.*",
       "suche": [
         "old handwriting",
         "letter paper"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:003 Bordereau recto.jpg",
+          "hinweis": "The real note",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The handwriting matched *Esterhazy.* The army still backed its verdict.",
+      "text": "But the handwriting belonged to another officer, *Esterhazy.* The army still backed its verdict.",
       "suche": [
         "old letters",
         "paris 1890s"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Ferdinand Walsin Esterhazy en uniforme du 74e d'infanterie.png",
+          "hinweis": "Major Esterhazy",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In 1898, an officer's *forged document* was exposed. He confessed.",
+      "text": "Then this letter was exposed. An army officer had *faked it.* He confessed.",
       "suche": [
         "burning documents",
         "prison cell"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Faux Henry 1896.jpg",
+          "hinweis": "The forged letter, 1896",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:Lieutenant-colonel Henry.jpg",
+          "hinweis": "Lt. Col. Henry, the forger",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "Dreyfus was exonerated in *1906.*",
+      "text": "Dreyfus was cleared in *1906,* after years on Devil's Island.",
       "suche": [
         "newspaper old",
         "french army"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:J’accuse.jpg",
+          "hinweis": "Front page, January 1898",
+          "fokus": [
+            0.5,
+            0.2
+          ],
+          "nah": 1.3
+        },
+        {
+          "datei": "File:Alfred Dreyfus in captivity on Devil's Island 1898.jpg",
+          "hinweis": "On Devil's Island, 1898",
+          "fokus": [
+            0.6,
+            0.45
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "How could a whole *institution* protect a lie?",
       "suche": [
         "courtroom",
         "french parliament"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Degradation alfred dreyfus.jpg",
+          "hinweis": "Stripped of rank, 1895",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "The Dreyfus Affair shook France: an officer was convicted, evidence was forged by the army, and the truth took 12 years. How could an institution protect a lie that long? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

@@ -3,44 +3,111 @@
   "sprache": "en",
   "label": "Unbelievable But True",
   "titel": "The Army Vs. The Emus",
-  "yt_titel": "Did Australia Really Lose A War To Emus?",
+  "yt_titel": "Australia Sent Soldiers To Fight Emus. The Emus Won.",
   "klang": "voll",
   "format": "kurz",
   "szenen": [
     {
-      "text": "Soldiers with *machine guns* fought birds, and lost.",
+      "text": "Australia sent soldiers with *machine guns* to fight birds. The birds won.",
       "suche": [
         "machine gun",
         "australia outback"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Australian soldiers resting during Emu War.jpg",
+          "hinweis": "The Emu War, 1932",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:John Gould Emu.jpg",
+          "hinweis": "Emus, 1848 drawing",
+          "fokus": [
+            0.6,
+            0.4
+          ],
+          "nah": 1.2
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "In 1932, Australia sent troops against *thousands of emus.*",
+      "text": "In 1932, *20,000 emus* were eating the farmers' wheat.",
       "suche": [
         "emu bird",
         "soldiers 1930s"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:John Gould Emu.jpg",
+          "hinweis": "Emus, 1848 drawing",
+          "fokus": [
+            0.6,
+            0.3
+          ],
+          "nah": 1.0
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "They fired about *10,000 rounds.*",
+      "text": "The army fired almost *10,000 rounds.*",
       "suche": [
         "bullets",
         "machine gun fire"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Aircraft Lewis Machine Gun.jpg",
+          "hinweis": "Lewis gun, the same type",
+          "fokus": [
+            0.6,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The birds scattered fast, and the army *withdrew.*",
+      "text": "The birds split up and ran. The army *went home.*",
       "suche": [
         "emu running",
         "army truck"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Australian soldiers resting during Emu War.jpg",
+          "hinweis": "The Emu War, 1932",
+          "fokus": [
+            0.35,
+            0.5
+          ],
+          "nah": 1.6
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Who really won the *Emu War?*",
       "suche": [
         "emu close up",
         "outback"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:John Gould Emu.jpg",
+          "hinweis": "Emus, 1848 drawing",
+          "fokus": [
+            0.62,
+            0.2
+          ],
+          "nah": 2.0
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "In late 1932 Australian soldiers with Lewis guns were sent to Western Australia to stop crop-raiding emus. About 10,000 rounds later, the birds were still there. Who really won? Send this to someone who needs a laugh. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
