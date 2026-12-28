@@ -300,7 +300,7 @@ def foto_masse(foto, ganz=False):
     v = w / h
     if not ganz:
         v = min(v, 1.25)
-    bh = min(1030 / v, 900.0)
+    bh = min(1030 / v, 860.0)
     return w, h, v, int(bh * v) // 2 * 2, int(bh) // 2 * 2
 
 
@@ -392,7 +392,9 @@ def untertitel(szenen, gesamt, label, ziel, titel="", fotos=(), balken=""):
         zeilen.append(f"Dialogue: 1,{zeit(0)},{zeit(gesamt)},Label,,0,0,0,,{{\\an8\\pos(540,120)}}{label.upper()}")
     if titel and len(szenen) > 1:   # Hook-Titel gross in den ersten Sekunden (Stopp-Moment beim Scrollen)
         ende = min(szenen[1][0], 3.0)
-        zeilen.append(f"Dialogue: 3,{zeit(0)},{zeit(ende)},Hook,,0,0,0,,{{\\an8\\pos(540,250)\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)\\fad(0,200)}}{sauber(titel).upper()}")
+        # 28.12.: startet die Folge mit einem Foto, steht der Titel UNTER den Wörtern, damit das Foto frei bleibt
+        ort = "\\pos(540,1290)\\fs112" if fotos and fotos[0][0] < 0.1 else "\\pos(540,250)"
+        zeilen.append(f"Dialogue: 3,{zeit(0)},{zeit(ende)},Hook,,0,0,0,,{{\\an8{ort}\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)\\fad(0,200)}}{sauber(titel).upper()}")
     letzter = None
     for a, e, hinweis, *unten in fotos:
         if hinweis and hinweis != letzter:      # gleiches Foto näher gezeigt: Schild nicht nochmal einblenden
@@ -645,7 +647,7 @@ def episode(pfad):
         hook_ok = False
         if len(zeitplan) > 1:
             try:
-                hook_ok = not ep.get("titelbalken") and hook_hinter_person(tmp, ep.get("hook_kurz") or ep.get("titel", ""), min(zeitplan[1][0], 3.0))
+                hook_ok = not ep.get("titelbalken") and not (fotos and fotos[0][0] < 0.1) and hook_hinter_person(tmp, ep.get("hook_kurz") or ep.get("titel", ""), min(zeitplan[1][0], 3.0))
             except Exception as e:
                 print("  Hook hinter Person übersprungen:", e)
         untertitel(zeitplan, gesamt, ep.get("label", ""), os.path.join(tmp, "caps.ass"), "" if hook_ok else ep.get("titel", ""), fotos, ep.get("titelbalken", ""))
