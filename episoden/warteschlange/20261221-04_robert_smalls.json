@@ -3,57 +3,177 @@
   "sprache": "en",
   "label": "Hidden Hero",
   "titel": "He Stole A Warship To Escape",
-  "yt_titel": "How Did He Steal A Warship?",
+  "yt_titel": "He Stole A Confederate Warship To Free His Family",
   "klang": "voll",
   "szenen": [
     {
-      "text": "May *1862.* Charleston harbor, before dawn.",
+      "text": "In 1862, an enslaved man *stole a Confederate ship* and sailed to freedom.",
       "suche": [
         "harbor dawn",
         "old ship"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451 Trim.jpg",
+          "hinweis": "Harper's Weekly, 1862",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451 Trim.jpg",
+          "hinweis": "Harper's Weekly, 1862",
+          "fokus": [
+            0.2,
+            0.35
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "*Robert Smalls* is enslaved, but he knows how to *pilot a ship.*",
+      "text": "*Robert Smalls* was forced to steer it for the Confederate army.",
       "suche": [
         "ship wheel",
         "steamboat"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:NH 58870 Robert Smalls.jpg",
+          "hinweis": "Robert Smalls, 1862",
+          "fokus": [
+            0.5,
+            0.35
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "The white officers are *ashore.* He takes the helm.",
+      "text": "One night in Charleston, the white officers went *ashore.* He put on a captain's straw hat.",
       "suche": [
         "night harbor",
         "ship deck"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:NH 74054 Steamer Planter.jpg",
+          "hinweis": "His ship, the Planter",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:NH 74054 Steamer Planter.jpg",
+          "hinweis": "His ship, the Planter",
+          "fokus": [
+            0.45,
+            0.4
+          ],
+          "nah": 1.6
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "With his *family on board,* he sails past armed forts.",
+      "text": "With his *family on board,* he sailed past five armed forts.",
       "suche": [
         "fort cannon",
         "sea fort"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Fort sumter harpers weekly 02 retouched.jpg",
+          "hinweis": "Fort Sumter, 1861",
+          "fokus": [
+            0.5,
+            0.55
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:Fort Sumter, April 15, 1861.jpg",
+          "hinweis": "Fort Sumter, April 1861",
+          "fokus": [
+            0.4,
+            0.4
+          ],
+          "nah": 1.2
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "He gives the signals *exactly right.* Nobody stops him.",
+      "text": "At each one he gave the *right signal.* Nobody stopped him.",
       "suche": [
         "signal flags",
         "ship sailing"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:FortSumter1865.jpg",
+          "hinweis": "Fort Sumter, Civil War",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
-      "text": "He hands the ship to the *Union Navy.* Free.",
+      "text": "Then he raised a *white bedsheet* and handed the ship to the Union Navy.",
       "suche": [
         "navy fleet",
         "white flag"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Gunboat Planter.png",
+          "hinweis": "Gunboat Planter, 1862",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:USS Wissahickon Crewmembers.jpg",
+          "hinweis": "Union Navy crew, c. 1863",
+          "fokus": [
+            0.6,
+            0.4
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
     },
     {
       "text": "Later, he served in *Congress.* Why isn't this a movie yet?",
       "suche": [
         "capitol building",
         "historic portrait"
-      ]
+      ],
+      "archiv": [
+        {
+          "datei": "File:Robert Smalls - Brady-Handy (3x4 cropped).jpg",
+          "hinweis": "Congressman Smalls, 1870s",
+          "fokus": [
+            0.5,
+            0.35
+          ],
+          "nah": 1.0
+        }
+      ],
+      "nur_archiv": true
     }
   ],
   "caption": "In 1862 Robert Smalls, an enslaved pilot, steered the Confederate ship Planter out of Charleston with his family aboard and delivered it to the Union. He later served in the US Congress. Why isn't this a blockbuster? Send this to someone who needs to hear it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",

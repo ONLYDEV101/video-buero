@@ -172,7 +172,7 @@ class Pexels:
                 for v in daten.get("hits", []):
                     tags = v.get("tags", "").lower()
                     tiere = r"\b(animal|squirrel|bird|flower|cat|dog|tree|baobab|forest|beach|sunset|landscape|waterfall|meadow|savanna)s?\b"
-                    if re.search(r"green ?screen|chroma|blue ?screen|\balpha\b|cartoon|animation|animated|illustration|infographic|motion graphic|chart|fantasy|monster|anime|demon|dragon|wizard", tags) or \
+                    if re.search(r"green ?screen|chroma|blue ?screen|\balpha\b|logo|pixabay|intro|outro|subscribe|template|loading|cartoon|animation|animated|illustration|infographic|motion graphic|chart|fantasy|monster|anime|demon|dragon|wizard", tags) or \
                             (re.search(tiere, tags) and not re.search(tiere, q.lower())):
                         continue
                     # 20.12.: wie viele Suchwörter stehen wirklich in den Schlagwörtern? Volltreffer kommen zuerst.
@@ -235,13 +235,29 @@ def einstellung(nr, sek, anfragen, px, tmp, zufall, blitz=False):
         farben = [("0x050608", "0x1a2230"), ("0x0a0505", "0x301414"), ("0x050a08", "0x14302a")][nr % 3]
         quelle = ["-f", "lavfi", "-i", f"gradients=s={W}x{H}:c0={farben[0]}:c1={farben[1]}:speed=0.03:r={FPS}"]
     run(["ffmpeg", "-y", *quelle, "-t", f"{sek:.3f}", "-vf", f"{bewegung},fps={FPS},{LOOK},format=yuv420p",
-         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), ziel])
+         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", str(FPS), ziel])
     return ziel, bool(lang)
 
 
 # ------------------------------------------------------------------ Archivfotos (Wikimedia Commons)
-def archivfoto(titel, ziel):
-    """Lädt ein von Hand ausgesuchtes Commons-Foto. Nur gemeinfrei/CC0, sonst False."""
+def archivfoto(titel, ziel, letztes=None):
+    """Lädt ein ausgesuchtes Commons-Foto (nur gemeinfrei/CC0). 28.12.: bei Netzfehlern bis zu 5 Versuche;
+    klappt es gar nicht, wird das zuletzt gezeigte Foto dieser Folge wiederholt statt ein beliebiger Stockclip."""
+    for versuch in range(5):
+        r = _archivfoto(titel, ziel)
+        if r is not None:
+            return r
+        time.sleep(4 + 8 * versuch)
+    if letztes and os.path.exists(letztes):
+        print("  -> letztes Foto wird wiederholt"); shutil.copyfile(letztes, ziel); return True
+    return False
+
+
+def _archivfoto(titel, ziel):
+    """True = geladen, False = abgelehnt, None = Netzfehler."""
+    alt = FOTO_CACHE.get(titel)
+    if alt and os.path.exists(alt):
+        shutil.copyfile(alt, ziel); return True
     try:
         kopf = {"User-Agent": "video-buero/2 (automated video tool)"}
         def abfrage(breite):
@@ -250,8 +266,11 @@ def archivfoto(titel, ziel):
             seiten = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=kopf), timeout=30))["query"]["pages"]
             return next(iter(seiten.values()))["imageinfo"][0]
         info = abfrage(1920)
-        if info["width"] <= 1920:      # Wikimedia möchte Vorschaubilder in Standardgrößen statt Originale
-            info = abfrage(max([b for b in (500, 960, 1280) if b < info["width"]] or [330]))
+        if info["width"] <= 1920:
+            if re.search(r"\.(jpe?g|png)$", titel, re.I):
+                info["thumburl"] = info["url"]
+            else:
+                info = abfrage(max([b for b in (500, 960, 1280) if b < info["width"]] or [330]))
         lizenz = info["extmetadata"].get("LicenseShortName", {}).get("value", "")
         if not re.match(r"(public domain|cc0|pd\b)", lizenz.strip().lower()):
             print(f"  Archivfoto abgelehnt ({lizenz}): {titel}")
@@ -262,28 +281,50 @@ def archivfoto(titel, ziel):
         # GIF/TIFF/WebP usw. kennen "-loop 1" nicht -> immer als PNG (erstes Bild) ablegen
         run(["ffmpeg", "-y", "-i", roh, "-frames:v", "1", "-f", "image2", "-c:v", "png", ziel])
         os.remove(roh)
+        FOTO_CACHE[titel] = ziel
         print(f"  Archivfoto: {titel} ({lizenz})")
         return True
     except Exception as e:
         print(f"  Archivfoto ging nicht: {titel}: {str(e)[:200]}")
-        return False
+        return None
 
 
-def foto_einstellung(nr, sek, foto, tmp, film=False):
-    """Foto als Abzug mit hellem Rand und langsamer Fahrt, dahinter unscharf dasselbe Bild."""
-    ziel = os.path.join(tmp, f"e{nr}.mp4")
-    # Zoom ruckelfrei: erst fertig zusammensetzen, dann 3x hochskaliert per zoompan fahren
-    # (früher scale je Frame auf gerade Pixel -> Bild "vibrierte")
-    n = max(1, round(sek * FPS))
-    zoom = f"1+0.09*on/{n}" if nr % 2 else f"1.09-0.09*on/{n}"
-    filt = (f"[0:v]fps={FPS}{',tpad=stop_mode=clone:stop_duration=10' if film else ''},format=yuv420p,split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:2,"
-            f"eq=brightness=-0.22:saturation=0.45:contrast=1.1,setsar=1[h];"
-            f"[b]scale=900:700:force_original_aspect_ratio=decrease,eq=contrast=1.1,pad=iw+28:ih+28:14:14:0xE9E4D6[f];"
-            f"[h][f]overlay=x='(W-w)/2':y='730-h/2',scale={W*3}:{H*3}:flags=bicubic,"
-            f"zoompan=z='{zoom}':x='iw/2-iw/zoom/2':y='ih*0.38-ih*0.38/zoom':d=1:s={W}x{H}:fps={FPS},"
-            f"vignette=PI/5,noise=alls=5:allf=t,format=yuv420p[v]")
+FOTO_MITTE = 660          # Bildmitte der Fotos (darunter stehen die Wörter bei y=1180)
+FOTO_CACHE = {}
+
+
+def foto_masse(foto, ganz=False):
+    """Zuschnitt und Anzeigegröße: Fotos füllen fast die ganze Breite, breite Bilder werden bis 5:4 beschnitten."""
+    w, h = (int(x) for x in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                                             "-of", "csv=p=0", foto], capture_output=True, text=True).stdout.strip().split(",")[:2])
+    v = w / h
+    if not ganz:
+        v = min(v, 1.25)
+    bh = min(1030 / v, 900.0)
+    return w, h, v, int(bh * v) // 2 * 2, int(bh) // 2 * 2
+
+
+def foto_einstellung(nr, sek, foto, tmp, film=False, angabe=None):
+    """Foto als grosser Abzug mit hellem Rand und langsamer Fahrt, dahinter unscharf dasselbe Bild.
+    angabe (28.12.2026): {"fokus": [x, y] 0..1 = Ziel der Kamerafahrt, "nah": 1.0 = ganzes Bild, 1.6 = Ausschnitt, "ganz": true = nie beschneiden}"""
+    ziel = os.path.join(tmp, f"e{nr}.mp4"); a = angabe or {}
+    fx, fy = a.get("fokus") or (.5, .45)
+    nah = float(a.get("nah", 1.0)); n = max(1, round(sek * FPS))
+    w, h, v, bw, bh = foto_masse(foto, a.get("ganz"))
+    # Kamera fährt IM Abzug (Rahmen bleibt stehen): 2,5-fach vergrößert, damit nichts zittert
+    g = 2.5; z0, z1 = (nah, nah * 1.10) if nr % 2 == 0 else (nah * 1.10, nah)
+    zoom = f"({z0}+({z1}-{z0})*(1-cos(PI*on/{n}))/2)"
+    zu = f"crop='min(iw,ih*{v:.4f})':ih:'(iw-min(iw,ih*{v:.4f}))*{fx}':0" if w / h > v + .01 else "null"
+    filt = (f"[0:v]fps={FPS}{',tpad=stop_mode=clone:stop_duration=10' if film else ''},format=yuv444p,split[a][b];"
+            f"[a]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,crop={W // 4}:{H // 4},boxblur=9:3,scale={W}:{H}:flags=bicubic,"
+            f"eq=brightness=-0.16:saturation=0.6:contrast=1.05,vignette=PI/4.2,setsar=1[h];"
+            f"[b]{zu},scale={int(bw * g)}:{int(bh * g)}:flags=lanczos,setsar=1,"
+            f"zoompan=z='{zoom}':x='clip(iw*{fx}-iw/zoom/2,0,iw-iw/zoom)':y='clip(ih*{fy}-ih/zoom/2,0,ih-ih/zoom)':d=1:s={bw}x{bh}:fps={FPS},"
+            f"eq=contrast=1.08:brightness=0.01,unsharp=5:5:0.45,pad=iw+24:ih+24:12:12:0xEDE8DA[f];"
+            f"[h]drawbox=x={(W - bw) // 2 - 22}:y={FOTO_MITTE - bh // 2 + 4}:w={bw + 44}:h={bh + 30}:color=black@0.35:t=fill,gblur=sigma=0.01[h2];"
+            f"[h2][f]overlay=x='(W-w)/2':y='{FOTO_MITTE}-h/2',noise=alls=3:allf=t,format=yuv420p[v]")
     run(["ffmpeg", "-y"] + ([] if film else ["-loop", "1", "-framerate", str(FPS)]) + ["-i", foto, "-filter_complex", filt, "-map", "[v]", "-t", f"{sek:.3f}",
-         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), ziel])
+         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", str(FPS), ziel])
     return ziel
 
 
@@ -297,7 +338,7 @@ def zeichnung_einstellung(nr, sek, bild, tmp):
     filt = (f"[0:v]scale={gross}:{gross}:force_original_aspect_ratio=increase,crop={gross}:{gross},"
             f"crop={W}:{H}:x='{x}':y='({gross}-{H})/2',fps={FPS},{LOOK},vignette=PI/6,format=yuv420p[v]")
     run(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-i", bild, "-filter_complex", filt, "-map", "[v]",
-         "-t", f"{sek:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), ziel])
+         "-t", f"{sek:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", str(FPS), ziel])
     return ziel
 
 
@@ -352,9 +393,11 @@ def untertitel(szenen, gesamt, label, ziel, titel="", fotos=(), balken=""):
     if titel and len(szenen) > 1:   # Hook-Titel gross in den ersten Sekunden (Stopp-Moment beim Scrollen)
         ende = min(szenen[1][0], 3.0)
         zeilen.append(f"Dialogue: 3,{zeit(0)},{zeit(ende)},Hook,,0,0,0,,{{\\an8\\pos(540,250)\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)\\fad(0,200)}}{sauber(titel).upper()}")
-    for a, e, hinweis in fotos:
-        if hinweis:
-            zeilen.append(f"Dialogue: 2,{zeit(a + 0.2)},{zeit(e)},Foto,,0,0,0,,{{\\an5\\pos(540,1035)\\fad(120,80)}}{hinweis.upper()}")
+    letzter = None
+    for a, e, hinweis, *unten in fotos:
+        if hinweis and hinweis != letzter:      # gleiches Foto näher gezeigt: Schild nicht nochmal einblenden
+            letzter = hinweis
+            zeilen.append(f"Dialogue: 2,{zeit(a + 0.2)},{zeit(e)},Foto,,0,0,0,,{{\\an5\\pos(540,{unten[0] if unten else 1035})\\fad(120,80)}}{hinweis.upper()}")
     stempel = False
     for nr, (start, sprech, text) in enumerate(szenen):
         roh = sauber(text).lower()
@@ -490,11 +533,11 @@ def hook_hinter_person(tmp, titel, ende):
         bunt.paste(bild, (0, 0), m)
         bunt.save(b)
     run(["ffmpeg", "-y", "-framerate", str(FPS), "-i", os.path.join("hk", "%04d.png"), "-c:v", "libx264", "-preset", "veryfast",
-         "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "hook.mp4"], cwd=tmp)
+         "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), "hook.mp4"], cwd=tmp)
     n = len(bilder) / FPS
     run(["ffmpeg", "-y", "-i", "hook.mp4", "-i", "bild.mp4", "-filter_complex",
          f"[1:v]trim=start={n:.3f},setpts=PTS-STARTPTS[r];[0:v][r]concat=n=2:v=1:a=0[v]", "-map", "[v]",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild2.mp4"], cwd=tmp)
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild2.mp4"], cwd=tmp)
     os.replace(os.path.join(tmp, "bild2.mp4"), os.path.join(tmp, "bild.mp4"))
     print(f"  Hook hinter Person: {len(bilder)} Bilder, Person {anteil:.0%}, verdeckt {anteil_weg:.0%}, Schrift {groesse}, {len(zeilen)} Zeile(n)")
     return True
@@ -553,7 +596,7 @@ def episode(pfad):
         f += "".join(f"[a{i}]" for i in range(len(wavs))) + f"concat=n={len(wavs)}:v=0:a=1,apad=whole_dur={gesamt:.3f}[s]"
         run(["ffmpeg", "-y", *ein, "-filter_complex", f, "-map", "[s]", "-ac", "2", stimme_wav])
         # 3) Bilder: mehrere Einstellungen je Szene
-        teile, nr, pex, fotos = [], 0, 0, []
+        teile, nr, pex, fotos, letztes_foto = [], 0, 0, [], None
         for i, sz in enumerate(ep["szenen"]):
             anfragen = sz.get("suche") or ep.get("suche_standard") or ["dark night"]
             anfragen = [anfragen] if isinstance(anfragen, str) else list(anfragen)
@@ -573,11 +616,12 @@ def episode(pfad):
                     datei, echt = zeichnung_einstellung(nr, laenge / n + UEBER, zeich, tmp), False
                     beginn = sum(x[1] for x in teile)
                     fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Illustration")))
-                elif film or (j < len(archiv) and archiv[j].get("datei") and archivfoto(archiv[j]["datei"], foto)):
+                elif film or (j < len(archiv) and archiv[j].get("datei") and archivfoto(archiv[j]["datei"], foto, letztes_foto)):
                     typ = "foto"
-                    datei, echt = foto_einstellung(nr, laenge / n + UEBER, archiv[j]["film"] if film else foto, tmp, film), False
+                    letztes_foto = letztes_foto if film else foto
+                    datei, echt = foto_einstellung(nr, laenge / n + UEBER, archiv[j]["film"] if film else foto, tmp, film, archiv[j]), False
                     beginn = sum(x[1] for x in teile)
-                    fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Archive photo")))
+                    fotos.append((beginn, beginn + laenge / n, archiv[j].get("hinweis", "Archive photo"), FOTO_MITTE + foto_masse(archiv[j]["film"] if film else foto, archiv[j].get("ganz"))[4] // 2))
                 else:
                     datei, echt = einstellung(nr, laenge / n + UEBER, folge, px, tmp, zufall, blitz=(j == 0 and i > 0))
                 teile.append((datei, laenge / n, j == 0 and i > 0, typ))
@@ -595,7 +639,7 @@ def episode(pfad):
         if len(teile) == 1:
             f, vorher = "[0:v]null[x0]", "[x0]"
         run(["ffmpeg", "-y", *ein, "-filter_complex", f.rstrip(";"), "-map", vorher, "-an", "-c:v", "libx264", "-preset", "veryfast",
-             "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild.mp4"], cwd=tmp)
+             "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), "bild.mp4"], cwd=tmp)
         print(f"  {nr} Einstellungen, davon {pex} Stockclips und {len(fotos)} Archivfotos")
         # 4) Untertitel + Klang
         hook_ok = False
@@ -616,7 +660,7 @@ def episode(pfad):
         run(["ffmpeg", "-y", "-i", "bild.mp4", "-i", "stimme.wav", "-i", "musik.wav",
              "-f", "lavfi", "-i", f"color=c=0xD81A1A:s={W}x12:r={FPS}:d={gesamt:.3f}",
              "-filter_complex", filt, "-map", "[v]", "-map", "[a]", "-t", f"{gesamt:.3f}",
-             "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-r", str(FPS),
+             "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-r", str(FPS),
              "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", ziel], cwd=tmp)
     caption = (ep.get("caption", "").strip() + "\n\n" + " ".join(ep.get("hashtags", []))).strip()
     open(os.path.join(OUT, f"{eid}.txt"), "w", encoding="utf-8").write(caption)
@@ -666,7 +710,12 @@ if __name__ == "__main__":
         # Ohne Gemini-Schlüssel oder bei Fehler -> alter Stil, damit nie eine Folge ausfällt.
         try:
             import archivar
-            if archivar.bereit() and json.load(open(d, encoding="utf-8")).get("stil") != "alt":
+            # 28.12.2026 (User: "Brauchen den Archivar nicht, Videos laufen ohne Kommentator besser"; Zahlen: YT-Median 0 mit Figur,
+            # 127-381 ohne, IG 90 gegen 119): Standard ist wieder Foto + Erzaehlstimme ohne Figur.
+            if json.load(open(d, encoding="utf-8")).get("stil") != "archivar":
+                episode(d)
+                continue
+            if archivar.bereit():
                 archivar.episode(d)
                 continue
             print("Archivar-Stil nicht bereit (GEMINI_API_KEY fehlt) -> alter Stil")

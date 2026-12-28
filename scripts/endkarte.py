@@ -46,7 +46,7 @@ def mit_endkarte(video):
         else:
             eing += ["-f", "lavfi", "-t", str(dauer + DAUER), "-i", "anullsrc=r=44100:cl=stereo"]
         cmd = ["ffmpeg", "-y", *eing, "-filter_complex", filt, "-map", "[v]", "-map", "[a]" if ton else "2:a",
-               "-t", f"{dauer + DAUER:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-c:a", "aac",
+               "-t", f"{dauer + DAUER:.3f}", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-c:a", "aac",
                "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", ziel]
         subprocess.run(cmd, check=True, capture_output=True)
         print(f"Endkarte angehaengt: {ziel}")

@@ -1,0 +1,198 @@
+{
+  "id": "20261221-08_panjandrum",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Rocket Wheel That Went Rogue",
+  "yt_titel": "Britain Built A Giant Rocket Wheel To Break Hitler's Wall",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "Britain built a *giant rocket wheel* to blast through Hitler's wall.",
+      "suche": [
+        "beach waves",
+        "rocket launch"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Grand Panjandrum IWM FLM 1627.jpg",
+          "hinweis": "The real thing, WWII",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:Grand Panjandrum IWM FLM 1627.jpg",
+          "hinweis": "The real thing, WWII",
+          "fokus": [
+            0.3,
+            0.3
+          ],
+          "nah": 1.7
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "They called it the *Great Panjandrum.*",
+      "suche": [
+        "military experiment",
+        "old film"
+      ],
+      "archiv": [
+        {
+          "datei": "File:The Great Panjandrum.jpg",
+          "hinweis": "Test beach, November 1943",
+          "fokus": [
+            0.6,
+            0.6
+          ],
+          "nah": 1.15
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Two wheels, *10 feet* tall, lined with rockets, around a drum of explosives.",
+      "suche": [
+        "giant wheel",
+        "fireworks"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Grand Panjandrum IWM FLM 1627.jpg",
+          "hinweis": "The real thing, WWII",
+          "fokus": [
+            0.75,
+            0.4
+          ],
+          "nah": 1.6
+        },
+        {
+          "datei": "File:Grand Panjandrum IWM FLM 1627.jpg",
+          "hinweis": "The real thing, WWII",
+          "fokus": [
+            0.4,
+            0.6
+          ],
+          "nah": 1.9
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It was meant to roll up the beach at *60 miles an hour* and blow a hole in the concrete.",
+      "suche": [
+        "sea wall",
+        "beach D-Day"
+      ],
+      "archiv": [
+        {
+          "datei": "File:The British Army in North-west Europe 1944-45 B10467.jpg",
+          "hinweis": "German coast gun, 1944",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "datei": "File:German turret at Omaha Beach.jpg",
+          "hinweis": "Omaha Beach, 1944",
+          "fokus": [
+            0.4,
+            0.6
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The project was secret. But the test beach was full of *holidaymakers.*",
+      "suche": [
+        "beach devon",
+        "rocket fire"
+      ],
+      "archiv": [
+        {
+          "datei": "File:The Great Panjandrum.jpg",
+          "hinweis": "Test beach, November 1943",
+          "fokus": [
+            0.35,
+            0.6
+          ],
+          "nah": 1.7
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Every test went wrong. Rockets tore loose, and the wheel *swerved off course.*",
+      "suche": [
+        "crowd beach",
+        "fireworks spinning"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Panjandrum at rest.jpg",
+          "hinweis": "After a test, January 1944",
+          "fokus": [
+            0.42,
+            0.45
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:Panjandrum at rest.jpg",
+          "hinweis": "After a test, January 1944",
+          "fokus": [
+            0.42,
+            0.45
+          ],
+          "nah": 1.6
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It never saw battle. Would you have stood there and *watched?*",
+      "suche": [
+        "british army 1944",
+        "beach sunset"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Grand Panjandrum IWM FLM 1627.jpg",
+          "hinweis": "The real thing, WWII",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.05
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "Britain tested a rocket-powered wheel to break through Atlantic Wall defenses, and it kept going off course. Would you have volunteered to watch? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#ww2",
+    "#militaryhistory",
+    "#weirdhistory",
+    "#history",
+    "#britain"
+  ],
+  "quellen": [
+    "Wikipedia: 'Panjandrum' with cited sources",
+    "The Past: 'Back to the drawing board: The Great Panjandrum'",
+    "Westward Ho! history: 'War years'",
+    "War History Online: 'Panjandrum'"
+  ],
+  "story_frage": "Britain once tested a rocket wheel as a weapon.",
+  "archiv_begriffe": [
+    "Panjandrum",
+    "Panjandrum rocket wheel",
+    "Westward Ho Panjandrum"
+  ],
+  "buch_suche": "Great Panjandrum WWII book"
+}

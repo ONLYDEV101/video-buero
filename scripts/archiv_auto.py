@@ -61,11 +61,26 @@ def pruefen(datei, szenen, thema):
     return bool(r.get("fits")), int(r.get("scene", 0) or 0), str(r.get("why", ""))[:90]
 
 
+def artikelbilder(begriff):
+    """Bilder des passenden englischen Wikipedia-Artikels (gleiches Antwortformat wie die Commons-Suche)."""
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "titles": begriff, "redirects": 1, "generator": "images", "gimlimit": 30,
+        "prop": "imageinfo", "iiprop": "size|extmetadata|url", "iiurlwidth": 512})
+    try:
+        d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=KOPF), timeout=30))
+    except Exception as e:
+        print(f"  Wikipedia-Artikel '{begriff}': {str(e)[:80]}"); return {}
+    seiten = {k: p for k, p in d.get("query", {}).get("pages", {}).items()
+              if p.get("imageinfo") and re.search(r"\.(jpe?g|png|tiff?)$", p["title"], re.I)}
+    print(f"  Wikipedia-Artikel '{begriff}': {len(seiten)} Bilder")
+    return {"query": {"pages": seiten}}
+
+
 def suche(begriff):
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": begriff + " filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "size|extmetadata|url", "iiurlwidth": 512})
-    for versuch in range(4):
+    for versuch in range(3):
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=KOPF), timeout=30))
             # 20.12.: Bei Überlastung kommt HTTP 200 mit {"error": "cirrussearch-too-busy-error"} – das galt bisher
@@ -77,11 +92,11 @@ def suche(begriff):
             print(f"  Suche '{begriff}' Fehler: {str(e)[:80]} – warte")
             time.sleep(12 * (versuch + 1))
     else:
-        return []
+        d = artikelbilder(begriff)     # 28.12.: Commons-Suche dauernd überlastet -> Bilder aus dem Wikipedia-Artikel
     woerter = [w for w in re.findall(r"[a-z0-9-]+", begriff.lower()) if len(w) > 3 and w not in FUELL]
     treffer = []
     for p in sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
-        i = p["imageinfo"][0]; m = i["extmetadata"]
+        i = p["imageinfo"][0]; m = i.get("extmetadata") or {}
         lizenz = m.get("LicenseShortName", {}).get("value", "").strip().lower()
         if not re.match(r"(public domain|cc0|pd\b)", lizenz) or i["width"] < 700 or i["height"] < 450:
             continue
@@ -102,6 +117,28 @@ def suche(begriff):
         treffer.append((phrase not in re.sub(r"[^a-z0-9-]+", " ", titel), p["title"]))
         VORSCHAU[p["title"]] = (i.get("thumburl"), text[:300])
     return [t for _, t in sorted(treffer, key=lambda x: x[0])]    # Treffer mit Begriff im Dateinamen zuerst
+
+
+def _glatt(t):
+    return " " + re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() + " "
+
+
+def eindeutig(fotos, begriffe, szenen):
+    """Fotos ohne Bildprüfung: ganzer Begriff im Dateinamen, Begriff mit mind. 2 Wörtern oder ein langes Eigenwort."""
+    gut, plaetze, belegt = [], [], set()
+    for b in sorted(begriffe, key=len, reverse=True):
+        g = _glatt(b)
+        if len(g.split()) < 2 and len(g.strip()) < 8:
+            continue
+        for f in fotos:
+            if f in gut or g not in _glatt(f):
+                continue
+            wort = max(g.split(), key=len)
+            kand = [i for i, s in enumerate(szenen[:-1]) if wort in _glatt(s.get("text", "")) and i not in belegt] or ([0] if 0 not in belegt else [])
+            if kand:
+                gut.append(f); plaetze.append(kand[0]); belegt.add(kand[0])
+                print(f"  eindeutig Szene {kand[0]}: {f[5:70]}")
+    return gut, plaetze
 
 
 def ergaenzen(pfad, probe=False):
@@ -144,8 +181,11 @@ def ergaenzen(pfad, probe=False):
                 time.sleep(1)
             fotos, plaetze = [f for f, _ in geprueft], [n for _, n in geprueft]
         except Exception as e:
-            print("  Bildprüfung nicht möglich (", str(e)[:80], ") – alter Weg")
-            plaetze = None
+            # 28.12.2026: nie mehr blind verteilen (Weinberge "Luna" im Apollo-Video, Handschrift im Ekranoplan-Video).
+            # Ohne Bildprüfung zählen nur Fotos, deren Dateiname den ganzen Suchbegriff trägt, und zwar in Szenen,
+            # in denen genau dieses Ding genannt wird (sonst im Einstieg).
+            print("  Bildprüfung nicht möglich (", str(e)[:80], ") – nur eindeutige Dateinamen")
+            fotos, plaetze = eindeutig(fotos, begriffe, szenen)
     # bevorzugt je Begriff den besten Treffer, dann auffüllen
     fotos = fotos[:6]
     if not fotos:
