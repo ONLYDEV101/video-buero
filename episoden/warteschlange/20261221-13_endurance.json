@@ -1,0 +1,184 @@
+{
+  "id": "20261227-07_endurance",
+  "sprache": "en",
+  "label": "Polar Mystery Solved",
+  "titel": "Shackleton's Ship Found Intact",
+  "yt_titel": "Shackleton's Ship Was Found After 107 Years",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "This ship sank in 1915. In 2022, it was found *3,000 meters* down, almost intact.",
+      "suche": [
+        "antarctica ice",
+        "polar ship"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Endurance night 1915 SLNSW.jpg",
+          "hinweis": "Endurance, 1915",
+          "fokus": [
+            0.5,
+            0.55
+          ]
+        },
+        {
+          "datei": "File:Shackleton's expedition to the Antarctic Endurance squeezed between an ice jam. LCCN2013646123.jpg",
+          "hinweis": "Endurance, 1915",
+          "fokus": [
+            0.4,
+            0.5
+          ],
+          "nah": 1.15
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "*Shackleton's Endurance* was crushed by Antarctic ice.",
+      "suche": [
+        "ice floe",
+        "sailing ship ice"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Endurance Final Sinking.jpg",
+          "hinweis": "The final days, Nov 1915",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "All *28 men* were stranded on the ice.",
+      "suche": [
+        "snowstorm",
+        "polar tent"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Endurance trapped in pack ice.jpg",
+          "hinweis": "Trapped in the ice, 1915",
+          "fokus": [
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "datei": "File:Hurley and Shackleton, Antarctic Ice Flow, 1914-1915 State Library NSW a423023h.jpg",
+          "hinweis": "Shackleton (right), 1915",
+          "fokus": [
+            0.6,
+            0.6
+          ],
+          "nah": 1.15
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "They escaped in lifeboats. Shackleton crossed *800 miles* of open ocean to get help.",
+      "suche": [
+        "lifeboat sea",
+        "ocean waves"
+      ],
+      "archiv": [
+        {
+          "datei": "File:LaunchingTheJamesCaird2.jpg",
+          "hinweis": "The lifeboat, April 1916",
+          "fokus": [
+            0.6,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:AllSafeAllWell.jpg",
+          "hinweis": "Left behind, April 1916",
+          "fokus": [
+            0.5,
+            0.7
+          ],
+          "nah": 1.2
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "*Every single one* of the 28 survived.",
+      "suche": [
+        "deep ocean",
+        "underwater dark"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Elephant island party (cropped).jpg",
+          "hinweis": "Waiting for rescue, 1916",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The wreck lay hidden for *107 years.* Then robot subs found it, the name still readable.",
+      "suche": [
+        "underwater robot",
+        "shipwreck underwater"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+          "hinweis": "Endurance, 1915",
+          "fokus": [
+            0.5,
+            0.6
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Nobody is allowed to touch it. *Would you have followed Shackleton?*",
+      "suche": [
+        "antarctic ice",
+        "icebreaker ship"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Ernest Shackleton before 1909.jpg",
+          "hinweis": "Ernest Shackleton",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "In March 2022 a robot sub found Shackleton's Endurance at about 3,000 meters in the Weddell Sea, upright, with its name still readable. All 28 men survived in 1916. Would you have followed him? Send this to someone who loves polar history. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#shackleton",
+    "#antarctica",
+    "#shipwreck",
+    "#truestory",
+    "#history"
+  ],
+  "quellen": [
+    "Falklands Maritime Heritage Trust: Endurance22 expedition, announcement 9 March 2022",
+    "National Geographic: 'Shackleton's legendary ship is finally found' (2022)",
+    "Alfred Lansing, Endurance (1959)"
+  ],
+  "story_frage": "Shackleton's ship was found 107 years after it sank.",
+  "archiv_begriffe": [
+    "Endurance Shackleton",
+    "Frank Hurley Endurance",
+    "Imperial Trans-Antarctic Expedition",
+    "Ernest Shackleton"
+  ],
+  "buch_suche": "Endurance Shackleton's Incredible Voyage book"
+}

@@ -306,7 +306,7 @@ def foto_masse(foto, ganz=False):
 
 def foto_einstellung(nr, sek, foto, tmp, film=False, angabe=None):
     """Foto als grosser Abzug mit hellem Rand und langsamer Fahrt, dahinter unscharf dasselbe Bild.
-    angabe (28.12.2026): {"fokus": [x, y] 0..1 = Ziel der Kamerafahrt, "nah": 1.0 = ganzes Bild, 1.6 = Ausschnitt, "ganz": true = nie beschneiden}"""
+    angabe (28.12.2026): {"fokus": [x, y] 0..1 = Ziel der Kamerafahrt, "nah": 1.0 = ganzes Bild, 1.6 = Ausschnitt, "ganz": true = nie beschneiden, "blaupause": true}"""
     ziel = os.path.join(tmp, f"e{nr}.mp4"); a = angabe or {}
     fx, fy = a.get("fokus") or (.5, .45)
     nah = float(a.get("nah", 1.0)); n = max(1, round(sek * FPS))
@@ -315,7 +315,9 @@ def foto_einstellung(nr, sek, foto, tmp, film=False, angabe=None):
     g = 2.5; z0, z1 = (nah, nah * 1.10) if nr % 2 == 0 else (nah * 1.10, nah)
     zoom = f"({z0}+({z1}-{z0})*(1-cos(PI*on/{n}))/2)"
     zu = f"crop='min(iw,ih*{v:.4f})':ih:'(iw-min(iw,ih*{v:.4f}))*{fx}':0" if w / h > v + .01 else "null"
-    filt = (f"[0:v]fps={FPS}{',tpad=stop_mode=clone:stop_duration=10' if film else ''},format=yuv444p,split[a][b];"
+    # "blaupause": Strichzeichnungen (schwarz auf weiß) als helle Linien auf dunkelblauem Grund
+    blau = ",format=gray,negate,format=rgb24,colorlevels=romin=0.05:gomin=0.13:bomin=0.27:romax=0.88:gomax=0.95:bomax=1" if a.get("blaupause") else ""
+    filt = (f"[0:v]fps={FPS}{',tpad=stop_mode=clone:stop_duration=10' if film else ''},format=yuv444p{blau},split[a][b];"
             f"[a]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,crop={W // 4}:{H // 4},boxblur=9:3,scale={W}:{H}:flags=bicubic,"
             f"eq=brightness=-0.16:saturation=0.6:contrast=1.05,vignette=PI/4.2,setsar=1[h];"
             f"[b]{zu},scale={int(bw * g)}:{int(bh * g)}:flags=lanczos,setsar=1,"

@@ -1,0 +1,192 @@
+{
+  "id": "20261227-04_genetrix",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "Spy Balloons Over The USSR",
+  "yt_titel": "The U.S. Sent 500 Spy Balloons Over The Soviet Union",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "In 1956, America sent *500 spy balloons* over the Soviet Union.",
+      "suche": [
+        "weather balloon",
+        "high altitude balloon"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Project Genetrix (6406531).jpg",
+          "hinweis": "U.S. Air Force artwork",
+          "fokus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "datei": "File:GenetrixBalloonLaunch.jpg",
+          "hinweis": "Genetrix launch, 1956",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "President *Eisenhower* approved it. The code name: Project Genetrix.",
+      "suche": [
+        "balloon launch",
+        "field launch"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Dwight D. Eisenhower, White House photo portrait, February 1959.jpg",
+          "hinweis": "President Eisenhower",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Each balloon stood *20 stories tall* and carried a camera. The cover story: weather research.",
+      "suche": [
+        "vintage camera",
+        "weather station"
+      ],
+      "archiv": [
+        {
+          "datei": "File:GenetrixBalloonLaunch.jpg",
+          "hinweis": "Genetrix launch, 1956",
+          "fokus": [
+            0.5,
+            0.6
+          ],
+          "nah": 1.35
+        },
+        {
+          "datei": "File:Early-weather-balloon.jpg",
+          "hinweis": "A normal weather balloon",
+          "fokus": [
+            0.6,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The wind carried them across Russia. Planes were waiting on the other side to *catch the cameras in mid-air.*",
+      "suche": [
+        "clouds sky",
+        "airplane flying"
+      ],
+      "archiv": [
+        {
+          "datei": "File:C-119 Boxcar.jpg",
+          "hinweis": "C-119, the catcher plane",
+          "fokus": [
+            0.45,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:Fairchild C-119J Flying Boxcar recovers CORONA Capsule 1960 USAF 040314-O-9999R-001.jpg",
+          "hinweis": "C-119 mid-air catch, 1960",
+          "fokus": [
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Soviet pilots shot many of them down. *Moscow was furious.*",
+      "suche": [
+        "press conference",
+        "moscow kremlin"
+      ],
+      "archiv": [
+        {
+          "datei": "File:4477th Test and Evaluation Squadron MiG-17F in flight.jpg",
+          "hinweis": "MiG-17 fighter",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Of more than 500 balloons, only *31* brought back useful photos.",
+      "suche": [
+        "balloon sky",
+        "old documents"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Project Genetrix (6406531).jpg",
+          "hinweis": "U.S. Air Force artwork",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.4
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "And the captured film? The Soviets used it to photograph the *far side of the Moon.* Would you call that a win?",
+      "suche": [
+        "balloon sunset",
+        "sky horizon"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Luna 3 moon.jpg",
+          "hinweis": "Far side of the Moon, 1959",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "datei": "File:Luna 3 moon.jpg",
+          "hinweis": "Far side of the Moon, 1959",
+          "fokus": [
+            0.6,
+            0.4
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "In early 1956 the U.S. launched hundreds of camera balloons toward the USSR under a weather-research cover story. Moscow protested within weeks. Would a balloon still work as a spy today? Send this to a friend who loves Cold War history. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#spy",
+    "#declassified",
+    "#balloon",
+    "#history"
+  ],
+  "quellen": [
+    "Foreign Relations of the United States 1955-1957, Vol. XXIV (Soviet Union)",
+    "Project Genetrix / WS-119L, USAF history",
+    "Curtis Peebles, The Moby Dick Project (1991)"
+  ],
+  "story_frage": "The U.S. once flew hundreds of spy balloons over Russia.",
+  "archiv_begriffe": [
+    "Project Genetrix",
+    "WS-119L",
+    "Moby Dick balloon",
+    "Genetrix balloon"
+  ],
+  "buch_suche": "Cold War aerial reconnaissance book Moby Dick Project"
+}

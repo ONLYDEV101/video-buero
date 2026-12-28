@@ -1,0 +1,176 @@
+{
+  "id": "20261227-02_almaz_cannon",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "The Cannon In Orbit",
+  "yt_titel": "The Soviets Fired A Cannon In Space",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The Soviets fired a *cannon* from a space station.",
+      "suche": [
+        "space station",
+        "earth from orbit"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Salyut 3 drawing.png",
+          "hinweis": "Salyut 3, NASA drawing",
+          "fokus": [
+            0.45,
+            0.5
+          ],
+          "nah": 1.12,
+          "blaupause": true
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It was called *Salyut 3,* launched in 1974.",
+      "suche": [
+        "rocket launch",
+        "soviet rocket"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Salyut 3 drawing.png",
+          "hinweis": "Salyut 3, NASA drawing",
+          "fokus": [
+            0.7,
+            0.35
+          ],
+          "nah": 1.7,
+          "blaupause": true
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The name was cover. It was really *Almaz,* a military station.",
+      "suche": [
+        "radar screen",
+        "satellite orbit"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Almaz-1A.jpg",
+          "hinweis": "A later Almaz spacecraft",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0,
+          "ganz": true,
+          "blaupause": true
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Two cosmonauts lived aboard for *two weeks,* photographing the Earth.",
+      "suche": [
+        "astronaut spacecraft",
+        "earth view"
+      ],
+      "archiv": [
+        {
+          "datei": "File:1974 CPA 4402.jpg",
+          "hinweis": "The crew, 1974 stamp",
+          "fokus": [
+            0.5,
+            0.55
+          ]
+        },
+        {
+          "datei": "File:Ppopovic-2.jpg",
+          "hinweis": "Pavel Popovich, commander",
+          "fokus": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The gun was bolted down. To aim it, you had to *turn the whole station.*",
+      "suche": [
+        "space darkness",
+        "gun muzzle flash"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Salyut 3 drawing.png",
+          "hinweis": "Salyut 3, NASA drawing",
+          "fokus": [
+            0.3,
+            0.65
+          ],
+          "nah": 1.6,
+          "blaupause": true
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "With the crew gone, it was fired by remote control in *January 1975.*",
+      "suche": [
+        "classified documents",
+        "old files"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Nudelman-Rikhter NR-30.JPG",
+          "hinweis": "NR-30, a similar cannon",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It stayed secret for years. The only known gun ever fired in space. *Should space stay weapon-free?*",
+      "suche": [
+        "stars space",
+        "satellite"
+      ],
+      "archiv": [
+        {
+          "datei": "File:The Blue Marble (remastered).jpg",
+          "hinweis": "Earth, seen from Apollo 17",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.05
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "A secret Soviet military station carried a real aircraft cannon, and it was fired in orbit in 1975, after the crew had gone home. Should space stay weapon-free? Send this to someone who thinks space is peaceful. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#space",
+    "#soviet",
+    "#declassified",
+    "#history"
+  ],
+  "quellen": [
+    "Encyclopedia Astronautica: 'Almaz' and 'Salyut 3'",
+    "NASA NSSDCA: Salyut 3 (1974-046A)",
+    "Asif Siddiqi, Challenge to Apollo (NASA, 2000)"
+  ],
+  "story_frage": "A Soviet space station once fired a cannon in orbit.",
+  "archiv_begriffe": [
+    "Almaz space station",
+    "Salyut 3",
+    "Almaz OPS-2",
+    "Salyut 3 cannon"
+  ],
+  "buch_suche": "Soviet Almaz military space station book"
+}

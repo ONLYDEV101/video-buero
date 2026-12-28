@@ -1,0 +1,262 @@
+{
+  "id": "20261221-05_pastorius",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "Nazi Saboteurs On A Long Island Beach",
+  "yt_titel": "8 Nazi Saboteurs Landed On U.S. Beaches",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "Eight Nazi saboteurs set out to *attack America* by submarine in 1942.",
+      "suche": [
+        "submarine ocean",
+        "beach night"
+      ],
+      "archiv": [
+        {
+          "datei": "File:German Type XIV submarine U-464 in port, 1942 (NH 111262).jpg",
+          "hinweis": "German U-boat, 1942",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The first four came ashore on a Long Island beach in *June 1942,* carrying explosives and cash.",
+      "suche": [
+        "long island beach",
+        "night fog"
+      ],
+      "archiv": [
+        {
+          "datei": "File:170602-G-XX000-104.jpg",
+          "hinweis": "U.S. beach patrol, 1943",
+          "fokus": [
+            0.6,
+            0.45
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "A young Coast Guard sailor on beach patrol *walked right into them,* in thick fog.",
+      "suche": [
+        "coast guard patrol",
+        "beach dunes"
+      ],
+      "archiv": [
+        {
+          "datei": "File:USCG Beach Patrol.jpg",
+          "hinweis": "Coast Guard patrol, WWII",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Their leader offered him *money* to forget what he had seen.",
+      "suche": [
+        "cash dollar bills",
+        "night walking"
+      ],
+      "archiv": [
+        {
+          "datei": "File:WP George John Dasch.jpg",
+          "hinweis": "George Dasch, the leader",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The sailor took the cash, then *ran to report it.*",
+      "suche": [
+        "running soldier",
+        "coast guard station"
+      ],
+      "archiv": [
+        {
+          "datei": "File:220930-G-G0000-1010.jpg",
+          "hinweis": "Coast Guard patrol, 1943",
+          "fokus": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "A second team of four landed in *Florida* just days later.",
+      "suche": [
+        "florida beach",
+        "submarine surfacing"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Herbert Hans Haupt cph.3c30990.jpg",
+          "hinweis": "Haupt, landed in Florida",
+          "fokus": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "But the plan did not fall apart because of the FBI. It fell apart from the *inside.*",
+      "suche": [
+        "phone call",
+        "dark room"
+      ],
+      "archiv": [
+        {
+          "datei": "File:WP George John Dasch.jpg",
+          "hinweis": "George Dasch, the leader",
+          "fokus": [
+            0.5,
+            0.35
+          ],
+          "nah": 1.4
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Their own leader phoned the FBI in New York, and later *turned himself in.*",
+      "suche": [
+        "fbi building",
+        "old telephone"
+      ],
+      "archiv": [
+        {
+          "datei": "File:WP George John Dasch.jpg",
+          "hinweis": "FBI photo, June 1942",
+          "fokus": [
+            0.28,
+            0.85
+          ],
+          "nah": 1.7
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "By *June 27,* all eight were in custody. Not one attack had been carried out.",
+      "suche": [
+        "handcuffs",
+        "police office"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Herbert Hans Haupt cph.3c30990.jpg",
+          "hinweis": "Haupt, landed in Florida",
+          "fokus": [
+            0.5,
+            0.3
+          ],
+          "nah": 1.4
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "A *military commission* of seven Army officers tried them in Washington that summer.",
+      "suche": [
+        "courtroom",
+        "washington dc"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Nazi saboteur trial.jpg",
+          "hinweis": "The trial, July 1942",
+          "fokus": [
+            0.5,
+            0.55
+          ]
+        },
+        {
+          "datei": "File:QuirinTribunal LG.png",
+          "hinweis": "The trial, July 1942",
+          "fokus": [
+            0.4,
+            0.6
+          ],
+          "nah": 1.4
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Six were executed in *August 1942.* The other two got prison terms.",
+      "suche": [
+        "old documents",
+        "prison cell"
+      ],
+      "archiv": [
+        {
+          "datei": "File:Nazi saboteur trial.jpg",
+          "hinweis": "The trial, July 1942",
+          "fokus": [
+            0.3,
+            0.7
+          ],
+          "nah": 1.6
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Why did a plan this big fall apart so *fast?* What do you think?",
+      "suche": [
+        "submarine periscope",
+        "beach waves"
+      ],
+      "archiv": [
+        {
+          "datei": "File:170602-G-XX000-010.jpg",
+          "hinweis": "Coast Guard patrol, 1943",
+          "fokus": [
+            0.6,
+            0.4
+          ]
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "Nazi Germany sent saboteurs by submarine to the U.S. coast in 1942. A single Coast Guard sailor and one of their own men exposed them. Why do you think the plan failed so fast? Tell us below. Send this to someone who doesn't believe it. Follow for more files. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#ww2",
+    "#history",
+    "#spies",
+    "#declassified",
+    "#truestory"
+  ],
+  "quellen": [
+    "FBI History: 'Nazi Saboteurs and George Dasch'",
+    "U.S. Coast Guard: 'Coast Guard Seaman Cullen and the Amagansett landing'",
+    "Smithsonian Magazine: 'Inside Story: How a Nazi Plot to Sabotage the U.S. War Effort Was Foiled'",
+    "ABA Journal: 'July 31, 1942: Putting the Enemy on Trial'"
+  ],
+  "story_frage": "Nazi spies once landed on a beach on Long Island.",
+  "archiv_begriffe": [
+    "Operation Pastorius",
+    "Amagansett saboteurs",
+    "George Dasch",
+    "Nazi saboteurs 1942"
+  ],
+  "buch_suche": "Operation Pastorius Nazi saboteurs book"
+}
