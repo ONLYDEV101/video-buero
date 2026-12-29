@@ -9,8 +9,9 @@ on:
     # 10.12. (User-Freigabe): nur noch 2 Folgen/Tag, damit sich Uploads nicht gegenseitig ausbremsen (real ~15/22 UTC).
     # GitHub lässt Läufe manchmal ganz ausfallen (10.12.: 14:17 kam nie) -> je ein Ersatzlauf;
     # die Tagesgrenze in "Episode bestimmen" sorgt dafür, dass es trotzdem höchstens 2 Folgen werden.
-    - cron: "17 14,20 * * *"
-    - cron: "47 15,21 * * *"
+    # 29.12.: GitHub kam am 28.12. erst nach 23 Uhr UTC (nur 1 Folge) -> mehr Ersatzläufe. Tagesgrenze 2 und Mindestabstand unten.
+    - cron: "17 12,14,16,18,20 * * *"
+    - cron: "47 13,15,17,19,21 * * *"
   workflow_dispatch:
     inputs:
       episode:
@@ -76,6 +77,8 @@ jobs:
             H=$(date -u +%-H); SOLL=2; [ "$H" -lt 18 ] && SOLL=1; [ "$H" -lt 12 ] && SOLL=0
             IST=$(git log --since="$(date -u +%Y-%m-%d)T00:00:00Z" --format=%s | grep -c '^Gepostet: ' || true)
             if [ "$IST" -ge "$SOLL" ]; then echo "Heute schon $IST Folge(n), jetzt erlaubt: $SOLL - übersprungen."; LISTE=""; fi
+            LETZTE=$(git log -1 --grep='^Gepostet: ' --format=%ct || true)   # 29.12.: mindestens 100 min zwischen zwei Folgen
+            if [ -n "$LISTE" ] && [ -n "$LETZTE" ] && [ $(( $(date +%s) - LETZTE )) -lt 6000 ]; then echo "Letzte Folge erst vor $(( ($(date +%s) - LETZTE) / 60 )) min - übersprungen."; LISTE=""; fi
           fi
           echo "liste=$LISTE" >> "$GITHUB_OUTPUT"
           echo "modus=$MODUS" >> "$GITHUB_OUTPUT"
