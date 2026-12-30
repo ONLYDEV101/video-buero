@@ -198,14 +198,12 @@ jobs:
           if [ "${{ github.event.inputs.youtube }}" != "true" ] && [ "$(date -u +%Y%m%d)" -lt 20261220 ]; then
             echo "YouTube-Shorts pausiert bis 19.12."; exit 0
           fi
-          # 26.12. (User-OK): Abendvideo schon ab 18 UTC statt 19, weil GitHub mal frueher startet
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" -lt 18 ]; then
-            echo "YouTube: Nachmittagslauf ausgelassen (nur 1 Upload/Tag)"; exit 0
-          fi
-          # 27.12.: starten beide Laeufe erst nach 18 UTC (wie am 26.12.), trotzdem nur 1 Upload/Tag. Diese Folge ist schon mitgezaehlt.
-          ABENDS=$(git log --since="$(date -u +%Y-%m-%d)T18:00:00Z" --format=%s | grep -c '^Gepostet: ' || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$ABENDS" -gt 1 ]; then
-            echo "YouTube: heute Abend schon eine Folge hochgeladen (nur 1 Upload/Tag)"; exit 0
+          # 30.12.: Grenze gilt fuer JEDEN Lauf, auch von Hand gestartete (am 29.12. rutschten zwei daran vorbei).
+          # YouTube bekommt nur die Abendfolge (ab 18 UTC), hoechstens 1 Upload/Tag. Ausnahme nur mit youtube=true.
+          if [ "${{ github.event.inputs.youtube }}" != "true" ]; then
+            if [ "$(date -u +%-H)" -lt 18 ]; then echo "YouTube: Nachmittagslauf ausgelassen (nur Abendfolge)"; exit 0; fi
+            ABENDS=$(git log --since="$(date -u +%Y-%m-%d)T18:00:00Z" --format=%s | grep -c '^Gepostet: ' || true)   # diese Folge ist schon mitgezaehlt
+            if [ "$ABENDS" -gt 1 ]; then echo "YouTube: heute Abend schon eine Folge hochgeladen"; exit 0; fi
           fi
           python -u scripts/post_youtube.py out/*.mp4
 
