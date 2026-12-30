@@ -1,0 +1,211 @@
+{
+  "id": "20261227-03_project_pigeon",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "This Pigeon Steers A Missile",
+  "yt_titel": "The U.S. Trained Pigeons To Steer Missiles",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "The U.S. trained this *pigeon* to steer a missile.",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_1.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.5,
+            0.62
+          ],
+          "nah": 1.15
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "They put a *metal tip* on its beak, and strapped it into a tube.",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_2.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.55,
+            0.45
+          ],
+          "nah": 1.0
+        },
+        {
+          "film": "episoden/film/orcon_3.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.5,
+            0.45
+          ],
+          "nah": 1.0
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Then they showed it a *warship.* And the bird began to peck.",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_4.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "The target on a screen",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0
+        },
+        {
+          "film": "episoden/film/orcon_5.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "The target on a screen",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.25
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Every peck was meant to tell the missile *where to turn.*",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_6.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.45,
+            0.45
+          ],
+          "nah": 1.1
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "The first plan, in World War Two, put *three birds* in one bomb. They would vote on the target.",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_7.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "The target on a screen",
+          "fokus": [
+            0.5,
+            0.5
+          ],
+          "nah": 1.0
+        },
+        {
+          "datei": "File:Bat missile NAN6-50.jpg",
+          "hinweis": "Navy glide bomb, 1940s",
+          "fokus": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "It worked in tests. But nobody in charge could take it *seriously.* It never flew.",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_9.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.42,
+            0.45
+          ],
+          "nah": 1.15
+        },
+        {
+          "film": "episoden/film/orcon_8.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Project ORCON, U.S. Navy",
+          "fokus": [
+            0.6,
+            0.6
+          ],
+          "nah": 1.0
+        }
+      ],
+      "nur_archiv": true
+    },
+    {
+      "text": "Would you trust a *bird* with a bomb?",
+      "suche": [
+        "pigeon close up",
+        "missile launch"
+      ],
+      "archiv": [
+        {
+          "film": "episoden/film/orcon_1.mp4",
+          "datei": "File:Homing pigeons used by the Ninth U.S. Air Force in the Middle East.jpg",
+          "hinweis": "Real U.S. Navy film",
+          "fokus": [
+            0.5,
+            0.62
+          ],
+          "nah": 1.5
+        }
+      ],
+      "nur_archiv": true
+    }
+  ],
+  "caption": "This is real U.S. Navy film. In World War Two, B. F. Skinner trained pigeons to steer bombs by pecking at the target. The Navy tried again as Project ORCON (organic control). It worked in tests and never flew. Would you trust a bird with a bomb? Send this to someone who loves weird history. Follow for more files. AI voice & edit. Film: U.S. Naval Research Laboratory (public domain). Archive images: Wikimedia Commons (public domain).",
+  "hashtags": [
+    "#declassified",
+    "#ww2",
+    "#weirdhistory",
+    "#pigeon",
+    "#truestory"
+  ],
+  "quellen": [
+    "B. F. Skinner, 'Pigeons in a Pelican', American Psychologist (1960)",
+    "Smithsonian National Air and Space Museum / Army.mil: Project Pigeon",
+    "General Mills contract, NDRC 1943",
+    "U.S. Naval Research Laboratory: 'Project ORCON' (film, public domain)"
+  ],
+  "story_frage": "The U.S. once trained pigeons to guide a missile.",
+  "archiv_begriffe": [
+    "Project Pigeon",
+    "B. F. Skinner pigeon",
+    "Pelican guided bomb",
+    "Skinner pigeon missile"
+  ],
+  "buch_suche": "B. F. Skinner biography book"
+}

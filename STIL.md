@@ -2,6 +2,15 @@
 
 Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwörungen, die sich als wahr herausgestellt haben**, und **echte ungelöste Rätsel/Mysterien**. Label oben im Video (eins davon): `Conspiracy that was TRUE`, `State Secret`, `Declassified`, `Unsolved Mystery`, `Cold War Files`.
 
+## NEU 30.12.2026 (User: „woran liegt das mit den Kanälen, finde das heraus, mach was anders“) – gilt VOR ALLEM anderen
+- **Befund YouTube (Studio, letzte 28 Tage):** 65 % der Leute wischen die Shorts sofort weg. Geblieben sind: echter Archivfilm 71 % (Nike-Raketen), genau das richtige Foto 68 % (Sowjet-U-Boot) und 45 % (Raketenrad, 128 % geschaut), falsches/allgemeines Bild 39–44 %, Zeichnung + „In 1862,“ 30 %, völlig falsches Bild 20 % (Ekranoplan).
+- **Erste Szene = echte bewegte Filmaufnahme** von genau dem Ding aus Satz 1, wenn es irgendwo gemeinfreien Film gibt. Zuerst bei archive.org suchen (US-Behörden, Navy, Army, NASA, Filme vor 1929). Rechte prüfen; steht eine Agentur als Urheber da (AP, Pathé, Getty), nicht nehmen.
+- **Technik:** Ausschnitt 6–7 s nach `episoden/film/<name>_1.mp4` (30 fps, ohne Ton), in der Szene `"film": "episoden/film/…"` plus `"datei"` als Ersatzfoto. Der Ausschnitt muss länger sein als die Szene, sonst steht das Bild. Schild: „Real U.S. Navy film“.
+- **Kein Datum und keine Ortsangabe am Satzanfang** der ersten Szene (steht schon seit 28.12. hier, war bei „In 1862“/„In 1956“ missachtet).
+- **YouTube höchstens 1 Short am Tag**, nur die Abendfolge. video.yml hält das jetzt auch bei Handstart ein.
+- **TikTok ist ein anderer Fall:** ~230 Aufrufe je Video, egal ob 3 oder 12 s geschaut wird (137 Videos, kein Zusammenhang). Das deutet auf das Konto, nicht auf das einzelne Video. Erst Zuschauerland/„Für dich“-Freigabe im Konto prüfen, bevor am Schnitt gedreht wird.
+- **Test läuft:** „Project Pigeon“ (30.12. abends) nur aus Navy-Film. Nach 48 h Dranbleiber-Quote mit Panjandrum 45 %, Robert Smalls 30 %, Genetrix 42 % vergleichen.
+
 ## NEU 28.12.2026 (User: „Brauchen den Archivar nicht, die Videos laufen ohne Kommentator besser … erkenne Muster“) – gilt VOR ALLEM anderen
 - **Kein Moderator, keine gezeichneten Figuren mehr.** Nur echte Fotos + Erzählstimme. `stil` nicht setzen (nur `"stil": "archivar"` würde den alten Moderator-Stil einschalten – nicht benutzen).
 - **Zahlen dahinter:** YouTube-Median 127–381 ohne Figur, 0 mit Figur; Instagram 119 ohne, 90 mit, 34 bei Folgen mit falschen/blinden Fotos.
