@@ -1,0 +1,116 @@
+{
+  "id": "20270101-01_west_ford",
+  "sprache": "en",
+  "label": "Cold War Files",
+  "titel": "400 Million Needles In Orbit",
+  "yt_titel": "Why Did The U.S. Launch 400 Million Needles Into Orbit?",
+  "klang": "voll",
+  "format": "lang",
+  "szenen": [
+    {
+      "text": "The U.S. put *hundreds of millions* of copper needles into orbit.",
+      "suche": [
+        "night sky stars",
+        "copper wire closeup"
+      ]
+    },
+    {
+      "text": "It was called *Project West Ford,* run by MIT for the U.S. military.",
+      "suche": [
+        "rocket launch",
+        "military laboratory"
+      ]
+    },
+    {
+      "text": "The fear: a Soviet attack could cut the *undersea cables* that carried military messages.",
+      "suche": [
+        "ocean waves",
+        "cable underwater"
+      ]
+    },
+    {
+      "text": "The answer: a belt of tiny antennas, each about *two centimeters* long, circling the Earth.",
+      "suche": [
+        "earth from space",
+        "radio antenna"
+      ]
+    },
+    {
+      "text": "Radio signals would bounce off the belt, *like a mirror made of dust.* Messages could travel without any cable.",
+      "suche": [
+        "radio tower",
+        "dust particles light"
+      ]
+    },
+    {
+      "text": "The first launch, in October 1961, *failed.* The needles never spread out, and stayed stuck together.",
+      "suche": [
+        "rocket engine",
+        "satellite orbit"
+      ]
+    },
+    {
+      "text": "Astronomers were furious. Britain's *Bernard Lovell* warned the needles could ruin radio astronomy for everyone.",
+      "suche": [
+        "radio telescope",
+        "telescope night"
+      ]
+    },
+    {
+      "text": "The argument even reached the *United Nations,* where an American ambassador defended the project.",
+      "suche": [
+        "united nations building",
+        "flags"
+      ]
+    },
+    {
+      "text": "On May 9, 1963, the second launch *worked.* Signals bounced between stations in California and Massachusetts.",
+      "suche": [
+        "radio waves",
+        "satellite dish"
+      ]
+    },
+    {
+      "text": "Then communications satellites arrived, and the needles became *obsolete.* Dozens of clumps still orbit today.",
+      "suche": [
+        "satellite in orbit",
+        "space debris"
+      ]
+    },
+    {
+      "text": "The U.S. later agreed to consult others before such experiments, in the *Outer Space Treaty.*",
+      "suche": [
+        "united nations building",
+        "flags"
+      ]
+    },
+    {
+      "text": "A ring of needles around the planet. Would you have *approved* the launch, or stopped it?",
+      "suche": [
+        "earth orbit",
+        "stars timelapse"
+      ]
+    }
+  ],
+  "caption": "Hundreds of millions of copper needles were launched into orbit by the U.S. military, and some are still up there. Would you have approved it? Tell us below. Send this to someone who doesn't believe it. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#coldwar",
+    "#history",
+    "#space",
+    "#declassified",
+    "#weirdhistory"
+  ],
+  "quellen": [
+    "MIT Lincoln Laboratory: Project West Ford",
+    "Physics Today, 1964: 'Project West Ford'",
+    "Smithsonian National Air and Space Museum: West Ford dipole dispenser",
+    "NASA orbital debris reports on West Ford clumps"
+  ],
+  "story_frage": "The U.S. once put a belt of copper needles into orbit.",
+  "archiv_begriffe": [
+    "Project West Ford",
+    "West Ford dipoles",
+    "Lincoln Laboratory Westford"
+  ],
+  "buch_suche": "Cold War satellites secret history book"
+}

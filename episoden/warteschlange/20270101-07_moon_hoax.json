@@ -1,0 +1,80 @@
+{
+  "id": "20270101-07_moon_hoax",
+  "sprache": "en",
+  "label": "Conspiracy that was TRUE",
+  "titel": "Bat-Men Lived On The Moon?",
+  "yt_titel": "The Newspaper That Put Bat-Men On The Moon",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "A New York newspaper said *bat-men* lived on the Moon.",
+      "suche": [
+        "full moon",
+        "bat silhouette"
+      ]
+    },
+    {
+      "text": "In August 1835, *The Sun* printed six articles about it.",
+      "suche": [
+        "old newspaper",
+        "printing press"
+      ]
+    },
+    {
+      "text": "It claimed famous astronomer *John Herschel* had seen them through a giant telescope.",
+      "suche": [
+        "large telescope",
+        "astronomer observatory"
+      ]
+    },
+    {
+      "text": "The story was *invented.* Herschel had nothing to do with it.",
+      "suche": [
+        "old letter",
+        "quill pen"
+      ]
+    },
+    {
+      "text": "Sales *soared.* Crowds wanted every copy.",
+      "suche": [
+        "crowd street",
+        "newspaper stack"
+      ]
+    },
+    {
+      "text": "On *September 16,* the paper admitted the hoax.",
+      "suche": [
+        "old documents",
+        "newspaper headline"
+      ]
+    },
+    {
+      "text": "Which story today would *you* double-check?",
+      "suche": [
+        "smartphone news",
+        "question mark"
+      ]
+    }
+  ],
+  "caption": "In 1835 a New York paper announced life on the Moon, and crowds believed it. Which story today would you double-check? Tell us below. Send this to someone who doesn't believe it. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#history",
+    "#hoax",
+    "#weirdhistory",
+    "#1800s",
+    "#truestory"
+  ],
+  "quellen": [
+    "Smithsonian Libraries blog: 'The Great Moon Hoax, 1835'",
+    "JSTOR Daily: 'How The Sun Conned the World with the Moon Hoax'",
+    "History.com: 'The Great Moon Hoax'",
+    "Matthew Goodman: The Sun and the Moon (2008)"
+  ],
+  "story_frage": "A newspaper once reported bat-men on the Moon.",
+  "archiv_begriffe": [
+    "Great Moon Hoax",
+    "Richard Adams Locke",
+    "John Herschel"
+  ],
+  "buch_suche": "Great Moon Hoax 1835 book"
+}

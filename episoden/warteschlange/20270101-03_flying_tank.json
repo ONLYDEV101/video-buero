@@ -1,0 +1,65 @@
+{
+  "id": "20270101-03_flying_tank",
+  "sprache": "en",
+  "label": "State Secret",
+  "titel": "The Tank That Flew Once",
+  "yt_titel": "Did The Soviets Really Build A Flying Tank?",
+  "klang": "voll",
+  "format": "kurz",
+  "szenen": [
+    {
+      "text": "The Soviets tried to make a *tank fly.*",
+      "suche": [
+        "tank military",
+        "soviet tank"
+      ]
+    },
+    {
+      "text": "They bolted *wings* onto a light tank.",
+      "suche": [
+        "biplane wings",
+        "old aircraft"
+      ]
+    },
+    {
+      "text": "A bomber towed it, and it flew *once.*",
+      "suche": [
+        "bomber airplane",
+        "glider flying"
+      ]
+    },
+    {
+      "text": "Too heavy to tow, so it was *never built.*",
+      "suche": [
+        "cargo plane",
+        "military airfield"
+      ]
+    },
+    {
+      "text": "Genius or *madness?*",
+      "suche": [
+        "tank closeup",
+        "sky clouds"
+      ]
+    }
+  ],
+  "caption": "The Soviets really built a tank with wings, and it flew once. Genius or madness? Tell us below. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#ww2",
+    "#weirdhistory",
+    "#history",
+    "#militaryhistory"
+  ],
+  "quellen": [
+    "Tanks Encyclopedia: Antonov A-40 (1942)",
+    "Gizmodo: 'The Amazing Antonov A-40'",
+    "The National Interest: 'Yes, That's a Flying Tank'"
+  ],
+  "story_frage": "The Soviets once built a tank with wings.",
+  "archiv_begriffe": [
+    "Antonov A-40",
+    "Antonov KT flying tank",
+    "T-60 tank"
+  ],
+  "buch_suche": "Soviet WWII experimental tanks book"
+}

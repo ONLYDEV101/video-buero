@@ -1,0 +1,80 @@
+{
+  "id": "20270101-04_argo",
+  "sprache": "en",
+  "label": "Declassified",
+  "titel": "The Fake Movie That Saved Six",
+  "yt_titel": "How A Fake Movie Rescued 6 Americans",
+  "klang": "voll",
+  "szenen": [
+    {
+      "text": "The CIA rescued six Americans with a *fake movie.*",
+      "suche": [
+        "movie set",
+        "film clapperboard"
+      ]
+    },
+    {
+      "text": "In 1980, six diplomats hid in *Tehran* after the embassy fell.",
+      "suche": [
+        "tehran city",
+        "embassy building"
+      ]
+    },
+    {
+      "text": "The CIA invented a sci-fi film and a company called *Studio Six.*",
+      "suche": [
+        "film script",
+        "hollywood sign"
+      ]
+    },
+    {
+      "text": "The six posed as a *Canadian film crew* scouting locations.",
+      "suche": [
+        "film crew camera",
+        "passports"
+      ]
+    },
+    {
+      "text": "They walked through the airport and *flew out.*",
+      "suche": [
+        "airport terminal",
+        "airplane takeoff"
+      ]
+    },
+    {
+      "text": "The CIA kept it secret until *1997.*",
+      "suche": [
+        "cia headquarters",
+        "old documents"
+      ]
+    },
+    {
+      "text": "Would a fake movie have *fooled* you?",
+      "suche": [
+        "movie theater",
+        "cinema screen"
+      ]
+    }
+  ],
+  "caption": "A fake movie, a fake studio and six real lives. Canada's diplomats helped hide them, and the CIA revealed the plan in 1997. Would a fake movie have fooled you? Tell us below. Send this to someone who doesn't believe it. AI voice & edit. Footage: Pixabay/Pexels. Archive images: Wikimedia Commons (public domain/CC0).",
+  "hashtags": [
+    "#cia",
+    "#declassified",
+    "#history",
+    "#coldwar",
+    "#truestory"
+  ],
+  "quellen": [
+    "CIA: 'Argo: The Ingenious Exfiltration of the Canadian Six'",
+    "CIA Reading Room: 'A Classic Case of Deception'",
+    "U.S. Department of State: 'Rescue of American Diplomats from Iran: Argo and the Canadian Six'",
+    "CBC: 'The Canadian Caper'"
+  ],
+  "story_frage": "The CIA once rescued six people with a fake movie.",
+  "archiv_begriffe": [
+    "Canadian Caper",
+    "Tony Mendez",
+    "Mehrabad Airport"
+  ],
+  "buch_suche": "Argo CIA Canadian Caper book"
+}
