@@ -2,6 +2,11 @@
 
 Kanal: englischsprachige Kurzvideos (Instagram Reels / TikTok) über **Verschwörungen, die sich als wahr herausgestellt haben**, und **echte ungelöste Rätsel/Mysterien**. Label oben im Video (eins davon): `Conspiracy that was TRUE`, `State Secret`, `Declassified`, `Unsolved Mystery`, `Cold War Files`.
 
+## NEU 01.01.2027 (User: „Geschichten interessanter, mehr Clickbait, interessante, komische, lustige und weirde Themen“) – gilt VOR ALLEM anderen
+- Von 8 neuen Folgen mindestens **5 komisch, lustig oder schräg** (Tiere im Militär, Schwindel, absurde Pläne, verrückte Ausbrüche), höchstens 2 ernste.
+- Titel und erster Satz machen neugierig und überraschen, bleiben aber **wahr**. Nichts versprechen, was die Folge nicht zeigt. Ausbruchsgeschichten werden auf TikTok gezielt gesucht.
+- Die Bilderregel von 28.12. gilt weiter: ohne passendes echtes Foto kein Thema.
+
 ## NEU 30.12.2026 (User: „woran liegt das mit den Kanälen, finde das heraus, mach was anders“) – gilt VOR ALLEM anderen
 - **Befund YouTube (Studio, letzte 28 Tage):** 65 % der Leute wischen die Shorts sofort weg. Geblieben sind: echter Archivfilm 71 % (Nike-Raketen), genau das richtige Foto 68 % (Sowjet-U-Boot) und 45 % (Raketenrad, 128 % geschaut), falsches/allgemeines Bild 39–44 %, Zeichnung + „In 1862,“ 30 %, völlig falsches Bild 20 % (Ekranoplan).
 - **Erste Szene = echte bewegte Filmaufnahme** von genau dem Ding aus Satz 1, wenn es irgendwo gemeinfreien Film gibt. Zuerst bei archive.org suchen (US-Behörden, Navy, Army, NASA, Filme vor 1929). Rechte prüfen; steht eine Agentur als Urheber da (AP, Pathé, Getty), nicht nehmen.
